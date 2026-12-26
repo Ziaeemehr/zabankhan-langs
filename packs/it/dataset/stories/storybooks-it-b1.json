@@ -1,0 +1,1946 @@
+[
+ {
+  "key": "dataset:storybooks:it:0006",
+  "title": "Anansi e la saggezza",
+  "body": "Tanto tempo fa, la gente non sapeva niente. Non sapeva piantare il grano o tessere panni o costruire attrezzi di metallo. Il dio Nyame, lassù nel cielo, possedeva tutta la saggezza del mondo. La teneva al sicuro in un vaso di argilla.\n\nUn giorno, Nyame decise che avrebbe dato il vaso d'argilla ad Anansi. Ogni volta che Anansi guardava dentro il vaso, imparava qualcosa di nuovo. Era così emozionante!\n\nAnansi, avido, pensò: \"Terrò il vaso al sicuro in cima ad un albero alto. Così potrò averlo tutto per me!\" Srotolò una lunga corda, la legò intorno al collo del vaso e poi se la legò allo stomaco. Iniziò ad arrampicarsi sull'albero, ma era difficile salire in cima con il vaso che gli urtava le ginocchia continuamente.\n\nPer tutto il tempo, il figlio giovane di Anansi era rimasto sotto l'albero a osservare. Chiese: \"Non sarebbe più facile arrampicarsi se legassi il vaso sulla tua schiena?\" Anansi provò a legare il vaso d'argilla pieno di saggezza alla schiena ed, effettivamente, era molto più facile!\n\nIn un batter d'occhio, raggiunse la cima dell'albero. Ma poi si fermò e rifletté: \"Dovrei essere l'unico ad avere tutta la saggezza e qui mio figlio è stato più intelligente di me!\" Anansi si arrabbiò così tanto, che lanciò il vaso giù dall'albero.\n\nIl vaso si ruppe in mille pezzi. La saggezza si sparse ovunque, libera di essere condivisa con tutti. Ed è così che la gente imparò ad allevare, coltivare, tessere, costruire attrezzi di metallo e tutte le altre cose che la gente ora sa fare.\n\n---\n\nTesto: Ghanaian folktale. Illustrazioni: Wiehan de Jager. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0006/",
+  "image": "images/storybooks/sb-0006.jpg",
+  "sentences": [
+   {
+    "s": "Tanto tempo fa, la gente non sapeva niente.",
+    "st": {
+     "fa": "خیلی وقت پیش، مردم هیچ چیز نمی‌دانستند."
+    }
+   },
+   {
+    "s": "Non sapeva piantare il grano o tessere panni o costruire attrezzi di metallo.",
+    "st": {
+     "fa": "نمی‌دانستند چطور کشاورزی کنند، چطور پارچه ببافند یا چطور ابزار آهنی بسازند."
+    }
+   },
+   {
+    "s": "Il dio Nyame, lassù nel cielo, possedeva tutta la saggezza del mondo.",
+    "st": {
+     "fa": "خدای آسمان، نیامه، همهٔ دانایی دنیا را داشت."
+    }
+   },
+   {
+    "s": "La teneva al sicuro in un vaso di argilla.",
+    "st": {
+     "fa": "او آن را در یک کوزهٔ گلی نگه می‌داشت."
+    }
+   },
+   {
+    "s": "Un giorno, Nyame decise che avrebbe dato il vaso d'argilla ad Anansi.",
+    "st": {
+     "fa": "یک روز نیامه تصمیم گرفت کوزهٔ دانایی را به آنانسی بدهد."
+    }
+   },
+   {
+    "s": "Ogni volta che Anansi guardava dentro il vaso, imparava qualcosa di nuovo.",
+    "st": {
+     "fa": "هر بار که آنانسی داخل کوزهٔ گلی را نگاه می‌کرد، چیز تازه‌ای یاد می‌گرفت."
+    }
+   },
+   {
+    "s": "Era così emozionante!",
+    "st": {
+     "fa": "چقدر جالب بود!"
+    }
+   },
+   {
+    "s": "Anansi, avido, pensò: \"Terrò il vaso al sicuro in cima ad un albero alto.",
+    "st": {
+     "fa": "آنانسی حریص با خودش فکر کرد: «کوزه را بالای یک درخت بلند نگه می‌دارم."
+    }
+   },
+   {
+    "s": "Così potrò averlo tutto per me!\"",
+    "st": {
+     "fa": "آن‌وقت همه‌اش فقط مال خودم می‌شود!»"
+    }
+   },
+   {
+    "s": "Srotolò una lunga corda, la legò intorno al collo del vaso e poi se la legò allo stomaco.",
+    "st": {
+     "fa": "او طناب بلندی باز کرد، آن را دور گردن کوزه بست و بعد به شکم خودش بست."
+    }
+   },
+   {
+    "s": "Iniziò ad arrampicarsi sull'albero, ma era difficile salire in cima con il vaso che gli urtava le ginocchia continuamente.",
+    "st": {
+     "fa": "شروع کرد به بالا رفتن از درخت، اما بالا رفتن سخت بود، چون کوزه مدام به زانوهایش می‌خورد."
+    }
+   },
+   {
+    "s": "Per tutto il tempo, il figlio giovane di Anansi era rimasto sotto l'albero a osservare.",
+    "st": {
+     "fa": "در تمام این مدت پسر آنانسی پای درخت ایستاده بود و نگاهش می‌کرد."
+    }
+   },
+   {
+    "s": "Chiese: \"Non sarebbe più facile arrampicarsi se legassi il vaso sulla tua schiena?\"",
+    "st": {
+     "fa": "او پرسید: «راحت‌تر نبود اگر کوزه را به پشتت می‌بستی؟»"
+    }
+   },
+   {
+    "s": "Anansi provò a legare il vaso d'argilla pieno di saggezza alla schiena ed, effettivamente, era molto più facile!",
+    "st": {
+     "fa": "آنانسی کوزهٔ پر از دانایی را به پشتش بست و واقعاً خیلی راحت‌تر شد."
+    }
+   },
+   {
+    "s": "In un batter d'occhio, raggiunse la cima dell'albero.",
+    "st": {
+     "fa": "او خیلی زود به بالای درخت رسید."
+    }
+   },
+   {
+    "s": "Ma poi si fermò e rifletté: \"Dovrei essere l'unico ad avere tutta la saggezza e qui mio figlio è stato più intelligente di me!\"",
+    "st": {
+     "fa": "اما بعد ایستاد و فکر کرد: «قرار بود همهٔ دانایی پیش من باشد، ولی پسرم از من باهوش‌تر بود!»"
+    }
+   },
+   {
+    "s": "Anansi si arrabbiò così tanto, che lanciò il vaso giù dall'albero.",
+    "st": {
+     "fa": "آنانسی آن‌قدر عصبانی شد که کوزه را از بالای درخت پایین انداخت."
+    }
+   },
+   {
+    "s": "Il vaso si ruppe in mille pezzi.",
+    "st": {
+     "fa": "کوزه روی زمین افتاد و تکه‌تکه شد."
+    }
+   },
+   {
+    "s": "La saggezza si sparse ovunque, libera di essere condivisa con tutti.",
+    "st": {
+     "fa": "حالا دانایی در دسترس همه بود."
+    }
+   },
+   {
+    "s": "Ed è così che la gente imparò ad allevare, coltivare, tessere, costruire attrezzi di metallo e tutte le altre cose che la gente ora sa fare.",
+    "st": {
+     "fa": "این‌طور شد که مردم کشاورزی، پارچه‌بافی، ساختن ابزار آهنی و همهٔ کارهای دیگری را که امروز بلدند یاد گرفتند."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0066",
+  "title": "Nozibele e i tre capelli",
+  "body": "Tanto tempo fa, tre ragazze uscirono a raccogliere la legna.\n\nEra un giorno molto caldo, quindi andarono al fiume a nuotare. Giocarono, si schizzarono e nuotarono nell'acqua.\n\nImprovvisamente, si accorsero che era tardi. Si affrettarono a tornare al villaggio.\n\nQuando erano quasi a casa, Nozibele mise la mano intorno al suo collo. Aveva dimenticato la sua collana! \"Per favore, tornate indietro con me!\" implorò le sue amiche, ma loro dissero che era troppo tardi.\n\nQuindi Nozibele tornò al fiume da sola. Trovò la sua collana e corse a casa, ma si perse nel buio.\n\nIn lontananza, vide una luce provenire da una capanna. Corse verso di essa e bussò alla porta.\n\nCon sua sorpresa, un cane aprì la porta e chiese: \"Che cosa vuoi?\" \"Mi sono persa e ho bisogno di un posto dove dormire\" disse Nozibele. \"Vieni dentro o ti mordo!\" disse il cane. Nozibele entrò.\n\nPoi il cane disse: \"Cucina per me!\" \"Ma io non ho mai cucinato per un cane prima d'ora,\" rispose lei. \"Cucina o ti mordo!\" disse il cane. Così Nozibele cucinò un po' di cibo per il cane.\n\nPoi il cane disse: \"Fammi il letto!\" Nozibele rispose: \"Non ho mai fatto un letto per un cane prima d'ora.\" \"Fammi il letto o ti mordo!\" disse il cane. Così Nozibele gli fece il letto.\n\nOgni giorno, Nozibele doveva cucinare e spazzare e lavare per il cane. Poi un giorno il cane disse: \"Nozibele, oggi devo andare a visitare degli amici. Spazza la casa, cucina il cibo e lava le mie cose prima che torni.\"\n\nAppena il cane se ne andò, Nozibele si strappò tre capelli dalla testa. Ne mise uno sotto il letto, uno dietro la porta e uno nel recinto. Poi corse a casa più veloce che poté.\n\nQuando il cane tornò, cercò Nozibele. \"Nozibele, dove sei?\" gridò. \"Sono qui, sotto il letto,\" disse il primo capello. \"Sono qui, dietro la porta,\" disse il secondo capello. \"Sono qui, nel recinto,\" disse il terzo capello.\n\nIl cane capì che Nozibele l'aveva ingannato. Così corse al villaggio. Ma i fratelli di Nozibele lo stavano aspettando con dei grandi bastoni. Il cane scappò e non lo rividero mai più.\n\n---\n\nTesto: Tessa Welch. Illustrazioni: Wiehan de Jager. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0066/",
+  "image": "images/storybooks/sb-0066.jpg",
+  "sentences": [
+   {
+    "s": "Tanto tempo fa, tre ragazze uscirono a raccogliere la legna.",
+    "st": {
+     "fa": "روزی سه دختر رفتند هیزم جمع کنند."
+    }
+   },
+   {
+    "s": "Era un giorno molto caldo, quindi andarono al fiume a nuotare.",
+    "st": {
+     "fa": "روز گرمی بود، برای همین به رودخانه رفتند تا شنا کنند."
+    }
+   },
+   {
+    "s": "Giocarono, si schizzarono e nuotarono nell'acqua.",
+    "st": {
+     "fa": "آن‌ها بازی کردند، آب‌بازی کردند و در آب شنا کردند."
+    }
+   },
+   {
+    "s": "Improvvisamente, si accorsero che era tardi.",
+    "st": {
+     "fa": "ناگهان متوجه شدند که دیر شده است."
+    }
+   },
+   {
+    "s": "Si affrettarono a tornare al villaggio.",
+    "st": {
+     "fa": "با عجله به طرف روستا برگشتند."
+    }
+   },
+   {
+    "s": "Quando erano quasi a casa, Nozibele mise la mano intorno al suo collo.",
+    "st": {
+     "fa": "نزدیک خانه بودند که نوزیبله دستش را به گردنش زد."
+    }
+   },
+   {
+    "s": "Aveva dimenticato la sua collana!",
+    "st": {
+     "fa": "او گردنبندش را جا گذاشته بود!"
+    }
+   },
+   {
+    "s": "\"Per favore, tornate indietro con me!\" implorò le sue amiche, ma loro dissero che era troppo tardi.",
+    "st": {
+     "fa": "از دوستانش خواهش کرد: «لطفاً با من برگردید!»، اما آن‌ها گفتند که دیگر خیلی دیر است."
+    }
+   },
+   {
+    "s": "Quindi Nozibele tornò al fiume da sola.",
+    "st": {
+     "fa": "پس نوزیبله تنها به رودخانه برگشت."
+    }
+   },
+   {
+    "s": "Trovò la sua collana e corse a casa, ma si perse nel buio.",
+    "st": {
+     "fa": "گردنبندش را پیدا کرد و به طرف خانه دوید، اما در تاریکی گم شد."
+    }
+   },
+   {
+    "s": "In lontananza, vide una luce provenire da una capanna.",
+    "st": {
+     "fa": "از دور نوری دید که از یک کلبه می‌آمد."
+    }
+   },
+   {
+    "s": "Corse verso di essa e bussò alla porta.",
+    "st": {
+     "fa": "به طرف آن دوید و در زد."
+    }
+   },
+   {
+    "s": "Con sua sorpresa, un cane aprì la porta e chiese: \"Che cosa vuoi?\"",
+    "st": {
+     "fa": "در کمال تعجب، سگی در را باز کرد و پرسید: «چه می‌خواهی؟»"
+    }
+   },
+   {
+    "s": "\"Mi sono persa e ho bisogno di un posto dove dormire\" disse Nozibele.",
+    "st": {
+     "fa": "نوزیبله گفت: «گم شده‌ام و جایی برای خوابیدن می‌خواهم.»"
+    }
+   },
+   {
+    "s": "\"Vieni dentro o ti mordo!\" disse il cane.",
+    "st": {
+     "fa": "سگ گفت: «بیا تو، وگرنه گازت می‌گیرم!»"
+    }
+   },
+   {
+    "s": "Nozibele entrò.",
+    "st": {
+     "fa": "و نوزیبله داخل رفت."
+    }
+   },
+   {
+    "s": "Poi il cane disse: \"Cucina per me!\"",
+    "st": {
+     "fa": "بعد سگ گفت: «برایم غذا بپز!»"
+    }
+   },
+   {
+    "s": "\"Ma io non ho mai cucinato per un cane prima d'ora,\" rispose lei.",
+    "st": {
+     "fa": "نوزیبله جواب داد: «ولی من تا حالا برای سگ غذا نپخته‌ام.»"
+    }
+   },
+   {
+    "s": "\"Cucina o ti mordo!\" disse il cane.",
+    "st": {
+     "fa": "سگ گفت: «غذا بپز، وگرنه گازت می‌گیرم!»"
+    }
+   },
+   {
+    "s": "Così Nozibele cucinò un po' di cibo per il cane.",
+    "st": {
+     "fa": "پس نوزیبله برای سگ غذا پخت."
+    }
+   },
+   {
+    "s": "Poi il cane disse: \"Fammi il letto!\"",
+    "st": {
+     "fa": "بعد سگ گفت: «رختخوابم را مرتب کن!»"
+    }
+   },
+   {
+    "s": "Nozibele rispose: \"Non ho mai fatto un letto per un cane prima d'ora.\"",
+    "st": {
+     "fa": "نوزیبله جواب داد: «من تا حالا رختخواب سگ را مرتب نکرده‌ام.»"
+    }
+   },
+   {
+    "s": "\"Fammi il letto o ti mordo!\" disse il cane.",
+    "st": {
+     "fa": "سگ گفت: «مرتبش کن، وگرنه گازت می‌گیرم!»"
+    }
+   },
+   {
+    "s": "Così Nozibele gli fece il letto.",
+    "st": {
+     "fa": "پس نوزیبله رختخواب را مرتب کرد."
+    }
+   },
+   {
+    "s": "Ogni giorno, Nozibele doveva cucinare e spazzare e lavare per il cane.",
+    "st": {
+     "fa": "او هر روز باید برای سگ آشپزی می‌کرد، جارو می‌زد و لباس می‌شست."
+    }
+   },
+   {
+    "s": "Poi un giorno il cane disse: \"Nozibele, oggi devo andare a visitare degli amici.",
+    "st": {
+     "fa": "یک روز سگ گفت: «نوزیبله، امروز پیش دوستانم می‌روم."
+    }
+   },
+   {
+    "s": "Spazza la casa, cucina il cibo e lava le mie cose prima che torni.\"",
+    "st": {
+     "fa": "تا برگردم، خانه را جارو کن، غذا بپز و وسایلم را بشوی.»"
+    }
+   },
+   {
+    "s": "Appena il cane se ne andò, Nozibele si strappò tre capelli dalla testa.",
+    "st": {
+     "fa": "همین که سگ رفت، نوزیبله سه تار مو از سرش کند."
+    }
+   },
+   {
+    "s": "Ne mise uno sotto il letto, uno dietro la porta e uno nel recinto.",
+    "st": {
+     "fa": "یکی را زیر تخت گذاشت، یکی را پشت در و یکی را در آغل."
+    }
+   },
+   {
+    "s": "Poi corse a casa più veloce che poté.",
+    "st": {
+     "fa": "بعد با تمام سرعت به طرف خانه دوید."
+    }
+   },
+   {
+    "s": "Quando il cane tornò, cercò Nozibele.",
+    "st": {
+     "fa": "وقتی سگ به خانه برگشت، دنبال نوزیبله گشت."
+    }
+   },
+   {
+    "s": "\"Nozibele, dove sei?\" gridò.",
+    "st": {
+     "fa": "او داد زد: «نوزیبله، کجایی؟»"
+    }
+   },
+   {
+    "s": "\"Sono qui, sotto il letto,\" disse il primo capello.",
+    "st": {
+     "fa": "تار موی اول گفت: «من اینجا هستم، زیر تخت.»"
+    }
+   },
+   {
+    "s": "\"Sono qui, dietro la porta,\" disse il secondo capello.",
+    "st": {
+     "fa": "تار موی دوم گفت: «من اینجا هستم، پشت در.»"
+    }
+   },
+   {
+    "s": "\"Sono qui, nel recinto,\" disse il terzo capello.",
+    "st": {
+     "fa": "تار موی سوم گفت: «من اینجا هستم، در آغل.»"
+    }
+   },
+   {
+    "s": "Il cane capì che Nozibele l'aveva ingannato.",
+    "st": {
+     "fa": "آن‌وقت سگ فهمید که نوزیبله گولش زده است."
+    }
+   },
+   {
+    "s": "Così corse al villaggio.",
+    "st": {
+     "fa": "او به طرف روستا دوید."
+    }
+   },
+   {
+    "s": "Ma i fratelli di Nozibele lo stavano aspettando con dei grandi bastoni.",
+    "st": {
+     "fa": "اما برادرهای نوزیبله با چوب‌های بزرگ منتظرش بودند."
+    }
+   },
+   {
+    "s": "Il cane scappò e non lo rividero mai più.",
+    "st": {
+     "fa": "سگ فرار کرد و دیگر هیچ‌کس او را ندید."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0110",
+  "title": "Un piccolo seme: la storia di Wangari Maathai",
+  "body": "In un villaggio sulle colline del monte Kenya nell'Africa orientale, una bambina lavorava nei campi con sua madre. Il suo nome era Wangari.\n\nWangari adorava stare all'aria aperta. Nel suo orto di famiglia rompeva il terreno con il suo machete e piantava piccoli semi nella terra calda.\n\nIl suo momento preferito della giornata era subito dopo il tramonto. Quando diventava troppo buio per vedere le piante, Wangari sapeva che era ora di tornare a casa. Seguiva gli stretti sentieri tra i campi e attraversava i fiumi.\n\nWangari era una ragazza intelligente e non vedeva l'ora di andare a scuola. Ma sua madre e suo padre volevano che rimanesse a casa ad aiutarli. Quando compì sette anni, suo fratello maggiore persuase i suoi genitori a lasciarla andare a scuola.\n\nAdorava imparare! Wangari imparava sempre di più con ogni libro che leggeva. Era così brava a scuola che la invitarono a studiare negli Stati Uniti d'America. Wangari era così emozionata. Voleva imparare di più sul mondo.\n\nAll'università americana, Wangari imparò tantissime cose nuove. Studiò le piante e come crescevano e si ricordò di come era cresciuta lei: giocando con i suoi fratelli all'ombra degli alberi, nelle bellissime foreste del Kenya.\n\nPiù imparava, più si rendeva conto di quanto amasse la gente del Kenya. Voleva che loro fossero felici e liberi. Più imparava, più si ricordava della sua casa africana.\n\nQuando finì gli studi, ritornò in Kenya, ma il suo paese era cambiato. Enormi aziende agricole si erano espanse per tutto il terreno. Le donne non avevano più legna per fare il fuoco da cucina. La gente era povera e i bambini avevano fame.\n\nWangari sapeva cosa fare. Insegnò alle donne come piantare alberi dai semi. Le donne vendettero gli alberi e usarono i soldi per prendersi cura delle loro famiglie. Le donne erano molto felici. Wangari le aveva aiutate a sentirsi forti e potenti.\n\nCon il passare del tempo, i nuovi alberi diventarono foreste e i fiumi ripresero a scorrere. Il messaggio di Wangari si espanse per tutta l'Africa. Oggi, milioni di alberi sono cresciuti dai semi di Wangari.\n\nWangari lavorò duramente. Gente di tutto il mondo riconobbe il suo lavoro e le diedero un premio famosissimo, chiamato Premio Nobel per la Pace. Era la prima donna africana a riceverlo.\n\nWangari morì nel 2011, ma possiamo pensare a lei ogni volta che vediamo un bellissimo albero.\n\n---\n\nTesto: Nicola Rijsdijk. Illustrazioni: Maya Marshak. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 4.0 (creativecommons.org/licenses/by/4.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0110/",
+  "image": "images/storybooks/sb-0110.jpg",
+  "sentences": [
+   {
+    "s": "In un villaggio sulle colline del monte Kenya nell'Africa orientale, una bambina lavorava nei campi con sua madre.",
+    "st": {
+     "fa": "در روستایی در دامنهٔ کوه کنیا در شرق آفریقا، دختر کوچکی با مادرش در مزرعه کار می‌کرد."
+    }
+   },
+   {
+    "s": "Il suo nome era Wangari.",
+    "st": {
+     "fa": "اسم او وانگاری بود."
+    }
+   },
+   {
+    "s": "Wangari adorava stare all'aria aperta.",
+    "st": {
+     "fa": "وانگاری عاشق بیرون بودن بود."
+    }
+   },
+   {
+    "s": "Nel suo orto di famiglia rompeva il terreno con il suo machete e piantava piccoli semi nella terra calda.",
+    "st": {
+     "fa": "در باغچهٔ خانواده‌اش، با قمه خاک را نرم می‌کرد و دانه‌های کوچک را در خاک گرم می‌کاشت."
+    }
+   },
+   {
+    "s": "Il suo momento preferito della giornata era subito dopo il tramonto.",
+    "st": {
+     "fa": "زمان دلخواه او در روز، درست بعد از غروب بود."
+    }
+   },
+   {
+    "s": "Quando diventava troppo buio per vedere le piante, Wangari sapeva che era ora di tornare a casa.",
+    "st": {
+     "fa": "وقتی آن‌قدر تاریک می‌شد که گیاهان را نمی‌دید، وانگاری می‌دانست که باید به خانه برگردد."
+    }
+   },
+   {
+    "s": "Seguiva gli stretti sentieri tra i campi e attraversava i fiumi.",
+    "st": {
+     "fa": "او از راه‌های باریک میان مزرعه‌ها می‌رفت و از رودخانه‌ها می‌گذشت."
+    }
+   },
+   {
+    "s": "Wangari era una ragazza intelligente e non vedeva l'ora di andare a scuola.",
+    "st": {
+     "fa": "وانگاری دختر باهوشی بود و برای رفتن به مدرسه لحظه‌شماری می‌کرد."
+    }
+   },
+   {
+    "s": "Ma sua madre e suo padre volevano che rimanesse a casa ad aiutarli.",
+    "st": {
+     "fa": "اما مادر و پدرش می‌خواستند در خانه بماند و به آن‌ها کمک کند."
+    }
+   },
+   {
+    "s": "Quando compì sette anni, suo fratello maggiore persuase i suoi genitori a lasciarla andare a scuola.",
+    "st": {
+     "fa": "وقتی هفت‌ساله شد، برادر بزرگش پدر و مادر را راضی کرد که بگذارند به مدرسه برود."
+    }
+   },
+   {
+    "s": "Adorava imparare!",
+    "st": {
+     "fa": "او عاشق یاد گرفتن بود!"
+    }
+   },
+   {
+    "s": "Wangari imparava sempre di più con ogni libro che leggeva.",
+    "st": {
+     "fa": "وانگاری با هر کتابی که می‌خواند بیشتر یاد می‌گرفت."
+    }
+   },
+   {
+    "s": "Era così brava a scuola che la invitarono a studiare negli Stati Uniti d'America.",
+    "st": {
+     "fa": "آن‌قدر در مدرسه موفق بود که برای تحصیل به آمریکا دعوتش کردند."
+    }
+   },
+   {
+    "s": "Wangari era così emozionata.",
+    "st": {
+     "fa": "وانگاری خیلی هیجان‌زده بود!"
+    }
+   },
+   {
+    "s": "Voleva imparare di più sul mondo.",
+    "st": {
+     "fa": "می‌خواست دربارهٔ دنیا بیشتر بداند."
+    }
+   },
+   {
+    "s": "All'università americana, Wangari imparò tantissime cose nuove.",
+    "st": {
+     "fa": "در دانشگاه آمریکایی، وانگاری چیزهای تازهٔ زیادی یاد گرفت."
+    }
+   },
+   {
+    "s": "Studiò le piante e come crescevano e si ricordò di come era cresciuta lei: giocando con i suoi fratelli all'ombra degli alberi, nelle bellissime foreste del Kenya.",
+    "st": {
+     "fa": "او دربارهٔ گیاهان و رشدشان درس خواند و یادش آمد خودش چطور بزرگ شده بود: با برادرهایش زیر سایهٔ درختان، در جنگل‌های زیبای کنیا بازی می‌کرد."
+    }
+   },
+   {
+    "s": "Più imparava, più si rendeva conto di quanto amasse la gente del Kenya.",
+    "st": {
+     "fa": "هرچه بیشتر یاد می‌گرفت، بیشتر می‌فهمید که مردم کنیا را چقدر دوست دارد."
+    }
+   },
+   {
+    "s": "Voleva che loro fossero felici e liberi.",
+    "st": {
+     "fa": "می‌خواست آن‌ها شاد و آزاد باشند."
+    }
+   },
+   {
+    "s": "Più imparava, più si ricordava della sua casa africana.",
+    "st": {
+     "fa": "هرچه بیشتر یاد می‌گرفت، بیشتر به یاد خانه‌اش در آفریقا می‌افتاد."
+    }
+   },
+   {
+    "s": "Quando finì gli studi, ritornò in Kenya, ma il suo paese era cambiato.",
+    "st": {
+     "fa": "وقتی درسش تمام شد، به کنیا برگشت، اما کشورش عوض شده بود."
+    }
+   },
+   {
+    "s": "Enormi aziende agricole si erano espanse per tutto il terreno.",
+    "st": {
+     "fa": "مزرعه‌های بسیار بزرگ همه‌جا را گرفته بودند."
+    }
+   },
+   {
+    "s": "Le donne non avevano più legna per fare il fuoco da cucina.",
+    "st": {
+     "fa": "زن‌ها دیگر هیزمی برای آتش آشپزی نداشتند."
+    }
+   },
+   {
+    "s": "La gente era povera e i bambini avevano fame.",
+    "st": {
+     "fa": "مردم فقیر بودند و بچه‌ها گرسنه."
+    }
+   },
+   {
+    "s": "Wangari sapeva cosa fare.",
+    "st": {
+     "fa": "وانگاری می‌دانست چه کار کند."
+    }
+   },
+   {
+    "s": "Insegnò alle donne come piantare alberi dai semi.",
+    "st": {
+     "fa": "به زن‌ها یاد داد چطور از دانه درخت بکارند."
+    }
+   },
+   {
+    "s": "Le donne vendettero gli alberi e usarono i soldi per prendersi cura delle loro famiglie.",
+    "st": {
+     "fa": "زن‌ها درخت‌ها را می‌فروختند و با پولش از خانواده‌شان مراقبت می‌کردند."
+    }
+   },
+   {
+    "s": "Le donne erano molto felici.",
+    "st": {
+     "fa": "زن‌ها خیلی خوشحال بودند."
+    }
+   },
+   {
+    "s": "Wangari le aveva aiutate a sentirsi forti e potenti.",
+    "st": {
+     "fa": "وانگاری کمکشان کرده بود احساس قدرت و توانایی کنند."
+    }
+   },
+   {
+    "s": "Con il passare del tempo, i nuovi alberi diventarono foreste e i fiumi ripresero a scorrere.",
+    "st": {
+     "fa": "با گذشت زمان، درخت‌های تازه به جنگل تبدیل شدند و رودخانه‌ها دوباره جاری شدند."
+    }
+   },
+   {
+    "s": "Il messaggio di Wangari si espanse per tutta l'Africa.",
+    "st": {
+     "fa": "پیام وانگاری در سراسر آفریقا پخش شد."
+    }
+   },
+   {
+    "s": "Oggi, milioni di alberi sono cresciuti dai semi di Wangari.",
+    "st": {
+     "fa": "امروز میلیون‌ها درخت از دانه‌های وانگاری روییده‌اند."
+    }
+   },
+   {
+    "s": "Wangari lavorò duramente.",
+    "st": {
+     "fa": "وانگاری سخت کار کرد."
+    }
+   },
+   {
+    "s": "Gente di tutto il mondo riconobbe il suo lavoro e le diedero un premio famosissimo, chiamato Premio Nobel per la Pace.",
+    "st": {
+     "fa": "مردم سراسر دنیا قدر کارش را دانستند و جایزهٔ خیلی معروفی به نام جایزهٔ صلح نوبل به او دادند."
+    }
+   },
+   {
+    "s": "Era la prima donna africana a riceverlo.",
+    "st": {
+     "fa": "او نخستین زن آفریقایی بود که آن را گرفت."
+    }
+   },
+   {
+    "s": "Wangari morì nel 2011, ma possiamo pensare a lei ogni volta che vediamo un bellissimo albero.",
+    "st": {
+     "fa": "وانگاری در سال ۲۰۱۱ درگذشت، اما هر بار که درخت زیبایی می‌بینیم می‌توانیم به یاد او بیفتیم."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0141",
+  "title": "Pollo e Millepiedi",
+  "body": "Pollo e Millepiedi erano amici. Ma erano sempre in competizione fra loro. Un giorno decisero di giocare a calcio per decidere chi fosse il miglior giocatore.\n\nAndarono in un campo da calcio e cominciarono la partita. Pollo era veloce, ma Millepiedi di più. Pollo calciava lontano, ma Millepiedi di più. Pollo cominciò a mettere il broncio.\n\nDecisero di giocare i rigori. Millepiedi andò in porta per primo. Pollo segnò solo un gol. Poi fu il suo turno in porta.\n\nMillepiedi calciò la palla e segnò. Poi dribblò e segnò ancora. Poi tirò un colpo di testa e segnò. Millepiedi segnò cinque gol.\n\nPollo era furioso di aver perso. Era proprio un pessimo perdente. Millepiedi cominciò a ridere perché il suo amico ne stava facendo una tragedia.\n\nPollo era così arrabbiato che aprì il suo becco e ingoiò Millepiedi.\n\nMentre Pollo camminava verso casa, incontrò Mamma Millepiedi. \"Hai per caso visto mio figlio?\" Pollo non disse nulla. Mamma Millepiedi era preoccupata.\n\nPoi, Mamma Millepiedi udì una piccola voce. \"Aiutami Mamma!\" pianse. Mamma Millepiedi si guardò intorno e ascoltò attentamente. La voce veniva da dentro Pollo.\n\nMamma Millepiedi urlò. \"Usa il tuo potere speciale bambino mio!\" I millepiedi possono avere un cattivo odore e un sapore orribile. Pollo cominciò a sentirsi male.\n\nPollo ruttò. Poi ingoiò e poi sputò. Poi starnutì e tossì. E tossì. Millepiedi era disgustoso!\n\nPollo tossì finché non sputò fuori Millepiedi, che era nel suo stomaco. Mamma Millepiedi e il suo bambino strisciarono su un albero per nascondersi.\n\nDa quel momento, polli e millepiedi sono nemici.\n\n---\n\nTesto: Winny Asara. Illustrazioni: Magriet Brink. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0141/",
+  "image": "images/storybooks/sb-0141.jpg",
+  "sentences": [
+   {
+    "s": "Pollo e Millepiedi erano amici.",
+    "st": {
+     "fa": "مرغ و هزارپا دوست بودند."
+    }
+   },
+   {
+    "s": "Ma erano sempre in competizione fra loro.",
+    "st": {
+     "fa": "اما همیشه با هم رقابت می‌کردند."
+    }
+   },
+   {
+    "s": "Un giorno decisero di giocare a calcio per decidere chi fosse il miglior giocatore.",
+    "st": {
+     "fa": "یک روز تصمیم گرفتند فوتبال بازی کنند تا ببینند کدام بهتر بازی می‌کند."
+    }
+   },
+   {
+    "s": "Andarono in un campo da calcio e cominciarono la partita.",
+    "st": {
+     "fa": "به زمین فوتبال رفتند و بازی را شروع کردند."
+    }
+   },
+   {
+    "s": "Pollo era veloce, ma Millepiedi di più.",
+    "st": {
+     "fa": "مرغ سریع بود، اما هزارپا سریع‌تر بود."
+    }
+   },
+   {
+    "s": "Pollo calciava lontano, ma Millepiedi di più.",
+    "st": {
+     "fa": "مرغ توپ را دور می‌زد، اما هزارپا دورتر می‌زد."
+    }
+   },
+   {
+    "s": "Pollo cominciò a mettere il broncio.",
+    "st": {
+     "fa": "مرغ کم‌کم اخم کرد."
+    }
+   },
+   {
+    "s": "Decisero di giocare i rigori.",
+    "st": {
+     "fa": "تصمیم گرفتند پنالتی بزنند."
+    }
+   },
+   {
+    "s": "Millepiedi andò in porta per primo.",
+    "st": {
+     "fa": "اول هزارپا دروازه‌بان شد."
+    }
+   },
+   {
+    "s": "Pollo segnò solo un gol.",
+    "st": {
+     "fa": "مرغ فقط یک گل زد."
+    }
+   },
+   {
+    "s": "Poi fu il suo turno in porta.",
+    "st": {
+     "fa": "بعد نوبت مرغ شد که دروازه‌بان باشد."
+    }
+   },
+   {
+    "s": "Millepiedi calciò la palla e segnò.",
+    "st": {
+     "fa": "هزارپا توپ را زد و گل شد."
+    }
+   },
+   {
+    "s": "Poi dribblò e segnò ancora.",
+    "st": {
+     "fa": "هزارپا دریبل زد و باز گل زد."
+    }
+   },
+   {
+    "s": "Poi tirò un colpo di testa e segnò.",
+    "st": {
+     "fa": "هزارپا با سر توپ را زد و گل شد."
+    }
+   },
+   {
+    "s": "Millepiedi segnò cinque gol.",
+    "st": {
+     "fa": "هزارپا پنج گل زد."
+    }
+   },
+   {
+    "s": "Pollo era furioso di aver perso.",
+    "st": {
+     "fa": "مرغ از باختن خیلی عصبانی بود."
+    }
+   },
+   {
+    "s": "Era proprio un pessimo perdente.",
+    "st": {
+     "fa": "او بازندهٔ بدی بود."
+    }
+   },
+   {
+    "s": "Millepiedi cominciò a ridere perché il suo amico ne stava facendo una tragedia.",
+    "st": {
+     "fa": "هزارپا خندید، چون دوستش جاروجنجال راه انداخته بود."
+    }
+   },
+   {
+    "s": "Pollo era così arrabbiato che aprì il suo becco e ingoiò Millepiedi.",
+    "st": {
+     "fa": "مرغ آن‌قدر عصبانی شد که منقارش را باز کرد و هزارپا را قورت داد."
+    }
+   },
+   {
+    "s": "Mentre Pollo camminava verso casa, incontrò Mamma Millepiedi.",
+    "st": {
+     "fa": "مرغ در راه خانه به مامان هزارپا برخورد."
+    }
+   },
+   {
+    "s": "\"Hai per caso visto mio figlio?\"",
+    "st": {
+     "fa": "«پسرم را ندیده‌ای؟»"
+    }
+   },
+   {
+    "s": "Pollo non disse nulla.",
+    "st": {
+     "fa": "مرغ چیزی نگفت."
+    }
+   },
+   {
+    "s": "Mamma Millepiedi era preoccupata.",
+    "st": {
+     "fa": "اما مامان هزارپا نگران بود."
+    }
+   },
+   {
+    "s": "Poi, Mamma Millepiedi udì una piccola voce.",
+    "st": {
+     "fa": "بعد مامان هزارپا صدای ضعیفی شنید."
+    }
+   },
+   {
+    "s": "\"Aiutami Mamma!\" pianse.",
+    "st": {
+     "fa": "صدا فریاد زد: «کمکم کن، مامان!»"
+    }
+   },
+   {
+    "s": "Mamma Millepiedi si guardò intorno e ascoltò attentamente.",
+    "st": {
+     "fa": "مامان هزارپا دور و برش را نگاه کرد و با دقت گوش داد."
+    }
+   },
+   {
+    "s": "La voce veniva da dentro Pollo.",
+    "st": {
+     "fa": "صدا از داخل مرغ می‌آمد."
+    }
+   },
+   {
+    "s": "Mamma Millepiedi urlò.",
+    "st": {
+     "fa": "مامان هزارپا داد زد."
+    }
+   },
+   {
+    "s": "\"Usa il tuo potere speciale bambino mio!\"",
+    "st": {
+     "fa": "«از قدرت ویژه‌ات استفاده کن، بچه‌جانم!»"
+    }
+   },
+   {
+    "s": "I millepiedi possono avere un cattivo odore e un sapore orribile.",
+    "st": {
+     "fa": "هزارپاها می‌توانند بوی بد و مزهٔ وحشتناکی داشته باشند."
+    }
+   },
+   {
+    "s": "Pollo cominciò a sentirsi male.",
+    "st": {
+     "fa": "حال مرغ بد شد."
+    }
+   },
+   {
+    "s": "Pollo ruttò.",
+    "st": {
+     "fa": "مرغ آروغ زد."
+    }
+   },
+   {
+    "s": "Poi ingoiò e poi sputò.",
+    "st": {
+     "fa": "بعد قورت داد و تف کرد."
+    }
+   },
+   {
+    "s": "Poi starnutì e tossì.",
+    "st": {
+     "fa": "بعد عطسه و سرفه کرد."
+    }
+   },
+   {
+    "s": "E tossì.",
+    "st": {
+     "fa": "و باز سرفه کرد."
+    }
+   },
+   {
+    "s": "Millepiedi era disgustoso!",
+    "st": {
+     "fa": "هزارپا حال‌به‌هم‌زن بود!"
+    }
+   },
+   {
+    "s": "Pollo tossì finché non sputò fuori Millepiedi, che era nel suo stomaco.",
+    "st": {
+     "fa": "مرغ آن‌قدر سرفه کرد تا هزارپا از شکمش بیرون آمد."
+    }
+   },
+   {
+    "s": "Mamma Millepiedi e il suo bambino strisciarono su un albero per nascondersi.",
+    "st": {
+     "fa": "مامان هزارپا و بچه‌اش از درختی بالا رفتند تا پنهان شوند."
+    }
+   },
+   {
+    "s": "Da quel momento, polli e millepiedi sono nemici.",
+    "st": {
+     "fa": "از آن زمان، مرغ‌ها و هزارپاها دشمن هم‌اند."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0158",
+  "title": "Gallina e Aquila",
+  "body": "Tanto tempo fa, Gallina e Aquila erano amiche. Vivevano in pace insieme a tutti gli altri uccelli. Nessuno di loro poteva volare.\n\nUn giorno, arrivò una carestia. Aquila dovette camminare molto lontano per trovare del cibo. Tornò molto stanca. \"Ci deve essere un modo più facile per viaggiare!\" disse.\n\nDopo una buona notte di sonno e riposo, Gallina ebbe un'idea brillante. Cominciò a collezionare le piume cadute dai loro amici uccelli. \"Cuciamole insieme sopra le nostre piume,\" disse. \"Forse questo ti renderà più facile viaggiare.\"\n\nAquila era l'unica nel villaggio a possedere un ago, quindi cominciò a cucire per prima. Si fece un paio di bellissime ali e volò in alto, al di sopra di Gallina. Gallina prese in prestito l'ago, ma si stancò presto di cucire. Lasciò l'ago sulla mensola e andò in cucina a preparare da mangiare per i suoi piccini.\n\nMa gli altri uccelli videro Aquila volare via. Chiesero a Gallina di prestare loro l'ago per farsi delle ali anche loro. Presto ci furono milioni di uccelli che volavano per tutto il cielo.\n\nQuando l'ultimo uccello restituì l'ago prestato, Gallina non c'era. Perciò i suoi figli presero l'ago e cominciarono a giocare con esso. Quando si stancarono, lasciarono l'ago nella sabbia.\n\nQuel pomeriggio, Aquila tornò. Chiese l'ago perché doveva sistemare delle piume che si erano staccate durante il volo. Gallina guardò sulla mensola. Cercò in cucina. Guardò nel cortile. Ma l'ago non era da nessuna parte.\n\n\"Dammi solo un giorno,\" implorò Gallina. \"Poi potrai aggiustare la tua ala e volare di nuovo a prendere del cibo.\" \"Solo un altro giorno!\" rispose Aquila. \"Se non riesci a trovare l'ago, mi dovrai dare uno dei tuoi pulcini come pagamento.\"\n\nQuando Aquila tornò il giorno dopo, trovò Gallina a raspare nella sabbia, ma nessun ago. Aquila volò basso velocissima e acchiappò uno dei pulcini. Ed è per questo che ora, ogni volta che Aquila appare, trova Gallina a raspare nella sabbia in cerca dell'ago.\n\nAppena l'ombra delle ali di Aquila si proietta sul suolo, Gallina avvisa i suoi pulcini. \"State alla larga dalla terra secca e spiazzata!\" E loro rispondono: \"Non siamo sciocchi. Scapperemo.\"\n\n---\n\nTesto: Ann Nduku. Illustrazioni: Wiehan de Jager. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0158/",
+  "image": "images/storybooks/sb-0158.jpg",
+  "sentences": [
+   {
+    "s": "Tanto tempo fa, Gallina e Aquila erano amiche.",
+    "st": {
+     "fa": "خیلی وقت پیش، مرغ و عقاب دوست بودند."
+    }
+   },
+   {
+    "s": "Vivevano in pace insieme a tutti gli altri uccelli.",
+    "st": {
+     "fa": "آن‌ها با همهٔ پرنده‌های دیگر در آرامش زندگی می‌کردند."
+    }
+   },
+   {
+    "s": "Nessuno di loro poteva volare.",
+    "st": {
+     "fa": "هیچ‌کدامشان نمی‌توانست پرواز کند."
+    }
+   },
+   {
+    "s": "Un giorno, arrivò una carestia.",
+    "st": {
+     "fa": "یک روز قحطی آمد."
+    }
+   },
+   {
+    "s": "Aquila dovette camminare molto lontano per trovare del cibo.",
+    "st": {
+     "fa": "عقاب مجبور شد برای پیدا کردن غذا راه خیلی دوری برود."
+    }
+   },
+   {
+    "s": "Tornò molto stanca.",
+    "st": {
+     "fa": "خیلی خسته برگشت."
+    }
+   },
+   {
+    "s": "\"Ci deve essere un modo più facile per viaggiare!\" disse.",
+    "st": {
+     "fa": "گفت: «باید راه آسان‌تری برای سفر باشد!»"
+    }
+   },
+   {
+    "s": "Dopo una buona notte di sonno e riposo, Gallina ebbe un'idea brillante.",
+    "st": {
+     "fa": "بعد از یک خواب خوب، فکر درخشانی به سر مرغ زد."
+    }
+   },
+   {
+    "s": "Cominciò a collezionare le piume cadute dai loro amici uccelli.",
+    "st": {
+     "fa": "او شروع کرد به جمع کردن پرهایی که از دوستان پرنده‌شان افتاده بود."
+    }
+   },
+   {
+    "s": "\"Cuciamole insieme sopra le nostre piume,\" disse.",
+    "st": {
+     "fa": "گفت: «بیا آن‌ها را روی پرهای خودمان بدوزیم."
+    }
+   },
+   {
+    "s": "\"Forse questo ti renderà più facile viaggiare.\"",
+    "st": {
+     "fa": "شاید این‌طور سفر کردن آسان‌تر شود.»"
+    }
+   },
+   {
+    "s": "Aquila era l'unica nel villaggio a possedere un ago, quindi cominciò a cucire per prima.",
+    "st": {
+     "fa": "عقاب تنها کسی بود که در روستا سوزن داشت، برای همین اول او شروع به دوختن کرد."
+    }
+   },
+   {
+    "s": "Si fece un paio di bellissime ali e volò in alto, al di sopra di Gallina.",
+    "st": {
+     "fa": "یک جفت بال زیبا برای خودش درست کرد و خیلی بالاتر از مرغ پرواز کرد."
+    }
+   },
+   {
+    "s": "Gallina prese in prestito l'ago, ma si stancò presto di cucire.",
+    "st": {
+     "fa": "مرغ سوزن را قرض گرفت، اما زود از دوختن خسته شد."
+    }
+   },
+   {
+    "s": "Lasciò l'ago sulla mensola e andò in cucina a preparare da mangiare per i suoi piccini.",
+    "st": {
+     "fa": "سوزن را روی کمد گذاشت و رفت برای بچه‌هایش غذا درست کند."
+    }
+   },
+   {
+    "s": "Ma gli altri uccelli videro Aquila volare via.",
+    "st": {
+     "fa": "اما پرنده‌های دیگر دیدند که عقاب پرواز کرد و رفت."
+    }
+   },
+   {
+    "s": "Chiesero a Gallina di prestare loro l'ago per farsi delle ali anche loro.",
+    "st": {
+     "fa": "از مرغ خواستند سوزن را قرض بدهد تا آن‌ها هم برای خودشان بال بدوزند."
+    }
+   },
+   {
+    "s": "Presto ci furono milioni di uccelli che volavano per tutto il cielo.",
+    "st": {
+     "fa": "خیلی زود میلیون‌ها پرنده در آسمان پرواز می‌کردند."
+    }
+   },
+   {
+    "s": "Quando l'ultimo uccello restituì l'ago prestato, Gallina non c'era.",
+    "st": {
+     "fa": "وقتی آخرین پرنده سوزن را پس آورد، مرغ خانه نبود."
+    }
+   },
+   {
+    "s": "Perciò i suoi figli presero l'ago e cominciarono a giocare con esso.",
+    "st": {
+     "fa": "برای همین بچه‌هایش سوزن را برداشتند و با آن بازی کردند."
+    }
+   },
+   {
+    "s": "Quando si stancarono, lasciarono l'ago nella sabbia.",
+    "st": {
+     "fa": "وقتی از بازی خسته شدند، سوزن را روی خاک رها کردند."
+    }
+   },
+   {
+    "s": "Quel pomeriggio, Aquila tornò.",
+    "st": {
+     "fa": "همان روز بعدازظهر عقاب برگشت."
+    }
+   },
+   {
+    "s": "Chiese l'ago perché doveva sistemare delle piume che si erano staccate durante il volo.",
+    "st": {
+     "fa": "سوزن را خواست تا چند پری را که در پرواز کنده شده بود درست کند."
+    }
+   },
+   {
+    "s": "Gallina guardò sulla mensola.",
+    "st": {
+     "fa": "مرغ روی تاقچه را نگاه کرد."
+    }
+   },
+   {
+    "s": "Cercò in cucina.",
+    "st": {
+     "fa": "آشپزخانه را گشت."
+    }
+   },
+   {
+    "s": "Guardò nel cortile.",
+    "st": {
+     "fa": "حیاط را نگاه کرد."
+    }
+   },
+   {
+    "s": "Ma l'ago non era da nessuna parte.",
+    "st": {
+     "fa": "اما سوزن هیچ‌جا نبود."
+    }
+   },
+   {
+    "s": "\"Dammi solo un giorno,\" implorò Gallina.",
+    "st": {
+     "fa": "مرغ به عقاب التماس کرد: «فقط یک روز به من وقت بده تا سوزن را پیدا کنم."
+    }
+   },
+   {
+    "s": "\"Poi potrai aggiustare la tua ala e volare di nuovo a prendere del cibo.\"",
+    "st": {
+     "fa": "بعد می‌توانی بال‌هایت را درست کنی و دنبال غذا پرواز کنی.»"
+    }
+   },
+   {
+    "s": "\"Solo un altro giorno!\" rispose Aquila.",
+    "st": {
+     "fa": "عقاب گفت: «فقط یک روز."
+    }
+   },
+   {
+    "s": "\"Se non riesci a trovare l'ago, mi dovrai dare uno dei tuoi pulcini come pagamento.\"",
+    "st": {
+     "fa": "اگر سوزن را پیدا نکنی، باید یکی از جوجه‌هایت را به جای آن به من بدهی.»"
+    }
+   },
+   {
+    "s": "Quando Aquila tornò il giorno dopo, trovò Gallina a raspare nella sabbia, ma nessun ago.",
+    "st": {
+     "fa": "وقتی عقاب روز بعد برگشت، دید مرغ خاک را می‌کاود، اما سوزنی در کار نیست."
+    }
+   },
+   {
+    "s": "Aquila volò basso velocissima e acchiappò uno dei pulcini.",
+    "st": {
+     "fa": "عقاب با سرعت پایین آمد، یکی از جوجه‌ها را گرفت و برد."
+    }
+   },
+   {
+    "s": "Ed è per questo che ora, ogni volta che Aquila appare, trova Gallina a raspare nella sabbia in cerca dell'ago.",
+    "st": {
+     "fa": "از آن به بعد، هر بار که عقاب پیدایش می‌شود، مرغ را می‌بیند که خاک را برای پیدا کردن سوزن می‌کاود."
+    }
+   },
+   {
+    "s": "Appena l'ombra delle ali di Aquila si proietta sul suolo, Gallina avvisa i suoi pulcini.",
+    "st": {
+     "fa": "همین که سایهٔ بال‌های عقاب روی زمین می‌افتد، مرغ به جوجه‌هایش هشدار می‌دهد."
+    }
+   },
+   {
+    "s": "\"State alla larga dalla terra secca e spiazzata!\"",
+    "st": {
+     "fa": "«از زمین خشک و باز دور بمانید!»"
+    }
+   },
+   {
+    "s": "E loro rispondono: \"Non siamo sciocchi.",
+    "st": {
+     "fa": "و آن‌ها جواب می‌دهند: «ما نادان نیستیم."
+    }
+   },
+   {
+    "s": "Scapperemo.\"",
+    "st": {
+     "fa": "فرار می‌کنیم.»"
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0201",
+  "title": "Bimbo asino",
+  "body": "Fu una piccola bimba a vedere per prima la misteriosa figura in lontananza.\n\nMan mano che la figura si avvicinava, vide che si trattava di una donna che stava per partorire.\n\nTimida ma coraggiosa, la bimba si avvicinò alla donna. \"Dobbiamo tenerla con noi,\" decise la gente della piccola bimba. \"Terremo lei e il suo bimbo al sicuro.\"\n\nIl bimbo stava arrivando. \"Spingi!\" \"Portate delle coperte!\" \"Acqua!\" \"SPINGIIIIII!!\"\n\nMa quando videro il bimbo tutti fecero un salto indietro scioccati. \"Un asino?!?\"\n\nTutti cominciarono a discutere. \"Avevamo detto che li avremmo tenuti al sicuro e questo è quello che faremo!\" dissero alcuni. \"Ma ci porteranno sfortuna!\" dissero altri.\n\nAl che, la donna si ritrovò da sola di nuovo. Si chiese cosa fare con questo strano bimbo. Si chiese cosa fare con se stessa.\n\nMa alla fine dovette accettare che quello era suo figlio e che lei era sua madre.\n\nOra, se il bimbo fosse rimasto sempre così piccolo, tutto sarebbe stato diverso. Ma il bimbo asino crebbe e crebbe finché non poté più stare sulle spalle della mamma. E per quanto lei ci provasse, non poteva comportarsi come un essere umano. Sua madre era spesso stanca e frustrata. A volte gli faceva fare lavori da bestia.\n\nConfusione e rabbia crebbero dentro Asino. Non poteva fare questo, non poteva fare quello. Non poteva essere così e non poteva essere cosà. Un giorno si arrabbiò così tanto che scalciò al suolo sua madre.\n\nAsino si vergognò. Cominciò a correre via il più veloce e lontano che poté.\n\nQuando smise di correre, era notte e Asino si era perso. \"Hi-ho?\" ragliò nell'oscurità. \"Hi-ho?\" rispose l'eco. Era da solo. Si acciambellò e si addormentò in un sonno profondo e tormentato.\n\nAsino si svegliò e trovò uno strano vecchio che lo osservava. Asino lo guardò negli occhi e cominciò a sentire un barlume di speranza.\n\nAsino andò a vivere con il vecchio che gli insegnò tanti modi diversi per sopravvivere. Asino ascoltava e imparava e lo stesso valeva per il vecchio. Si aiutavano a vicenda e ridevano insieme.\n\nUna mattina, il vecchio chiese a Asino di portarlo in cima ad una montagna.\n\nAl di sopra delle nuvole si addormentarono. Asino sognò che sua madre era ammalata e lo chiamava. E quando si svegliò...\n\n...le nuvole erano sparite insieme al suo amico, il vecchio.\n\nAsino finalmente capì cosa doveva fare.\n\nAsino trovò sua madre, da sola che piangeva la scomparsa di suo figlio. Si fissarono a vicenda a lungo. E poi si abbracciarono molto forte.\n\nIl bambino asino e sua madre crebbero insieme e trovarono tanti modi per vivere l'uno accanto all'altra. Lentamente, intorno a loro, altre famiglie cominciarono a sistemarsi.\n\n---\n\nTesto: Lindiwe Matshikiza. Illustrazioni: Meghan Judge. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 4.0 (creativecommons.org/licenses/by/4.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0201/",
+  "image": "images/storybooks/sb-0201.jpg",
+  "sentences": [
+   {
+    "s": "Fu una piccola bimba a vedere per prima la misteriosa figura in lontananza.",
+    "st": {
+     "fa": "دختر کوچکی اولین کسی بود که از دور پیکر مرموزی را دید."
+    }
+   },
+   {
+    "s": "Man mano che la figura si avvicinava, vide che si trattava di una donna che stava per partorire.",
+    "st": {
+     "fa": "وقتی آن پیکر نزدیک‌تر شد، دختر دید که زنی باردار است و زایمانش نزدیک است."
+    }
+   },
+   {
+    "s": "Timida ma coraggiosa, la bimba si avvicinò alla donna.",
+    "st": {
+     "fa": "دختر کوچک، خجالتی اما شجاع، به زن نزدیک شد."
+    }
+   },
+   {
+    "s": "\"Dobbiamo tenerla con noi,\" decise la gente della piccola bimba.",
+    "st": {
+     "fa": "خانوادهٔ دختر تصمیم گرفتند: «باید از او مراقبت کنیم."
+    }
+   },
+   {
+    "s": "\"Terremo lei e il suo bimbo al sicuro.\"",
+    "st": {
+     "fa": "او و بچه‌اش پیش ما در امان خواهند بود.»"
+    }
+   },
+   {
+    "s": "Il bimbo stava arrivando.",
+    "st": {
+     "fa": "خیلی زود وقت به دنیا آمدن بچه شد."
+    }
+   },
+   {
+    "s": "\"Spingi!\"",
+    "st": {
+     "fa": "«زور بزن!»"
+    }
+   },
+   {
+    "s": "\"Portate delle coperte!\"",
+    "st": {
+     "fa": "«پتو بیاورید!»"
+    }
+   },
+   {
+    "s": "\"Acqua!\"",
+    "st": {
+     "fa": "«آب!»"
+    }
+   },
+   {
+    "s": "\"SPINGIIIIII!!\"",
+    "st": {
+     "fa": "«زوووور بزن!»"
+    }
+   },
+   {
+    "s": "Ma quando videro il bimbo tutti fecero un salto indietro scioccati.",
+    "st": {
+     "fa": "اما وقتی نوزاد را دیدند، همه یکه خوردند."
+    }
+   },
+   {
+    "s": "\"Un asino?!?\"",
+    "st": {
+     "fa": "«یک خر؟!»"
+    }
+   },
+   {
+    "s": "Tutti cominciarono a discutere.",
+    "st": {
+     "fa": "همه شروع کردند به بحث کردن."
+    }
+   },
+   {
+    "s": "\"Avevamo detto che li avremmo tenuti al sicuro e questo è quello che faremo!\" dissero alcuni.",
+    "st": {
+     "fa": "بعضی‌ها گفتند: «قول دادیم از مادر و بچه‌اش مراقبت کنیم و همین کار را می‌کنیم.»"
+    }
+   },
+   {
+    "s": "\"Ma ci porteranno sfortuna!\" dissero altri.",
+    "st": {
+     "fa": "بعضی دیگر گفتند: «اما آن‌ها برایمان بدشانسی می‌آورند!»"
+    }
+   },
+   {
+    "s": "Al che, la donna si ritrovò da sola di nuovo.",
+    "st": {
+     "fa": "این‌طور شد که زن دوباره تنها ماند."
+    }
+   },
+   {
+    "s": "Si chiese cosa fare con questo strano bimbo.",
+    "st": {
+     "fa": "نمی‌دانست با این بچهٔ عجیب چه کند."
+    }
+   },
+   {
+    "s": "Si chiese cosa fare con se stessa.",
+    "st": {
+     "fa": "نمی‌دانست با خودش چه کند."
+    }
+   },
+   {
+    "s": "Ma alla fine dovette accettare che quello era suo figlio e che lei era sua madre.",
+    "st": {
+     "fa": "اما سرانجام باید می‌پذیرفت که این بچهٔ اوست و او مادرش است."
+    }
+   },
+   {
+    "s": "Ora, se il bimbo fosse rimasto sempre così piccolo, tutto sarebbe stato diverso.",
+    "st": {
+     "fa": "اگر بچه به همان کوچکی می‌ماند، همه‌چیز فرق می‌کرد."
+    }
+   },
+   {
+    "s": "Ma il bimbo asino crebbe e crebbe finché non poté più stare sulle spalle della mamma.",
+    "st": {
+     "fa": "اما بچه‌خر بزرگ و بزرگ‌تر شد تا اینکه دیگر مادرش نمی‌توانست او را به پشتش ببندد."
+    }
+   },
+   {
+    "s": "E per quanto lei ci provasse, non poteva comportarsi come un essere umano.",
+    "st": {
+     "fa": "و هرچقدر هم تلاش می‌کرد، نمی‌توانست مثل آدم‌ها رفتار کند."
+    }
+   },
+   {
+    "s": "Sua madre era spesso stanca e frustrata.",
+    "st": {
+     "fa": "مادرش بیشتر وقت‌ها خسته و کلافه بود."
+    }
+   },
+   {
+    "s": "A volte gli faceva fare lavori da bestia.",
+    "st": {
+     "fa": "گاهی او را به کار حیوان‌ها وامی‌داشت."
+    }
+   },
+   {
+    "s": "Confusione e rabbia crebbero dentro Asino.",
+    "st": {
+     "fa": "سردرگمی و خشم در دل خر بیشتر و بیشتر شد."
+    }
+   },
+   {
+    "s": "Non poteva fare questo, non poteva fare quello.",
+    "st": {
+     "fa": "نمی‌توانست این کار را بکند، نمی‌توانست آن کار را بکند."
+    }
+   },
+   {
+    "s": "Non poteva essere così e non poteva essere cosà.",
+    "st": {
+     "fa": "نمی‌توانست این‌طور باشد، نمی‌توانست آن‌طور باشد."
+    }
+   },
+   {
+    "s": "Un giorno si arrabbiò così tanto che scalciò al suolo sua madre.",
+    "st": {
+     "fa": "یک روز آن‌قدر عصبانی شد که با لگد مادرش را به زمین انداخت."
+    }
+   },
+   {
+    "s": "Asino si vergognò.",
+    "st": {
+     "fa": "خر خیلی خجالت کشید."
+    }
+   },
+   {
+    "s": "Cominciò a correre via il più veloce e lontano che poté.",
+    "st": {
+     "fa": "با تمام سرعت دوید و تا جایی که می‌توانست دور شد."
+    }
+   },
+   {
+    "s": "Quando smise di correre, era notte e Asino si era perso.",
+    "st": {
+     "fa": "وقتی از دویدن ایستاد، شب شده بود و خر گم شده بود."
+    }
+   },
+   {
+    "s": "\"Hi-ho?\" ragliò nell'oscurità.",
+    "st": {
+     "fa": "آهسته در تاریکی گفت: «عرعر؟»"
+    }
+   },
+   {
+    "s": "\"Hi-ho?\" rispose l'eco.",
+    "st": {
+     "fa": "پژواک صدایش جواب داد: «عرعر؟»"
+    }
+   },
+   {
+    "s": "Era da solo.",
+    "st": {
+     "fa": "او تنها بود."
+    }
+   },
+   {
+    "s": "Si acciambellò e si addormentò in un sonno profondo e tormentato.",
+    "st": {
+     "fa": "خودش را جمع کرد و به خوابی عمیق و ناآرام فرو رفت."
+    }
+   },
+   {
+    "s": "Asino si svegliò e trovò uno strano vecchio che lo osservava.",
+    "st": {
+     "fa": "وقتی خر بیدار شد، پیرمرد غریبه‌ای نگاهش می‌کرد."
+    }
+   },
+   {
+    "s": "Asino lo guardò negli occhi e cominciò a sentire un barlume di speranza.",
+    "st": {
+     "fa": "خر به چشم‌های او نگاه کرد و ذره‌ای امید در دلش پیدا شد."
+    }
+   },
+   {
+    "s": "Asino andò a vivere con il vecchio che gli insegnò tanti modi diversi per sopravvivere.",
+    "st": {
+     "fa": "خر رفت تا با پیرمرد زندگی کند و او راه‌های زیادی برای زنده ماندن یادش داد."
+    }
+   },
+   {
+    "s": "Asino ascoltava e imparava e lo stesso valeva per il vecchio.",
+    "st": {
+     "fa": "خر گوش می‌داد و یاد می‌گرفت، و پیرمرد هم همین‌طور."
+    }
+   },
+   {
+    "s": "Si aiutavano a vicenda e ridevano insieme.",
+    "st": {
+     "fa": "به هم کمک می‌کردند و با هم می‌خندیدند."
+    }
+   },
+   {
+    "s": "Una mattina, il vecchio chiese a Asino di portarlo in cima ad una montagna.",
+    "st": {
+     "fa": "یک روز صبح، پیرمرد از خر خواست او را به بالای کوهی ببرد."
+    }
+   },
+   {
+    "s": "Al di sopra delle nuvole si addormentarono.",
+    "st": {
+     "fa": "آن بالا، بالاتر از ابرها، خوابشان برد."
+    }
+   },
+   {
+    "s": "Asino sognò che sua madre era ammalata e lo chiamava.",
+    "st": {
+     "fa": "خر خواب دید که مادرش مریض است و صدایش می‌زند."
+    }
+   },
+   {
+    "s": "E quando si svegliò...",
+    "st": {
+     "fa": "و وقتی بیدار شد..."
+    }
+   },
+   {
+    "s": "...le nuvole erano sparite insieme al suo amico, il vecchio.",
+    "st": {
+     "fa": "...ابرها همراه با دوستش، پیرمرد، ناپدید شده بودند."
+    }
+   },
+   {
+    "s": "Asino finalmente capì cosa doveva fare.",
+    "st": {
+     "fa": "خر بالاخره فهمید چه باید بکند."
+    }
+   },
+   {
+    "s": "Asino trovò sua madre, da sola che piangeva la scomparsa di suo figlio.",
+    "st": {
+     "fa": "خر مادرش را پیدا کرد که تنها بود و برای بچهٔ گمشده‌اش گریه می‌کرد."
+    }
+   },
+   {
+    "s": "Si fissarono a vicenda a lungo.",
+    "st": {
+     "fa": "مدت زیادی به هم نگاه کردند."
+    }
+   },
+   {
+    "s": "E poi si abbracciarono molto forte.",
+    "st": {
+     "fa": "بعد همدیگر را محکم در آغوش گرفتند."
+    }
+   },
+   {
+    "s": "Il bambino asino e sua madre crebbero insieme e trovarono tanti modi per vivere l'uno accanto all'altra.",
+    "st": {
+     "fa": "بچه‌خر و مادرش با هم رشد کرده‌اند و راه زندگی کنار هم را یاد گرفته‌اند."
+    }
+   },
+   {
+    "s": "Lentamente, intorno a loro, altre famiglie cominciarono a sistemarsi.",
+    "st": {
+     "fa": "کم‌کم خانواده‌های دیگری هم آمدند و دور و برشان ساکن شدند."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0315",
+  "title": "La canzone di Sakima",
+  "body": "Sakima viveva con i suoi genitori e sua sorella di quattro anni. Vivevano nella terra di un uomo molto ricco. La loro capanna di paglia era alla fine di una fila d'alberi.\n\nQuando Sakima aveva tre anni, si ammalò e perse la vista. Sakima era un ragazzo pieno di talento.\n\nSakima faceva tante cose che gli altri bambini di sei anni non facevano. Per esempio, lui poteva sedersi con i membri più anziani del villaggio e discutere questioni importanti.\n\nI genitori di Sakima lavoravano nella casa dell'uomo ricco. Uscivano di casa la mattina presto e tornavano la sera tardi. Sakima veniva lasciato con la sorellina piccola.\n\nSakima amava cantare canzoni. Un giorno sua madre gli chiese: \"Dove impari queste canzoni, Sakima?\"\n\nSakima rispose: \"Mi vengono e basta madre. Le sento nella mia testa e poi le canto.\"\n\nA Sakima piaceva cantare per la sua sorellina, specialmente se lei aveva fame. Sua sorella lo ascoltava cantare la sua canzone preferita. E ondeggiava al ritmo di quella melodia rilassante.\n\n\"Puoi cantare ancora e ancora, Sakima?\" lo pregava sua sorella. Sakima accettava e la cantava e ricantava.\n\nUna sera, quando i suoi genitori tornarono a casa, erano molto silenziosi. Sakima sapeva che c'era qualcosa che non andava.\n\n\"Cosa succede, Mamma, Papà?\" chiese Sakima. Sakima scoprì che il figlio dell'uomo ricco era scomparso. L'uomo era molto triste e solo.\n\n\"Io posso cantare per lui, potrebbe renderlo felice di nuovo,\" disse Sakima ai suoi genitori. Ma i suoi genitori non gli diedero retta. \"Lui è molto ricco, tu sei solo un ragazzo cieco. Pensi che la tua canzone lo aiuterà?\"\n\nTuttavia, Sakima non si arrese. La sua sorellina lo appoggiò. Disse: \"Le canzoni di Sakima mi calmano quando sono affamata. Calmeranno anche l'uomo ricco.\"\n\nIl giorno seguente, Sakima chiese alla sorellina di accompagnarlo alla casa dell'uomo ricco.\n\nSi fermò sotto una grande finestra e cominciò a cantare la sua canzone preferita. Lentamente, la testa dell'uomo ricco cominciò a mostrarsi attraverso la finestra.\n\nI lavoratori smisero di fare quello che stavano facendo e ascoltarono la bellissima canzone di Sakima. Ma un uomo disse: \"Nessuno è stato in grado di consolare il capo. Questo ragazzo cieco pensa di potercela fare?\"\n\nSakima finì di cantare la sua canzone e si girò per andarsene. Ma l'uomo ricco uscì fuori di corsa e disse: \"Per favore, canta ancora.\"\n\nIn quell'esatto momento, due uomini arrivarono portando qualcuno su una barella. Avevano trovato il figlio dell'uomo ricco: era stato picchiato e lasciato sul ciglio della strada.\n\nL'uomo ricco fu felicissimo di rivedere suo figlio. Ricompensò Sakima per averlo consolato. Portò suo figlio e Sakima in ospedale, così che potessero curare la sua vista.\n\n---\n\nTesto: Ursula Nafula. Illustrazioni: Peris Wachuka. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 4.0 (creativecommons.org/licenses/by/4.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0315/",
+  "image": "images/storybooks/sb-0315.jpg",
+  "sentences": [
+   {
+    "s": "Sakima viveva con i suoi genitori e sua sorella di quattro anni.",
+    "st": {
+     "fa": "ساکیما با پدر و مادر و خواهر چهارساله‌اش زندگی می‌کرد."
+    }
+   },
+   {
+    "s": "Vivevano nella terra di un uomo molto ricco.",
+    "st": {
+     "fa": "آن‌ها در زمین مرد ثروتمندی زندگی می‌کردند."
+    }
+   },
+   {
+    "s": "La loro capanna di paglia era alla fine di una fila d'alberi.",
+    "st": {
+     "fa": "کلبهٔ کاهی‌شان در انتهای یک ردیف درخت بود."
+    }
+   },
+   {
+    "s": "Quando Sakima aveva tre anni, si ammalò e perse la vista.",
+    "st": {
+     "fa": "وقتی ساکیما سه‌ساله بود، مریض شد و بینایی‌اش را از دست داد."
+    }
+   },
+   {
+    "s": "Sakima era un ragazzo pieno di talento.",
+    "st": {
+     "fa": "ساکیما پسر بااستعدادی بود."
+    }
+   },
+   {
+    "s": "Sakima faceva tante cose che gli altri bambini di sei anni non facevano.",
+    "st": {
+     "fa": "ساکیما کارهای زیادی می‌کرد که پسرهای شش‌سالهٔ دیگر نمی‌کردند."
+    }
+   },
+   {
+    "s": "Per esempio, lui poteva sedersi con i membri più anziani del villaggio e discutere questioni importanti.",
+    "st": {
+     "fa": "مثلاً می‌توانست با بزرگ‌ترهای روستا بنشیند و دربارهٔ موضوع‌های مهم حرف بزند."
+    }
+   },
+   {
+    "s": "I genitori di Sakima lavoravano nella casa dell'uomo ricco.",
+    "st": {
+     "fa": "پدر و مادر ساکیما در خانهٔ مرد ثروتمند کار می‌کردند."
+    }
+   },
+   {
+    "s": "Uscivano di casa la mattina presto e tornavano la sera tardi.",
+    "st": {
+     "fa": "صبح زود از خانه بیرون می‌رفتند و شب دیر برمی‌گشتند."
+    }
+   },
+   {
+    "s": "Sakima veniva lasciato con la sorellina piccola.",
+    "st": {
+     "fa": "ساکیما پیش خواهر کوچکش می‌ماند."
+    }
+   },
+   {
+    "s": "Sakima amava cantare canzoni.",
+    "st": {
+     "fa": "ساکیما عاشق آواز خواندن بود."
+    }
+   },
+   {
+    "s": "Un giorno sua madre gli chiese: \"Dove impari queste canzoni, Sakima?\"",
+    "st": {
+     "fa": "یک روز مادرش از او پرسید: «این آوازها را از کجا یاد می‌گیری، ساکیما؟»"
+    }
+   },
+   {
+    "s": "Sakima rispose: \"Mi vengono e basta madre.",
+    "st": {
+     "fa": "ساکیما جواب داد: «خودشان می‌آیند، مادر."
+    }
+   },
+   {
+    "s": "Le sento nella mia testa e poi le canto.\"",
+    "st": {
+     "fa": "آن‌ها را در سرم می‌شنوم و بعد می‌خوانم.»"
+    }
+   },
+   {
+    "s": "A Sakima piaceva cantare per la sua sorellina, specialmente se lei aveva fame.",
+    "st": {
+     "fa": "ساکیما دوست داشت برای خواهر کوچکش بخواند، مخصوصاً وقتی خواهرش گرسنه بود."
+    }
+   },
+   {
+    "s": "Sua sorella lo ascoltava cantare la sua canzone preferita.",
+    "st": {
+     "fa": "خواهرش به آواز دلخواه ساکیما گوش می‌داد."
+    }
+   },
+   {
+    "s": "E ondeggiava al ritmo di quella melodia rilassante.",
+    "st": {
+     "fa": "و با آن آهنگ آرام‌بخش تکان می‌خورد."
+    }
+   },
+   {
+    "s": "\"Puoi cantare ancora e ancora, Sakima?\" lo pregava sua sorella.",
+    "st": {
+     "fa": "خواهرش التماس می‌کرد: «می‌شود دوباره و دوباره بخوانی، ساکیما؟»"
+    }
+   },
+   {
+    "s": "Sakima accettava e la cantava e ricantava.",
+    "st": {
+     "fa": "ساکیما قبول می‌کرد و بارها و بارها می‌خواند."
+    }
+   },
+   {
+    "s": "Una sera, quando i suoi genitori tornarono a casa, erano molto silenziosi.",
+    "st": {
+     "fa": "یک شب که پدر و مادرش از کار برگشتند، خیلی ساکت بودند."
+    }
+   },
+   {
+    "s": "Sakima sapeva che c'era qualcosa che non andava.",
+    "st": {
+     "fa": "ساکیما فهمید که اتفاقی افتاده است."
+    }
+   },
+   {
+    "s": "\"Cosa succede, Mamma, Papà?\" chiese Sakima.",
+    "st": {
+     "fa": "ساکیما پرسید: «چه شده، مادر، پدر؟»"
+    }
+   },
+   {
+    "s": "Sakima scoprì che il figlio dell'uomo ricco era scomparso.",
+    "st": {
+     "fa": "ساکیما فهمید که پسر مرد ثروتمند گم شده است."
+    }
+   },
+   {
+    "s": "L'uomo era molto triste e solo.",
+    "st": {
+     "fa": "آن مرد خیلی غمگین و تنها بود."
+    }
+   },
+   {
+    "s": "\"Io posso cantare per lui, potrebbe renderlo felice di nuovo,\" disse Sakima ai suoi genitori.",
+    "st": {
+     "fa": "ساکیما به پدر و مادرش گفت: «من می‌توانم برایش بخوانم، شاید دوباره خوشحال شود.»"
+    }
+   },
+   {
+    "s": "Ma i suoi genitori non gli diedero retta.",
+    "st": {
+     "fa": "اما پدر و مادرش به حرفش توجه نکردند."
+    }
+   },
+   {
+    "s": "\"Lui è molto ricco, tu sei solo un ragazzo cieco.",
+    "st": {
+     "fa": "«او خیلی ثروتمند است، تو فقط یک پسر نابینایی."
+    }
+   },
+   {
+    "s": "Pensi che la tua canzone lo aiuterà?\"",
+    "st": {
+     "fa": "فکر می‌کنی آواز تو کمکش می‌کند؟»"
+    }
+   },
+   {
+    "s": "Tuttavia, Sakima non si arrese.",
+    "st": {
+     "fa": "اما ساکیما تسلیم نشد."
+    }
+   },
+   {
+    "s": "La sua sorellina lo appoggiò.",
+    "st": {
+     "fa": "خواهر کوچکش از او حمایت کرد."
+    }
+   },
+   {
+    "s": "Disse: \"Le canzoni di Sakima mi calmano quando sono affamata.",
+    "st": {
+     "fa": "او گفت: «آوازهای ساکیما وقتی گرسنه‌ام آرامم می‌کند."
+    }
+   },
+   {
+    "s": "Calmeranno anche l'uomo ricco.\"",
+    "st": {
+     "fa": "مرد ثروتمند را هم آرام می‌کند.»"
+    }
+   },
+   {
+    "s": "Il giorno seguente, Sakima chiese alla sorellina di accompagnarlo alla casa dell'uomo ricco.",
+    "st": {
+     "fa": "روز بعد، ساکیما از خواهر کوچکش خواست او را به خانهٔ مرد ثروتمند ببرد."
+    }
+   },
+   {
+    "s": "Si fermò sotto una grande finestra e cominciò a cantare la sua canzone preferita.",
+    "st": {
+     "fa": "او زیر پنجرهٔ بزرگی ایستاد و شروع کرد به خواندن آواز دلخواهش."
+    }
+   },
+   {
+    "s": "Lentamente, la testa dell'uomo ricco cominciò a mostrarsi attraverso la finestra.",
+    "st": {
+     "fa": "کم‌کم سر مرد ثروتمند از پنجرهٔ بزرگ پیدا شد."
+    }
+   },
+   {
+    "s": "I lavoratori smisero di fare quello che stavano facendo e ascoltarono la bellissima canzone di Sakima.",
+    "st": {
+     "fa": "کارگرها دست از کار کشیدند و به آواز زیبای ساکیما گوش دادند."
+    }
+   },
+   {
+    "s": "Ma un uomo disse: \"Nessuno è stato in grado di consolare il capo.",
+    "st": {
+     "fa": "اما مردی گفت: «هیچ‌کس نتوانسته ارباب را دلداری بدهد."
+    }
+   },
+   {
+    "s": "Questo ragazzo cieco pensa di potercela fare?\"",
+    "st": {
+     "fa": "این پسر نابینا فکر می‌کند می‌تواند؟»"
+    }
+   },
+   {
+    "s": "Sakima finì di cantare la sua canzone e si girò per andarsene.",
+    "st": {
+     "fa": "ساکیما آوازش را تمام کرد و برگشت که برود."
+    }
+   },
+   {
+    "s": "Ma l'uomo ricco uscì fuori di corsa e disse: \"Per favore, canta ancora.\"",
+    "st": {
+     "fa": "اما مرد ثروتمند با عجله بیرون آمد و گفت: «لطفاً دوباره بخوان.»"
+    }
+   },
+   {
+    "s": "In quell'esatto momento, due uomini arrivarono portando qualcuno su una barella.",
+    "st": {
+     "fa": "درست همان وقت، دو مرد رسیدند که کسی را روی برانکار می‌آوردند."
+    }
+   },
+   {
+    "s": "Avevano trovato il figlio dell'uomo ricco: era stato picchiato e lasciato sul ciglio della strada.",
+    "st": {
+     "fa": "آن‌ها پسر مرد ثروتمند را پیدا کرده بودند که کتک خورده و کنار جاده رها شده بود."
+    }
+   },
+   {
+    "s": "L'uomo ricco fu felicissimo di rivedere suo figlio.",
+    "st": {
+     "fa": "مرد ثروتمند از دیدن دوبارهٔ پسرش خیلی خوشحال شد."
+    }
+   },
+   {
+    "s": "Ricompensò Sakima per averlo consolato.",
+    "st": {
+     "fa": "به ساکیما برای دلداری دادنش پاداش داد."
+    }
+   },
+   {
+    "s": "Portò suo figlio e Sakima in ospedale, così che potessero curare la sua vista.",
+    "st": {
+     "fa": "پسرش و ساکیما را به بیمارستان برد تا ساکیما بتواند بینایی‌اش را به دست بیاورد."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0324",
+  "title": "Il giorno che lasciai casa per la città",
+  "body": "La piccola fermata d'autobus nel mio villaggio era molto movimentata, con tanta gente e autobus stracarichi. Per terra c'erano addirittura altre valigie e bagagli da caricare. I bigliettai urlavano le destinazioni degli autobus.\n\n\"Città! Città! Verso ovest!\" Udii un bigliettaio urlare. Quello era l'autobus che dovevo prendere.\n\nL'autobus per la città era quasi pieno, ma c'era ancora gente che spingeva per salirci. Alcuni avevano messo il bagaglio nel bagagliaio dell'autobus. Altri lo mettevano sui portapacchi all'interno.\n\nI nuovi passeggeri tenevano stretti i biglietti e cercavano un posto per sedersi sull'autobus sovraffollato. Le donne mettevano comodi i loro giovani bimbi, in preparazione al lungo viaggio.\n\nMi schiacciai di fianco al finestrino. L'uomo di fianco a me teneva stretto a sé un sacchetto verde. Indossava vecchi sandali, un cappotto usato e pareva molto nervoso.\n\nGuardai fuori dall'autobus e mi resi conto che stavo lasciando il mio villaggio, il posto dove ero cresciuto. Stavo andando nella grande città.\n\nLa fase di caricamento dell'autobus era completata e tutti i passeggeri erano seduti. I venditori ambulanti continuarono a spingere per salire sull'autobus a vendere i loro prodotti ai passeggeri. Tutti urlavano i nomi dei prodotti in vendita. Le parole suonavano buffe.\n\nAlcuni passeggeri comprarono bevande, altri piccole merendine e cominciarono a masticarle. Quelli che non avevano soldi, come me, guardavano e basta.\n\nTutto questo fu interrotto dal clacson dell'autobus, il segno che eravamo pronti a partire. Il bigliettaio urlò ai venditori ambulanti di scendere.\n\nI venditori ambulanti si spinsero a vicenda per farsi strada fuori dall'autobus. Alcuni diedero il resto ai viaggiatori. Altri tentarono di vendere altri prodotti all'ultimo minuto.\n\nNon appena l'autobus lasciò la fermata, io guardai fuori dal finestrino. Mi chiedevo se sarei mai tornato al mio villaggio.\n\nNel corso del viaggio, l'interno dell'autobus diventò molto caldo. Chiusi gli occhi sperando di dormire.\n\nMa i miei pensieri tornarono a casa. Mia madre starà bene? I miei conigli porteranno denaro? Mio fratello si ricorderà di innaffiare le mie piantine?\n\nSulla strada, memorizzai il nome del posto in città dove viveva mio zio. Lo stavo ancora mormorando quando mi addormentai.\n\nNove ore più tardi, mi svegliai con dei forti colpi e chiamate per i passeggeri che tornavano al mio villaggio. Afferrai il mio piccolo borsone e saltai giù dall'autobus.\n\nL'autobus di ritorno si stava riempendo velocemente. Presto avrebbe fatto ritorno ad est. La cosa più importante per me ora, era cominciare a cercare la casa di mio zio.\n\n---\n\nTesto: Lesley Koyi, Ursula Nafula. Illustrazioni: Brian Wambi. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 4.0 (creativecommons.org/licenses/by/4.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0324/",
+  "image": "images/storybooks/sb-0324.jpg",
+  "sentences": [
+   {
+    "s": "La piccola fermata d'autobus nel mio villaggio era molto movimentata, con tanta gente e autobus stracarichi.",
+    "st": {
+     "fa": "ایستگاه کوچک اتوبوس روستایم پر از آدم و اتوبوس‌های پر از بار بود."
+    }
+   },
+   {
+    "s": "Per terra c'erano addirittura altre valigie e bagagli da caricare.",
+    "st": {
+     "fa": "روی زمین هنوز چیزهای بیشتری برای بار زدن بود."
+    }
+   },
+   {
+    "s": "I bigliettai urlavano le destinazioni degli autobus.",
+    "st": {
+     "fa": "جارچی‌ها مقصد اتوبوس‌ها را داد می‌زدند."
+    }
+   },
+   {
+    "s": "\"Città!",
+    "st": {
+     "fa": "«شهر!"
+    }
+   },
+   {
+    "s": "Città!",
+    "st": {
+     "fa": "شهر!"
+    }
+   },
+   {
+    "s": "Verso ovest!\"",
+    "st": {
+     "fa": "به سمت غرب!»"
+    }
+   },
+   {
+    "s": "Udii un bigliettaio urlare.",
+    "st": {
+     "fa": "شنیدم که یک جارچی داد می‌زد."
+    }
+   },
+   {
+    "s": "Quello era l'autobus che dovevo prendere.",
+    "st": {
+     "fa": "این همان اتوبوسی بود که باید سوار می‌شدم."
+    }
+   },
+   {
+    "s": "L'autobus per la città era quasi pieno, ma c'era ancora gente che spingeva per salirci.",
+    "st": {
+     "fa": "اتوبوس شهر تقریباً پر بود، اما آدم‌های بیشتری هل می‌دادند تا سوار شوند."
+    }
+   },
+   {
+    "s": "Alcuni avevano messo il bagaglio nel bagagliaio dell'autobus.",
+    "st": {
+     "fa": "بعضی‌ها بارشان را در صندوق زیر اتوبوس می‌گذاشتند."
+    }
+   },
+   {
+    "s": "Altri lo mettevano sui portapacchi all'interno.",
+    "st": {
+     "fa": "بعضی دیگر آن را روی باربندهای داخل می‌گذاشتند."
+    }
+   },
+   {
+    "s": "I nuovi passeggeri tenevano stretti i biglietti e cercavano un posto per sedersi sull'autobus sovraffollato.",
+    "st": {
+     "fa": "مسافران تازه بلیت به دست دنبال جایی برای نشستن می‌گشتند."
+    }
+   },
+   {
+    "s": "Le donne mettevano comodi i loro giovani bimbi, in preparazione al lungo viaggio.",
+    "st": {
+     "fa": "زن‌هایی که بچهٔ کوچک داشتند، جای آن‌ها را برای سفر طولانی راحت می‌کردند."
+    }
+   },
+   {
+    "s": "Mi schiacciai di fianco al finestrino.",
+    "st": {
+     "fa": "من خودم را کنار پنجره جا دادم."
+    }
+   },
+   {
+    "s": "L'uomo di fianco a me teneva stretto a sé un sacchetto verde.",
+    "st": {
+     "fa": "کسی که کنارم نشسته بود یک کیسهٔ پلاستیکی سبز را محکم گرفته بود."
+    }
+   },
+   {
+    "s": "Indossava vecchi sandali, un cappotto usato e pareva molto nervoso.",
+    "st": {
+     "fa": "صندل کهنه و کت مندرسی پوشیده بود و نگران به نظر می‌رسید."
+    }
+   },
+   {
+    "s": "Guardai fuori dall'autobus e mi resi conto che stavo lasciando il mio villaggio, il posto dove ero cresciuto.",
+    "st": {
+     "fa": "از پنجرهٔ اتوبوس بیرون را نگاه کردم و فهمیدم که دارم روستایم را ترک می‌کنم، جایی که در آن بزرگ شده بودم."
+    }
+   },
+   {
+    "s": "Stavo andando nella grande città.",
+    "st": {
+     "fa": "داشتم به شهر بزرگ می‌رفتم."
+    }
+   },
+   {
+    "s": "La fase di caricamento dell'autobus era completata e tutti i passeggeri erano seduti.",
+    "st": {
+     "fa": "بار زدن تمام شد و همهٔ مسافران نشستند."
+    }
+   },
+   {
+    "s": "I venditori ambulanti continuarono a spingere per salire sull'autobus a vendere i loro prodotti ai passeggeri.",
+    "st": {
+     "fa": "دست‌فروش‌ها هنوز هل می‌دادند تا سوار شوند و جنس‌هایشان را به مسافران بفروشند."
+    }
+   },
+   {
+    "s": "Tutti urlavano i nomi dei prodotti in vendita.",
+    "st": {
+     "fa": "آن‌ها اسم چیزهایی را که می‌فروختند داد می‌زدند."
+    }
+   },
+   {
+    "s": "Le parole suonavano buffe.",
+    "st": {
+     "fa": "آن کلمه‌ها به نظرم خنده‌دار بودند."
+    }
+   },
+   {
+    "s": "Alcuni passeggeri comprarono bevande, altri piccole merendine e cominciarono a masticarle.",
+    "st": {
+     "fa": "بعضی از مسافران نوشیدنی خریدند و بعضی دیگر خوراکی‌های کوچک خریدند و شروع به خوردن کردند."
+    }
+   },
+   {
+    "s": "Quelli che non avevano soldi, come me, guardavano e basta.",
+    "st": {
+     "fa": "آن‌هایی که مثل من پول نداشتند، فقط نگاه می‌کردند."
+    }
+   },
+   {
+    "s": "Tutto questo fu interrotto dal clacson dell'autobus, il segno che eravamo pronti a partire.",
+    "st": {
+     "fa": "بوق اتوبوس این شلوغی را قطع کرد؛ یعنی آمادهٔ حرکت بودیم."
+    }
+   },
+   {
+    "s": "Il bigliettaio urlò ai venditori ambulanti di scendere.",
+    "st": {
+     "fa": "جارچی سر دست‌فروش‌ها داد زد که پیاده شوند."
+    }
+   },
+   {
+    "s": "I venditori ambulanti si spinsero a vicenda per farsi strada fuori dall'autobus.",
+    "st": {
+     "fa": "دست‌فروش‌ها همدیگر را هل می‌دادند تا از اتوبوس پیاده شوند."
+    }
+   },
+   {
+    "s": "Alcuni diedero il resto ai viaggiatori.",
+    "st": {
+     "fa": "بعضی‌ها بقیهٔ پول مسافران را دادند."
+    }
+   },
+   {
+    "s": "Altri tentarono di vendere altri prodotti all'ultimo minuto.",
+    "st": {
+     "fa": "بعضی دیگر در لحظهٔ آخر سعی کردند باز هم چیزی بفروشند."
+    }
+   },
+   {
+    "s": "Non appena l'autobus lasciò la fermata, io guardai fuori dal finestrino.",
+    "st": {
+     "fa": "وقتی اتوبوس از ایستگاه راه افتاد، از پنجره بیرون را نگاه کردم."
+    }
+   },
+   {
+    "s": "Mi chiedevo se sarei mai tornato al mio villaggio.",
+    "st": {
+     "fa": "با خودم فکر می‌کردم آیا هیچ‌وقت به روستایم برمی‌گردم."
+    }
+   },
+   {
+    "s": "Nel corso del viaggio, l'interno dell'autobus diventò molto caldo.",
+    "st": {
+     "fa": "در طول سفر، داخل اتوبوس خیلی گرم شد."
+    }
+   },
+   {
+    "s": "Chiusi gli occhi sperando di dormire.",
+    "st": {
+     "fa": "چشم‌هایم را بستم به این امید که خوابم ببرد."
+    }
+   },
+   {
+    "s": "Ma i miei pensieri tornarono a casa.",
+    "st": {
+     "fa": "اما فکرم به خانه برگشت."
+    }
+   },
+   {
+    "s": "Mia madre starà bene?",
+    "st": {
+     "fa": "یعنی مادرم در امان خواهد بود؟"
+    }
+   },
+   {
+    "s": "I miei conigli porteranno denaro?",
+    "st": {
+     "fa": "خرگوش‌هایم پولی درمی‌آورند؟"
+    }
+   },
+   {
+    "s": "Mio fratello si ricorderà di innaffiare le mie piantine?",
+    "st": {
+     "fa": "برادرم یادش می‌ماند نهال‌هایم را آب بدهد؟"
+    }
+   },
+   {
+    "s": "Sulla strada, memorizzai il nome del posto in città dove viveva mio zio.",
+    "st": {
+     "fa": "در راه، اسم جایی را که عمویم در شهر بزرگ زندگی می‌کرد تکرار می‌کردم."
+    }
+   },
+   {
+    "s": "Lo stavo ancora mormorando quando mi addormentai.",
+    "st": {
+     "fa": "وقتی خوابم برد هنوز آن را زیر لب می‌گفتم."
+    }
+   },
+   {
+    "s": "Nove ore più tardi, mi svegliai con dei forti colpi e chiamate per i passeggeri che tornavano al mio villaggio.",
+    "st": {
+     "fa": "نه ساعت بعد، با صدای کوبیدن‌های بلند و صدا زدن مسافران برگشت به روستایم بیدار شدم."
+    }
+   },
+   {
+    "s": "Afferrai il mio piccolo borsone e saltai giù dall'autobus.",
+    "st": {
+     "fa": "کیف کوچکم را برداشتم و از اتوبوس پیاده شدم."
+    }
+   },
+   {
+    "s": "L'autobus di ritorno si stava riempendo velocemente.",
+    "st": {
+     "fa": "اتوبوس برگشت به‌سرعت پر می‌شد."
+    }
+   },
+   {
+    "s": "Presto avrebbe fatto ritorno ad est.",
+    "st": {
+     "fa": "به‌زودی دوباره به طرف شرق راه می‌افتاد."
+    }
+   },
+   {
+    "s": "La cosa più importante per me ora, era cominciare a cercare la casa di mio zio.",
+    "st": {
+     "fa": "حالا مهم‌ترین چیز برای من این بود که دنبال خانهٔ عمویم بگردم."
+    }
+   }
+  ]
+ }
+]

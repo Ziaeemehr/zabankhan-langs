@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "decks": [
   {
    "id": "starter-ru-words",
@@ -28,6 +28,33 @@
    "count": 3,
    "starter": true,
    "sizeBytes": 5017
+  },
+  {
+   "id": "storybooks-ru-a1",
+   "name": "Рассказы с картинками A1",
+   "level": "A1",
+   "source": "Storybooks Canada",
+   "file": "stories/storybooks-ru-a1.json",
+   "count": 5,
+   "sizeBytes": 10036
+  },
+  {
+   "id": "storybooks-ru-a2",
+   "name": "Рассказы с картинками A2",
+   "level": "A2",
+   "source": "Storybooks Canada",
+   "file": "stories/storybooks-ru-a2.json",
+   "count": 8,
+   "sizeBytes": 39703
+  },
+  {
+   "id": "storybooks-ru-b1",
+   "name": "Рассказы с картинками B1",
+   "level": "B1",
+   "source": "Storybooks Canada",
+   "file": "stories/storybooks-ru-b1.json",
+   "count": 2,
+   "sizeBytes": 20664
   }
  ],
  "lessonLabel": "Урок",

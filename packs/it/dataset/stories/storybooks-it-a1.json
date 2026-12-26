@@ -1,0 +1,299 @@
+[
+ {
+  "key": "dataset:storybooks:it:0008",
+  "title": "Che cosa stai facendo?",
+  "body": "Io sto cantando.\n\nLei sta salutando.\n\nIo sto applaudendo.\n\nLei si sta stirando.\n\nLui sta chiamando.\n\nIo sto rispondendo.\n\nLei sta ascoltando.\n\nChe cosa stai facendo?\n\n---\n\nTesto: Nina Orange. Illustrazioni: Wiehan de Jager. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0008/",
+  "image": "images/storybooks/sb-0008.jpg",
+  "sentences": [
+   {
+    "s": "Io sto cantando.",
+    "st": {
+     "fa": "من دارم آواز می‌خوانم."
+    }
+   },
+   {
+    "s": "Lei sta salutando.",
+    "st": {
+     "fa": "او دارد دست تکان می‌دهد."
+    }
+   },
+   {
+    "s": "Io sto applaudendo.",
+    "st": {
+     "fa": "من دارم دست می‌زنم."
+    }
+   },
+   {
+    "s": "Lei si sta stirando.",
+    "st": {
+     "fa": "او دارد به بدنش کش‌وقوس می‌دهد."
+    }
+   },
+   {
+    "s": "Lui sta chiamando.",
+    "st": {
+     "fa": "او دارد صدا می‌زند."
+    }
+   },
+   {
+    "s": "Io sto rispondendo.",
+    "st": {
+     "fa": "من دارم جواب می‌دهم."
+    }
+   },
+   {
+    "s": "Lei sta ascoltando.",
+    "st": {
+     "fa": "او دارد گوش می‌دهد."
+    }
+   },
+   {
+    "s": "Che cosa stai facendo?",
+    "st": {
+     "fa": "تو داری چه کار می‌کنی؟"
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0087",
+  "title": "Mi piace leggere!",
+  "body": "Mi piace leggere.\n\nA chi posso leggere?\n\nMia sorella dorme.\n\nA chi posso leggere?\n\nMia mamma e mia nonna sono occupate.\n\nA chi posso leggere?\n\nMio papà e mio nonno sono occupati.\n\nA chi posso leggere? Posso leggere a me stesso!\n\n---\n\nTesto: Letta Machoga. Illustrazioni: Wiehan de Jager. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0087/",
+  "image": "images/storybooks/sb-0087.jpg",
+  "sentences": [
+   {
+    "s": "Mi piace leggere.",
+    "st": {
+     "fa": "من خواندن را دوست دارم."
+    }
+   },
+   {
+    "s": "A chi posso leggere?",
+    "st": {
+     "fa": "برای چه کسی می‌توانم بخوانم؟"
+    }
+   },
+   {
+    "s": "Mia sorella dorme.",
+    "st": {
+     "fa": "خواهرم خواب است."
+    }
+   },
+   {
+    "s": "A chi posso leggere?",
+    "st": {
+     "fa": "برای چه کسی می‌توانم بخوانم؟"
+    }
+   },
+   {
+    "s": "Mia mamma e mia nonna sono occupate.",
+    "st": {
+     "fa": "مادر و مادربزرگم کار دارند."
+    }
+   },
+   {
+    "s": "A chi posso leggere?",
+    "st": {
+     "fa": "برای چه کسی می‌توانم بخوانم؟"
+    }
+   },
+   {
+    "s": "Mio papà e mio nonno sono occupati.",
+    "st": {
+     "fa": "پدر و پدربزرگم کار دارند."
+    }
+   },
+   {
+    "s": "A chi posso leggere?",
+    "st": {
+     "fa": "برای چه کسی می‌توانم بخوانم؟"
+    }
+   },
+   {
+    "s": "Posso leggere a me stesso!",
+    "st": {
+     "fa": "می‌توانم برای خودم بخوانم!"
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0156",
+  "title": "Il coccodrillo affamato",
+  "body": "C'era una volta un coccodrillo molto affamato.\n\nCercava il cibo piano e lentamente. E poi...\n\nBOOM! Il coccodrillo colpisce!\n\nDopo l'attacco non è più affamato ed è felice.\n\nFino a quando non gli torna la fame.\n\n---\n\nTesto: Christian G. Illustrazioni: Wiehan de Jager. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0156/",
+  "image": "images/storybooks/sb-0156.jpg",
+  "sentences": [
+   {
+    "s": "C'era una volta un coccodrillo molto affamato.",
+    "st": {
+     "fa": "یکی بود یکی نبود، تمساحی بود که خیلی گرسنه بود."
+    }
+   },
+   {
+    "s": "Cercava il cibo piano e lentamente.",
+    "st": {
+     "fa": "او آهسته و بی‌صدا دنبال غذا می‌گشت."
+    }
+   },
+   {
+    "s": "E poi...",
+    "st": {
+     "fa": "و ناگهان..."
+    }
+   },
+   {
+    "s": "BOOM!",
+    "st": {
+     "fa": "بووم!"
+    }
+   },
+   {
+    "s": "Il coccodrillo colpisce!",
+    "st": {
+     "fa": "تمساح به شکارش حمله می‌کند!"
+    }
+   },
+   {
+    "s": "Dopo l'attacco non è più affamato ed è felice.",
+    "st": {
+     "fa": "بعد از آن دیگر گرسنه نیست و خوشحال است."
+    }
+   },
+   {
+    "s": "Fino a quando non gli torna la fame.",
+    "st": {
+     "fa": "تا وقتی که دوباره گرسنه شود."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0302",
+  "title": "Fuoco",
+  "body": "Guarda, il fuoco!\n\nIl fuoco brucia.\n\nIl fuoco cucina.\n\nIl fuoco riscalda.\n\nIl fuoco dà luce.\n\nGuarda, il fuoco!\n\nIl fuoco è meraviglioso.\n\nEd è potente.\n\n---\n\nTesto: Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano. Illustrazioni: Rob Owen. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0302/",
+  "image": "images/storybooks/sb-0302.jpg",
+  "sentences": [
+   {
+    "s": "Guarda, il fuoco!",
+    "st": {
+     "fa": "نگاه کن، آتش!"
+    }
+   },
+   {
+    "s": "Il fuoco brucia.",
+    "st": {
+     "fa": "آتش می‌سوزاند."
+    }
+   },
+   {
+    "s": "Il fuoco cucina.",
+    "st": {
+     "fa": "با آتش غذا می‌پزند."
+    }
+   },
+   {
+    "s": "Il fuoco riscalda.",
+    "st": {
+     "fa": "آتش گرما می‌دهد."
+    }
+   },
+   {
+    "s": "Il fuoco dà luce.",
+    "st": {
+     "fa": "آتش نور می‌دهد."
+    }
+   },
+   {
+    "s": "Guarda, il fuoco!",
+    "st": {
+     "fa": "نگاه کن، آتش!"
+    }
+   },
+   {
+    "s": "Il fuoco è meraviglioso.",
+    "st": {
+     "fa": "آتش شگفت‌انگیز است."
+    }
+   },
+   {
+    "s": "Ed è potente.",
+    "st": {
+     "fa": "آتش قدرتمند است."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0327",
+  "title": "Contando gli animali",
+  "body": "Un elefante va a bere l'acqua.\n\nDue giraffe vanno a bere l'acqua.\n\nTre bufali e quattro uccellini vanno a bere l'acqua anche loro.\n\nCinque impala e sei facoceri si dirigono verso l'acqua.\n\nSette zebre corrono verso l'acqua.\n\nOtto rane e nove pesci nuotano nell'acqua.\n\nUn leone ruggisce. Anche lui vuole bere. Chi ha paura del leone?\n\nUn elefante beve acqua insieme al leone.\n\n---\n\nTesto: Zanele Buthelezi, Thembani Dladla, Clare Verbeek. Illustrazioni: Rob Owen. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0327/",
+  "image": "images/storybooks/sb-0327.jpg",
+  "sentences": [
+   {
+    "s": "Un elefante va a bere l'acqua.",
+    "st": {
+     "fa": "یک فیل می‌رود آب بخورد."
+    }
+   },
+   {
+    "s": "Due giraffe vanno a bere l'acqua.",
+    "st": {
+     "fa": "دو زرافه می‌روند آب بخورند."
+    }
+   },
+   {
+    "s": "Tre bufali e quattro uccellini vanno a bere l'acqua anche loro.",
+    "st": {
+     "fa": "سه گاومیش و چهار پرنده هم می‌روند آب بخورند."
+    }
+   },
+   {
+    "s": "Cinque impala e sei facoceri si dirigono verso l'acqua.",
+    "st": {
+     "fa": "پنج ایمپالا و شش گراز زگیل‌دار به طرف آب می‌روند."
+    }
+   },
+   {
+    "s": "Sette zebre corrono verso l'acqua.",
+    "st": {
+     "fa": "هفت گورخر به طرف آب می‌دوند."
+    }
+   },
+   {
+    "s": "Otto rane e nove pesci nuotano nell'acqua.",
+    "st": {
+     "fa": "هشت قورباغه و نه ماهی در آب شنا می‌کنند."
+    }
+   },
+   {
+    "s": "Un leone ruggisce.",
+    "st": {
+     "fa": "یک شیر غرش می‌کند."
+    }
+   },
+   {
+    "s": "Anche lui vuole bere.",
+    "st": {
+     "fa": "او هم می‌خواهد آب بخورد."
+    }
+   },
+   {
+    "s": "Chi ha paura del leone?",
+    "st": {
+     "fa": "چه کسی از شیر می‌ترسد؟"
+    }
+   },
+   {
+    "s": "Un elefante beve acqua insieme al leone.",
+    "st": {
+     "fa": "یک فیل با شیر آب می‌خورد."
+    }
+   }
+  ]
+ }
+]

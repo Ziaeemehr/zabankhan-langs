@@ -1,0 +1,1112 @@
+[
+ {
+  "key": "dataset:storybooks:it:0001",
+  "title": "Un uomo molto alto",
+  "body": "La sua zappa era troppo corta.\n\nLa sua porta era troppo bassa.\n\nIl suo letto era troppo piccolo.\n\nLa sua bicicletta era troppo bassa.\n\nQuest'uomo era troppo alto!\n\nFece un manico lunghissimo per la zappa.\n\nCostruì delle porte altissime.\n\nCostruì un letto lunghissimo.\n\nComprò una bicicletta altissima.\n\nSi sedette su una sedia altissima. Mangiò con una forchetta lunghissima.\n\nLasciò la sua casa e visse in una grande foresta. Visse per tanti anni.\n\n---\n\nTesto: Cornelius Gulere. Illustrazioni: Catherine Groenewald. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0001/",
+  "image": "images/storybooks/sb-0001.jpg",
+  "sentences": [
+   {
+    "s": "La sua zappa era troppo corta.",
+    "st": {
+     "fa": "دستهٔ بیلش برایش خیلی کوتاه بود."
+    }
+   },
+   {
+    "s": "La sua porta era troppo bassa.",
+    "st": {
+     "fa": "درِ خانه‌اش برایش خیلی کوتاه بود."
+    }
+   },
+   {
+    "s": "Il suo letto era troppo piccolo.",
+    "st": {
+     "fa": "تختش برایش خیلی کوتاه بود."
+    }
+   },
+   {
+    "s": "La sua bicicletta era troppo bassa.",
+    "st": {
+     "fa": "دوچرخه‌اش برایش خیلی کوتاه بود."
+    }
+   },
+   {
+    "s": "Quest'uomo era troppo alto!",
+    "st": {
+     "fa": "این مرد زیادی قدبلند بود!"
+    }
+   },
+   {
+    "s": "Fece un manico lunghissimo per la zappa.",
+    "st": {
+     "fa": "او یک دستهٔ خیلی بلند برای بیلش ساخت."
+    }
+   },
+   {
+    "s": "Costruì delle porte altissime.",
+    "st": {
+     "fa": "او درهای خیلی بلندی ساخت."
+    }
+   },
+   {
+    "s": "Costruì un letto lunghissimo.",
+    "st": {
+     "fa": "او یک تخت خیلی بلند ساخت."
+    }
+   },
+   {
+    "s": "Comprò una bicicletta altissima.",
+    "st": {
+     "fa": "او یک دوچرخهٔ خیلی بلند خرید."
+    }
+   },
+   {
+    "s": "Si sedette su una sedia altissima.",
+    "st": {
+     "fa": "او روی یک صندلی خیلی بلند نشست."
+    }
+   },
+   {
+    "s": "Mangiò con una forchetta lunghissima.",
+    "st": {
+     "fa": "او با یک چنگال خیلی بلند غذا خورد."
+    }
+   },
+   {
+    "s": "Lasciò la sua casa e visse in una grande foresta.",
+    "st": {
+     "fa": "او خانه‌اش را ترک کرد و در یک جنگل بزرگ زندگی کرد."
+    }
+   },
+   {
+    "s": "Visse per tanti anni.",
+    "st": {
+     "fa": "او سال‌های زیادی زندگی کرد."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0004",
+  "title": "Capra, Cane e Mucca",
+  "body": "Capra, Cane e Mucca erano grandi amici. Un giorno andarono in gita in taxi.\n\nQuando arrivarono alla fine del viaggio, il tassista chiese loro di pagare la tariffa. Mucca pagò la sua parte.\n\nCane pagò un po' di più, perché non aveva i soldi esatti.\n\nIl tassista stava per dare a Cane il suo resto quando Capra scappò senza pagare nulla.\n\nIl tassista era molto arrabbiato. Se ne andò via senza dare a Cane il suo resto.\n\nEcco perché, ancora oggi, Cane corre verso le macchine per sbirciare dentro e cercare il tassista che gli deve il suo resto.\n\nCapra corre via al rumore di una macchina. Ha paura che la arrestino per non aver pagato la sua parte.\n\nE Mucca non si preoccupa quando passa una macchina. Mucca si prende il suo tempo per attraversare la strada perché sa di aver pagato la sua parte.\n\n---\n\nTesto: Fabian Wakholi. Illustrazioni: Marleen Visser, Ingrid Schechter. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0004/",
+  "image": "images/storybooks/sb-0004.jpg",
+  "sentences": [
+   {
+    "s": "Capra, Cane e Mucca erano grandi amici.",
+    "st": {
+     "fa": "بز، سگ و گاو دوستان خوبی بودند."
+    }
+   },
+   {
+    "s": "Un giorno andarono in gita in taxi.",
+    "st": {
+     "fa": "یک روز با هم با تاکسی به سفر رفتند."
+    }
+   },
+   {
+    "s": "Quando arrivarono alla fine del viaggio, il tassista chiese loro di pagare la tariffa.",
+    "st": {
+     "fa": "در پایان سفر، راننده از آن‌ها خواست کرایه‌شان را بدهند."
+    }
+   },
+   {
+    "s": "Mucca pagò la sua parte.",
+    "st": {
+     "fa": "گاو کرایهٔ خودش را داد."
+    }
+   },
+   {
+    "s": "Cane pagò un po' di più, perché non aveva i soldi esatti.",
+    "st": {
+     "fa": "سگ کمی بیشتر داد، چون پول خرد نداشت."
+    }
+   },
+   {
+    "s": "Il tassista stava per dare a Cane il suo resto quando Capra scappò senza pagare nulla.",
+    "st": {
+     "fa": "راننده می‌خواست بقیهٔ پول سگ را بدهد که بز بدون دادن کرایه فرار کرد."
+    }
+   },
+   {
+    "s": "Il tassista era molto arrabbiato.",
+    "st": {
+     "fa": "راننده خیلی عصبانی شد."
+    }
+   },
+   {
+    "s": "Se ne andò via senza dare a Cane il suo resto.",
+    "st": {
+     "fa": "او رفت و بقیهٔ پول سگ را نداد."
+    }
+   },
+   {
+    "s": "Ecco perché, ancora oggi, Cane corre verso le macchine per sbirciare dentro e cercare il tassista che gli deve il suo resto.",
+    "st": {
+     "fa": "برای همین، تا امروز، سگ دنبال ماشین‌ها می‌دود تا داخلشان را نگاه کند و راننده‌ای را پیدا کند که بقیهٔ پولش را بدهکار است."
+    }
+   },
+   {
+    "s": "Capra corre via al rumore di una macchina.",
+    "st": {
+     "fa": "بز وقتی صدای ماشین را می‌شنود فرار می‌کند."
+    }
+   },
+   {
+    "s": "Ha paura che la arrestino per non aver pagato la sua parte.",
+    "st": {
+     "fa": "او می‌ترسد به خاطر ندادن کرایه دستگیرش کنند."
+    }
+   },
+   {
+    "s": "E Mucca non si preoccupa quando passa una macchina.",
+    "st": {
+     "fa": "اما گاو وقتی ماشینی نزدیک می‌شود نگران نمی‌شود."
+    }
+   },
+   {
+    "s": "Mucca si prende il suo tempo per attraversare la strada perché sa di aver pagato la sua parte.",
+    "st": {
+     "fa": "گاو با خیال راحت از خیابان رد می‌شود، چون می‌داند کرایه‌اش را کامل داده است."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0027",
+  "title": "Decisioni",
+  "body": "Il mio villaggio aveva tanti problemi. Facevamo lunghe code per prendere l'acqua da un rubinetto.\n\nAspettavamo che altri ci donassero cibo.\n\nChiudevamo a chiave le case molto presto a causa dei ladri.\n\nMolti bambini lasciavano la scuola.\n\nLe ragazze giovani lavoravano come serve negli altri villaggi.\n\nI ragazzi giovani vagavano per il villaggio mentre altri lavoravano nelle fattorie della gente.\n\nQuando il vento soffiava, la spazzatura si impigliava su alberi e staccionate.\n\nLa gente si tagliava con i pezzi di vetro che venivano buttati in giro con noncuranza.\n\nPoi, un giorno, il rubinetto si seccò e i nostri contenitori furono vuoti.\n\nMio padre andò di casa in casa chiedendo alla gente di partecipare alla riunione del villaggio.\n\nLa gente si riunì sotto un grande albero e ascoltò.\n\nMio padre si alzò e disse: \"Dobbiamo lavorare insieme per risolvere i nostri problemi.\"\n\nUn bimbo di otto anni di nome Juma, che sedeva su un tronco, urlò: \"Io posso aiutare a pulire!\"\n\nUna donna disse: \"Le donne possono aiutarmi a coltivare il cibo.\"\n\nUn altro uomo si alzò e disse: \"Gli uomini scaveranno un pozzo.\"\n\nUrlammo tutti all'unisono: \"Dobbiamo cambiare le nostre vite!\" Da quel giorno lavorammo insieme per risolvere i nostri problemi.\n\n---\n\nTesto: Ursula Nafula. Illustrazioni: Vusi Malindi. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 4.0 (creativecommons.org/licenses/by/4.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0027/",
+  "image": "images/storybooks/sb-0027.jpg",
+  "sentences": [
+   {
+    "s": "Il mio villaggio aveva tanti problemi.",
+    "st": {
+     "fa": "روستای من مشکلات زیادی داشت."
+    }
+   },
+   {
+    "s": "Facevamo lunghe code per prendere l'acqua da un rubinetto.",
+    "st": {
+     "fa": "برای برداشتن آب از یک شیر، در صف طولانی می‌ایستادیم."
+    }
+   },
+   {
+    "s": "Aspettavamo che altri ci donassero cibo.",
+    "st": {
+     "fa": "ما منتظر غذایی بودیم که دیگران به ما می‌بخشیدند."
+    }
+   },
+   {
+    "s": "Chiudevamo a chiave le case molto presto a causa dei ladri.",
+    "st": {
+     "fa": "به خاطر دزدها درِ خانه‌هایمان را زود قفل می‌کردیم."
+    }
+   },
+   {
+    "s": "Molti bambini lasciavano la scuola.",
+    "st": {
+     "fa": "خیلی از بچه‌ها مدرسه را رها می‌کردند."
+    }
+   },
+   {
+    "s": "Le ragazze giovani lavoravano come serve negli altri villaggi.",
+    "st": {
+     "fa": "دخترهای جوان در روستاهای دیگر خدمتکاری می‌کردند."
+    }
+   },
+   {
+    "s": "I ragazzi giovani vagavano per il villaggio mentre altri lavoravano nelle fattorie della gente.",
+    "st": {
+     "fa": "بعضی از پسرهای جوان در روستا پرسه می‌زدند و بعضی دیگر در مزرعهٔ دیگران کار می‌کردند."
+    }
+   },
+   {
+    "s": "Quando il vento soffiava, la spazzatura si impigliava su alberi e staccionate.",
+    "st": {
+     "fa": "وقتی باد می‌وزید، زباله‌های کاغذی به درخت‌ها و حصارها گیر می‌کرد."
+    }
+   },
+   {
+    "s": "La gente si tagliava con i pezzi di vetro che venivano buttati in giro con noncuranza.",
+    "st": {
+     "fa": "دست و پای مردم با شیشه‌های شکسته‌ای که با بی‌احتیاطی دور انداخته شده بود می‌برید."
+    }
+   },
+   {
+    "s": "Poi, un giorno, il rubinetto si seccò e i nostri contenitori furono vuoti.",
+    "st": {
+     "fa": "تا اینکه یک روز آب شیر قطع شد و ظرف‌های آبمان خالی ماند."
+    }
+   },
+   {
+    "s": "Mio padre andò di casa in casa chiedendo alla gente di partecipare alla riunione del villaggio.",
+    "st": {
+     "fa": "پدرم خانه به خانه رفت و از مردم خواست به جلسهٔ روستا بیایند."
+    }
+   },
+   {
+    "s": "La gente si riunì sotto un grande albero e ascoltò.",
+    "st": {
+     "fa": "مردم زیر یک درخت بزرگ جمع شدند و گوش دادند."
+    }
+   },
+   {
+    "s": "Mio padre si alzò e disse: \"Dobbiamo lavorare insieme per risolvere i nostri problemi.\"",
+    "st": {
+     "fa": "پدرم بلند شد و گفت: «باید با هم کار کنیم تا مشکلاتمان را حل کنیم.»"
+    }
+   },
+   {
+    "s": "Un bimbo di otto anni di nome Juma, che sedeva su un tronco, urlò: \"Io posso aiutare a pulire!\"",
+    "st": {
+     "fa": "جومای هشت‌ساله که روی تنهٔ درختی نشسته بود داد زد: «من می‌توانم در نظافت کمک کنم!»"
+    }
+   },
+   {
+    "s": "Una donna disse: \"Le donne possono aiutarmi a coltivare il cibo.\"",
+    "st": {
+     "fa": "زنی گفت: «زن‌ها می‌توانند همراه من مواد غذایی بکارند.»"
+    }
+   },
+   {
+    "s": "Un altro uomo si alzò e disse: \"Gli uomini scaveranno un pozzo.\"",
+    "st": {
+     "fa": "مرد دیگری بلند شد و گفت: «مردها یک چاه می‌کنند.»"
+    }
+   },
+   {
+    "s": "Urlammo tutti all'unisono: \"Dobbiamo cambiare le nostre vite!\"",
+    "st": {
+     "fa": "همه یک‌صدا فریاد زدیم: «باید زندگی‌مان را تغییر بدهیم!»"
+    }
+   },
+   {
+    "s": "Da quel giorno lavorammo insieme per risolvere i nostri problemi.",
+    "st": {
+     "fa": "از آن روز با هم کار کردیم تا مشکلاتمان را حل کنیم."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0089",
+  "title": "Khalai parla alle piante",
+  "body": "Questa è Khalai. Lei ha sette anni. Nella sua lingua, il lubukusu, il suo nome significa \"quella buona\".\n\nKhalai si sveglia e dice all'arancio: \"Per favore, arancio, cresci tanto e dacci tante arance mature.\"\n\nKhalai va a scuola camminando. Per la via, parla all'erba. \"Per favore, erba, cresci sempre più verde e non seccarti.\"\n\nKhalai passa davanti a dei fiori selvatici. \"Per favore, fiori, continuate a fiorire, così posso mettervi tra i miei capelli.\"\n\nA scuola, Khalai parla all'albero in mezzo al parco. \"Per favore, albero, fai crescere i tuoi lunghi rami, così possiamo leggere sotto la tua ombra.\"\n\nKhalai parla alla siepe intorno alla sua scuola. \"Per favore, cresci forte e impedisci alle persone cattive di entrare qui.\"\n\nQuando Khalai ritorna a casa da scuola, fa visita all'arancio. \"Le tue arance sono già mature?\" chiede Khalai.\n\n\"Le arance sono ancora verdi\" sospira Khalai. \"Ci vediamo domani, arancio,\" dice. \"Magari allora avrai un'arancia matura per me!\"\n\n---\n\nTesto: Ursula Nafula. Illustrazioni: Jesse Pietersen. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 4.0 (creativecommons.org/licenses/by/4.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0089/",
+  "image": "images/storybooks/sb-0089.jpg",
+  "sentences": [
+   {
+    "s": "Questa è Khalai.",
+    "st": {
+     "fa": "این خالای است."
+    }
+   },
+   {
+    "s": "Lei ha sette anni.",
+    "st": {
+     "fa": "او هفت سال دارد."
+    }
+   },
+   {
+    "s": "Nella sua lingua, il lubukusu, il suo nome significa \"quella buona\".",
+    "st": {
+     "fa": "اسم او به زبانش، لوبوکوسو، یعنی «مهربان»."
+    }
+   },
+   {
+    "s": "Khalai si sveglia e dice all'arancio: \"Per favore, arancio, cresci tanto e dacci tante arance mature.\"",
+    "st": {
+     "fa": "خالای بیدار می‌شود و به درخت پرتقال می‌گوید: «لطفاً، ای درخت پرتقال، بزرگ شو و پرتقال‌های رسیدهٔ زیادی به ما بده.»"
+    }
+   },
+   {
+    "s": "Khalai va a scuola camminando.",
+    "st": {
+     "fa": "خالای پیاده به مدرسه می‌رود."
+    }
+   },
+   {
+    "s": "Per la via, parla all'erba.",
+    "st": {
+     "fa": "در راه با چمن حرف می‌زند."
+    }
+   },
+   {
+    "s": "\"Per favore, erba, cresci sempre più verde e non seccarti.\"",
+    "st": {
+     "fa": "«لطفاً، ای چمن، سبزتر شو و خشک نشو.»"
+    }
+   },
+   {
+    "s": "Khalai passa davanti a dei fiori selvatici.",
+    "st": {
+     "fa": "خالای از کنار گل‌های وحشی رد می‌شود."
+    }
+   },
+   {
+    "s": "\"Per favore, fiori, continuate a fiorire, così posso mettervi tra i miei capelli.\"",
+    "st": {
+     "fa": "«لطفاً، ای گل‌ها، همیشه شکوفه بدهید تا شما را به موهایم بزنم.»"
+    }
+   },
+   {
+    "s": "A scuola, Khalai parla all'albero in mezzo al parco.",
+    "st": {
+     "fa": "در مدرسه، خالای با درخت وسط حیاط حرف می‌زند."
+    }
+   },
+   {
+    "s": "\"Per favore, albero, fai crescere i tuoi lunghi rami, così possiamo leggere sotto la tua ombra.\"",
+    "st": {
+     "fa": "«لطفاً، ای درخت، شاخه‌های بلندی بده تا زیر سایه‌ات کتاب بخوانیم.»"
+    }
+   },
+   {
+    "s": "Khalai parla alla siepe intorno alla sua scuola.",
+    "st": {
+     "fa": "خالای با پرچین دور مدرسه‌اش حرف می‌زند."
+    }
+   },
+   {
+    "s": "\"Per favore, cresci forte e impedisci alle persone cattive di entrare qui.\"",
+    "st": {
+     "fa": "«لطفاً محکم رشد کن و نگذار آدم‌های بد وارد شوند.»"
+    }
+   },
+   {
+    "s": "Quando Khalai ritorna a casa da scuola, fa visita all'arancio.",
+    "st": {
+     "fa": "وقتی خالای از مدرسه به خانه برمی‌گردد، سراغ درخت پرتقال می‌رود."
+    }
+   },
+   {
+    "s": "\"Le tue arance sono già mature?\" chiede Khalai.",
+    "st": {
+     "fa": "خالای می‌پرسد: «پرتقال‌هایت رسیده‌اند؟»"
+    }
+   },
+   {
+    "s": "\"Le arance sono ancora verdi\" sospira Khalai.",
+    "st": {
+     "fa": "خالای می‌گوید: «پرتقال‌ها هنوز سبزند.»"
+    }
+   },
+   {
+    "s": "\"Ci vediamo domani, arancio,\" dice.",
+    "st": {
+     "fa": "خالای ادامه می‌دهد: «فردا می‌بینمت، درخت پرتقال.»"
+    }
+   },
+   {
+    "s": "\"Magari allora avrai un'arancia matura per me!\"",
+    "st": {
+     "fa": "«شاید فردا یک پرتقال رسیده برایم داشته باشی!»"
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0095",
+  "title": "Zama è grande!",
+  "body": "Il mio fratellino si sveglia molto tardi. Io mi alzo presto perché sono grande!\n\nIo sono quella che lascia entrare il sole.\n\n\"Tu sei la mia stella del mattino,\" dice mamma.\n\nIo mi lavo da sola, non ho bisogno di aiuto.\n\nIo posso sopportare l'acqua fredda e il sapone blu puzzolente.\n\nMamma mi ricorda: \"Non dimenticarti i denti.\" Io rispondo: \"Mai, non io!\"\n\nDopo essermi lavata, saluto Nonno e Zia e auguro loro una buona giornata.\n\nPoi mi vesto. \"Ora sono grande, mamma,\" dico.\n\nIo posso abbottonarmi e allacciarmi le scarpe.\n\nE mi assicuro che il mio fratellino sappia tutte le novità della scuola.\n\nIn classe faccio del mio meglio in ogni modo.\n\nIo faccio tutte queste cose buone ogni giorno. Ma la cosa che più mi piace è giocare e giocare!\n\n---\n\nTesto: Michael Oguttu. Illustrazioni: Vusi Malindi. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0095/",
+  "image": "images/storybooks/sb-0095.jpg",
+  "sentences": [
+   {
+    "s": "Il mio fratellino si sveglia molto tardi.",
+    "st": {
+     "fa": "برادر کوچکم خیلی دیر بیدار می‌شود."
+    }
+   },
+   {
+    "s": "Io mi alzo presto perché sono grande!",
+    "st": {
+     "fa": "من زود بیدار می‌شوم، چون من عالی‌ام!"
+    }
+   },
+   {
+    "s": "Io sono quella che lascia entrare il sole.",
+    "st": {
+     "fa": "این منم که نور آفتاب را به خانه راه می‌دهم."
+    }
+   },
+   {
+    "s": "\"Tu sei la mia stella del mattino,\" dice mamma.",
+    "st": {
+     "fa": "مامان می‌گوید: «تو ستارهٔ صبح منی.»"
+    }
+   },
+   {
+    "s": "Io mi lavo da sola, non ho bisogno di aiuto.",
+    "st": {
+     "fa": "خودم تنهایی دست و رویم را می‌شویم و کمک لازم ندارم."
+    }
+   },
+   {
+    "s": "Io posso sopportare l'acqua fredda e il sapone blu puzzolente.",
+    "st": {
+     "fa": "من آب سرد و صابون آبی بدبو را تحمل می‌کنم."
+    }
+   },
+   {
+    "s": "Mamma mi ricorda: \"Non dimenticarti i denti.\"",
+    "st": {
+     "fa": "مامان یادآوری می‌کند: «دندان‌هایت را فراموش نکن.»"
+    }
+   },
+   {
+    "s": "Io rispondo: \"Mai, non io!\"",
+    "st": {
+     "fa": "من جواب می‌دهم: «هیچ‌وقت فراموش نمی‌کنم!»"
+    }
+   },
+   {
+    "s": "Dopo essermi lavata, saluto Nonno e Zia e auguro loro una buona giornata.",
+    "st": {
+     "fa": "بعد از شست‌وشو به پدربزرگ و عمه سلام می‌کنم و برایشان روز خوبی آرزو می‌کنم."
+    }
+   },
+   {
+    "s": "Poi mi vesto.",
+    "st": {
+     "fa": "بعد لباس می‌پوشم."
+    }
+   },
+   {
+    "s": "\"Ora sono grande, mamma,\" dico.",
+    "st": {
+     "fa": "می‌گویم: «من دیگر بزرگ شده‌ام، مامان.»"
+    }
+   },
+   {
+    "s": "Io posso abbottonarmi e allacciarmi le scarpe.",
+    "st": {
+     "fa": "من می‌توانم دکمه‌ها و کفش‌هایم را ببندم."
+    }
+   },
+   {
+    "s": "E mi assicuro che il mio fratellino sappia tutte le novità della scuola.",
+    "st": {
+     "fa": "و حواسم هست که برادر کوچکم همهٔ خبرهای مدرسه را بداند."
+    }
+   },
+   {
+    "s": "In classe faccio del mio meglio in ogni modo.",
+    "st": {
+     "fa": "در کلاس تمام تلاشم را می‌کنم."
+    }
+   },
+   {
+    "s": "Io faccio tutte queste cose buone ogni giorno.",
+    "st": {
+     "fa": "من هر روز همهٔ این کارها را انجام می‌دهم."
+    }
+   },
+   {
+    "s": "Ma la cosa che più mi piace è giocare e giocare!",
+    "st": {
+     "fa": "اما بیشتر از همه، بازی کردن را دوست دارم!"
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0111",
+  "title": "Perché gli ippopotami non hanno il pelo",
+  "body": "Un giorno, Coniglio stava costeggiando la riva del fiume.\n\nAnche Ippopotamo era lì, passeggiava e mangiava un po' di buona erbetta verde.\n\nIppopotamo non vide che Coniglio era lì e per sbaglio gli pestò la zampa. Coniglio cominciò a urlare. \"Ehi tu, Ippopotamo! Non vedi che mi stai schiacciando la zampa?\"\n\nIppopotamo si scusò con Coniglio. \"Mi dispiace, non ti ho visto. Per favore, perdonami!\" Ma Coniglio non voleva sentir ragioni e urlò a Ippopotamo: \"Lo hai fatto apposta! Un giorno vedrai! La pagherai!\"\n\nConiglio andò a cercare Fuoco e disse: \"Vai a bruciare Ippopotamo quando esce dall'acqua per mangiare l'erba. Mi ha schiacciato il piede!\" Fuoco rispose: \"Non c'è problema Coniglio, mio amico. Farò quello che mi hai chiesto.\"\n\nPiù tardi, Ippopotamo stava mangiando l'erba lontano dal fiume quando: \"Whoosh!\" Fuoco esplose in mille fiamme. Le fiamme incominciarono a bruciare il pelo di Ippopotamo.\n\nIppopotamo cominciò a piangere e corse in acqua. Il suo pelo si era bruciato tutto con il fuoco. Ippopotamo continuò a piangere: \"Il mio pelo si è bruciato col fuoco! Il mio pelo è sparito! Il mio bellissimo pelo!\"\n\nConiglio era felice che il pelo di Ippopotamo si fosse bruciato. Da quel giorno, per paura del fuoco, gli ippopotami non si allontanano mai dall'acqua.\n\n---\n\nTesto: Basilio Gimo, David Ker. Illustrazioni: Carol Liddiment. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0111/",
+  "image": "images/storybooks/sb-0111.jpg",
+  "sentences": [
+   {
+    "s": "Un giorno, Coniglio stava costeggiando la riva del fiume.",
+    "st": {
+     "fa": "یک روز خرگوش کنار رودخانه راه می‌رفت."
+    }
+   },
+   {
+    "s": "Anche Ippopotamo era lì, passeggiava e mangiava un po' di buona erbetta verde.",
+    "st": {
+     "fa": "اسب آبی هم آنجا بود؛ قدم می‌زد و کمی علف سبز خوشمزه می‌خورد."
+    }
+   },
+   {
+    "s": "Ippopotamo non vide che Coniglio era lì e per sbaglio gli pestò la zampa.",
+    "st": {
+     "fa": "اسب آبی ندید که خرگوش آنجاست و اشتباهی پایش را لگد کرد."
+    }
+   },
+   {
+    "s": "Coniglio cominciò a urlare.",
+    "st": {
+     "fa": "خرگوش شروع کرد به داد زدن."
+    }
+   },
+   {
+    "s": "\"Ehi tu, Ippopotamo!",
+    "st": {
+     "fa": "«آهای تو، اسب آبی!"
+    }
+   },
+   {
+    "s": "Non vedi che mi stai schiacciando la zampa?\"",
+    "st": {
+     "fa": "نمی‌بینی پایم را له می‌کنی؟»"
+    }
+   },
+   {
+    "s": "Ippopotamo si scusò con Coniglio.",
+    "st": {
+     "fa": "اسب آبی از خرگوش عذرخواهی کرد."
+    }
+   },
+   {
+    "s": "\"Mi dispiace, non ti ho visto.",
+    "st": {
+     "fa": "«متأسفم، ندیدمت."
+    }
+   },
+   {
+    "s": "Per favore, perdonami!\"",
+    "st": {
+     "fa": "لطفاً مرا ببخش!»"
+    }
+   },
+   {
+    "s": "Ma Coniglio non voleva sentir ragioni e urlò a Ippopotamo: \"Lo hai fatto apposta!",
+    "st": {
+     "fa": "اما خرگوش گوشش بدهکار نبود و سر اسب آبی داد زد: «عمداً این کار را کردی!"
+    }
+   },
+   {
+    "s": "Un giorno vedrai!",
+    "st": {
+     "fa": "یک روز می‌بینی!"
+    }
+   },
+   {
+    "s": "La pagherai!\"",
+    "st": {
+     "fa": "تاوانش را می‌دهی!»"
+    }
+   },
+   {
+    "s": "Coniglio andò a cercare Fuoco e disse: \"Vai a bruciare Ippopotamo quando esce dall'acqua per mangiare l'erba.",
+    "st": {
+     "fa": "خرگوش سراغ آتش رفت و گفت: «وقتی اسب آبی از آب بیرون آمد تا علف بخورد، برو و او را بسوزان."
+    }
+   },
+   {
+    "s": "Mi ha schiacciato il piede!\"",
+    "st": {
+     "fa": "او مرا لگد کرد!»"
+    }
+   },
+   {
+    "s": "Fuoco rispose: \"Non c'è problema Coniglio, mio amico.",
+    "st": {
+     "fa": "آتش جواب داد: «باشد، دوست من خرگوش."
+    }
+   },
+   {
+    "s": "Farò quello che mi hai chiesto.\"",
+    "st": {
+     "fa": "همان کاری را می‌کنم که خواستی.»"
+    }
+   },
+   {
+    "s": "Più tardi, Ippopotamo stava mangiando l'erba lontano dal fiume quando: \"Whoosh!\"",
+    "st": {
+     "fa": "بعدتر، اسب آبی دور از رودخانه علف می‌خورد که ناگهان: «هووش!»"
+    }
+   },
+   {
+    "s": "Fuoco esplose in mille fiamme.",
+    "st": {
+     "fa": "آتش شعله کشید."
+    }
+   },
+   {
+    "s": "Le fiamme incominciarono a bruciare il pelo di Ippopotamo.",
+    "st": {
+     "fa": "شعله‌ها شروع کردند به سوزاندن موهای اسب آبی."
+    }
+   },
+   {
+    "s": "Ippopotamo cominciò a piangere e corse in acqua.",
+    "st": {
+     "fa": "اسب آبی به گریه افتاد و به طرف آب دوید."
+    }
+   },
+   {
+    "s": "Il suo pelo si era bruciato tutto con il fuoco.",
+    "st": {
+     "fa": "همهٔ موهایش سوخته بود."
+    }
+   },
+   {
+    "s": "Ippopotamo continuò a piangere: \"Il mio pelo si è bruciato col fuoco!",
+    "st": {
+     "fa": "اسب آبی همچنان گریه می‌کرد: «موهایم در آتش سوخت!"
+    }
+   },
+   {
+    "s": "Il mio pelo è sparito!",
+    "st": {
+     "fa": "موهایم از بین رفت!"
+    }
+   },
+   {
+    "s": "Il mio bellissimo pelo!\"",
+    "st": {
+     "fa": "موهای قشنگم!»"
+    }
+   },
+   {
+    "s": "Coniglio era felice che il pelo di Ippopotamo si fosse bruciato.",
+    "st": {
+     "fa": "خرگوش خیلی خوشحال بود که موهای اسب آبی سوخته است."
+    }
+   },
+   {
+    "s": "Da quel giorno, per paura del fuoco, gli ippopotami non si allontanano mai dall'acqua.",
+    "st": {
+     "fa": "و تا امروز، اسب آبی از ترس آتش هیچ‌وقت از آب دور نمی‌شود."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0210",
+  "title": "Tingi e le mucche",
+  "body": "Tingi viveva con sua nonna.\n\nBadava alle mucche insieme a lei.\n\nUn giorno i soldati vennero.\n\nPortarono via le mucche.\n\nTingi e sua nonna scapparono e si nascosero.\n\nSi nascosero tra i cespugli fino a sera.\n\nPoi i soldati tornarono.\n\nNonna nascose Tingi sotto le foglie.\n\nUno dei soldati mise un piede proprio su Tingi, ma lui rimase in silenzio.\n\nQuando la via fu libera, Tingi e sua nonna uscirono.\n\nE sgattaiolarono a casa in silenzio.\n\n---\n\nTesto: Ingrid Schechter. Illustrazioni: Ingrid Schechter. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0210/",
+  "image": "images/storybooks/sb-0210.jpg",
+  "sentences": [
+   {
+    "s": "Tingi viveva con sua nonna.",
+    "st": {
+     "fa": "تینگی با مادربزرگش زندگی می‌کرد."
+    }
+   },
+   {
+    "s": "Badava alle mucche insieme a lei.",
+    "st": {
+     "fa": "او همراه مادربزرگ از گاوها مراقبت می‌کرد."
+    }
+   },
+   {
+    "s": "Un giorno i soldati vennero.",
+    "st": {
+     "fa": "یک روز سربازها آمدند."
+    }
+   },
+   {
+    "s": "Portarono via le mucche.",
+    "st": {
+     "fa": "آن‌ها گاوها را بردند."
+    }
+   },
+   {
+    "s": "Tingi e sua nonna scapparono e si nascosero.",
+    "st": {
+     "fa": "تینگی و مادربزرگش فرار کردند و پنهان شدند."
+    }
+   },
+   {
+    "s": "Si nascosero tra i cespugli fino a sera.",
+    "st": {
+     "fa": "آن‌ها تا شب میان بوته‌ها پنهان ماندند."
+    }
+   },
+   {
+    "s": "Poi i soldati tornarono.",
+    "st": {
+     "fa": "بعد سربازها برگشتند."
+    }
+   },
+   {
+    "s": "Nonna nascose Tingi sotto le foglie.",
+    "st": {
+     "fa": "مادربزرگ تینگی را زیر برگ‌ها پنهان کرد."
+    }
+   },
+   {
+    "s": "Uno dei soldati mise un piede proprio su Tingi, ma lui rimase in silenzio.",
+    "st": {
+     "fa": "یکی از سربازها پایش را درست روی او گذاشت، اما تینگی ساکت ماند."
+    }
+   },
+   {
+    "s": "Quando la via fu libera, Tingi e sua nonna uscirono.",
+    "st": {
+     "fa": "وقتی خطر گذشت، تینگی و مادربزرگش بیرون آمدند."
+    }
+   },
+   {
+    "s": "E sgattaiolarono a casa in silenzio.",
+    "st": {
+     "fa": "آن‌ها خیلی بی‌صدا به خانه برگشتند."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0296",
+  "title": "Tom il venditore di banane",
+  "body": "Tom porta un cesto di banane mature.\n\nTom va al mercato per vendere le banane.\n\nLa gente al mercato compra la frutta.\n\nMa nessuno compra le banane di Tom. Preferiscono comprare la frutta dalle donne.\n\n\"Nella nostra comunità, solo le donne vendono frutta,\" dice la gente. \"Che uomo è questo?\" chiede la gente.\n\nMa Tom non si arrende. Urla: \"Comprate le mie banane! Le mie dolci, mature banane!\"\n\nUna donna prende un po' di banane dal cesto. Le osserva attentamente.\n\nLa donna compra le banane.\n\nAltra gente va al suo banco. Comprano le banane di Tom e le mangiano.\n\nPresto, il cesto è vuoto. Tom conta i soldi che ha guadagnato.\n\nPoi Tom compra sapone, zucchero e pane. Mette le cose nel suo cesto.\n\nTom bilancia il cesto sulla sua testa e torna a casa.\n\n---\n\nTesto: Humphreys Odunga. Illustrazioni: Zablon Alex Nguku. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 4.0 (creativecommons.org/licenses/by/4.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0296/",
+  "image": "images/storybooks/sb-0296.jpg",
+  "sentences": [
+   {
+    "s": "Tom porta un cesto di banane mature.",
+    "st": {
+     "fa": "تام یک سبد موز رسیده می‌برد."
+    }
+   },
+   {
+    "s": "Tom va al mercato per vendere le banane.",
+    "st": {
+     "fa": "تام به بازار می‌رود تا موز بفروشد."
+    }
+   },
+   {
+    "s": "La gente al mercato compra la frutta.",
+    "st": {
+     "fa": "مردم در بازار میوه می‌خرند."
+    }
+   },
+   {
+    "s": "Ma nessuno compra le banane di Tom.",
+    "st": {
+     "fa": "اما هیچ‌کس موزهای تام را نمی‌خرد."
+    }
+   },
+   {
+    "s": "Preferiscono comprare la frutta dalle donne.",
+    "st": {
+     "fa": "مردم ترجیح می‌دهند از زن‌ها میوه بخرند."
+    }
+   },
+   {
+    "s": "\"Nella nostra comunità, solo le donne vendono frutta,\" dice la gente.",
+    "st": {
+     "fa": "مردم می‌گویند: «در روستای ما فقط زن‌ها میوه می‌فروشند.»"
+    }
+   },
+   {
+    "s": "\"Che uomo è questo?\" chiede la gente.",
+    "st": {
+     "fa": "مردم می‌پرسند: «این دیگر چه جور مردی است؟»"
+    }
+   },
+   {
+    "s": "Ma Tom non si arrende.",
+    "st": {
+     "fa": "اما تام تسلیم نمی‌شود."
+    }
+   },
+   {
+    "s": "Urla: \"Comprate le mie banane!",
+    "st": {
+     "fa": "او داد می‌زند: «موزهای مرا بخرید!"
+    }
+   },
+   {
+    "s": "Le mie dolci, mature banane!\"",
+    "st": {
+     "fa": "موزهای شیرین و رسیدهٔ مرا بخرید!»"
+    }
+   },
+   {
+    "s": "Una donna prende un po' di banane dal cesto.",
+    "st": {
+     "fa": "زنی چند موز برمی‌دارد."
+    }
+   },
+   {
+    "s": "Le osserva attentamente.",
+    "st": {
+     "fa": "او با دقت به موزها نگاه می‌کند."
+    }
+   },
+   {
+    "s": "La donna compra le banane.",
+    "st": {
+     "fa": "زن موزها را می‌خرد."
+    }
+   },
+   {
+    "s": "Altra gente va al suo banco.",
+    "st": {
+     "fa": "آدم‌های بیشتری می‌آیند."
+    }
+   },
+   {
+    "s": "Comprano le banane di Tom e le mangiano.",
+    "st": {
+     "fa": "آن‌ها موزهای تام را می‌خرند و می‌خورند."
+    }
+   },
+   {
+    "s": "Presto, il cesto è vuoto.",
+    "st": {
+     "fa": "خیلی زود همهٔ موزها تمام می‌شود."
+    }
+   },
+   {
+    "s": "Tom conta i soldi che ha guadagnato.",
+    "st": {
+     "fa": "تام پولی را که درآورده می‌شمارد."
+    }
+   },
+   {
+    "s": "Poi Tom compra sapone, zucchero e pane.",
+    "st": {
+     "fa": "بعد تام صابون، شکر و نان می‌خرد."
+    }
+   },
+   {
+    "s": "Mette le cose nel suo cesto.",
+    "st": {
+     "fa": "او این چیزها را در سبدش می‌گذارد."
+    }
+   },
+   {
+    "s": "Tom bilancia il cesto sulla sua testa e torna a casa.",
+    "st": {
+     "fa": "تام سبد را روی سرش نگه می‌دارد و به خانه برمی‌گردد."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0337",
+  "title": "Bambini di cera",
+  "body": "C'era una volta una famiglia che viveva felice.\n\nNon litigavano mai fra di loro. I bambini aiutavano i loro genitori a casa e nei campi.\n\nMa non erano autorizzati ad avvicinarsi al fuoco.\n\nDovevano fare tutti i loro lavori durante la notte. Perché erano fatti di cera!\n\nMa uno dei ragazzi sognava di uscire fuori alla luce del sole.\n\nUn giorno il sogno fu troppo forte. I suoi fratelli cercarono di avvertirlo...\n\nMa era troppo tardi! Si sciolse al caldo sole.\n\nI bimbi di cera erano troppo tristi di vedere il loro fratello sciogliersi via.\n\nPerciò fecero un piano. Modellarono la massa di cera sciolta a forma di uccello.\n\nPortarono il fratello uccello in alto su una montagna.\n\nE quando il sole sorse, questo volò via cantando alla luce del mattino.\n\n---\n\nTesto: Southern African Folktale. Illustrazioni: Wiehan de Jager. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0337/",
+  "image": "images/storybooks/sb-0337.jpg",
+  "sentences": [
+   {
+    "s": "C'era una volta una famiglia che viveva felice.",
+    "st": {
+     "fa": "یکی بود یکی نبود، خانواده‌ای بود که خیلی خوشبخت بود."
+    }
+   },
+   {
+    "s": "Non litigavano mai fra di loro.",
+    "st": {
+     "fa": "بچه‌ها هیچ‌وقت با هم دعوا نمی‌کردند."
+    }
+   },
+   {
+    "s": "I bambini aiutavano i loro genitori a casa e nei campi.",
+    "st": {
+     "fa": "آن‌ها در خانه و مزرعه به پدر و مادرشان کمک می‌کردند."
+    }
+   },
+   {
+    "s": "Ma non erano autorizzati ad avvicinarsi al fuoco.",
+    "st": {
+     "fa": "اما اجازه نداشتند به آتش نزدیک شوند."
+    }
+   },
+   {
+    "s": "Dovevano fare tutti i loro lavori durante la notte.",
+    "st": {
+     "fa": "آن‌ها باید همهٔ کارهایشان را شب انجام می‌دادند."
+    }
+   },
+   {
+    "s": "Perché erano fatti di cera!",
+    "st": {
+     "fa": "چون از موم ساخته شده بودند!"
+    }
+   },
+   {
+    "s": "Ma uno dei ragazzi sognava di uscire fuori alla luce del sole.",
+    "st": {
+     "fa": "اما یکی از پسرها خیلی دلش می‌خواست زیر نور آفتاب برود."
+    }
+   },
+   {
+    "s": "Un giorno il sogno fu troppo forte.",
+    "st": {
+     "fa": "یک روز دیگر طاقت نیاورد."
+    }
+   },
+   {
+    "s": "I suoi fratelli cercarono di avvertirlo...",
+    "st": {
+     "fa": "برادرهایش به او هشدار دادند که این کار را نکند..."
+    }
+   },
+   {
+    "s": "Ma era troppo tardi!",
+    "st": {
+     "fa": "اما دیگر دیر شده بود!"
+    }
+   },
+   {
+    "s": "Si sciolse al caldo sole.",
+    "st": {
+     "fa": "او زیر آفتاب داغ آب شد."
+    }
+   },
+   {
+    "s": "I bimbi di cera erano troppo tristi di vedere il loro fratello sciogliersi via.",
+    "st": {
+     "fa": "بچه‌های مومی خیلی ناراحت شدند که دیدند برادرشان آب شده است."
+    }
+   },
+   {
+    "s": "Perciò fecero un piano.",
+    "st": {
+     "fa": "اما نقشه‌ای کشیدند."
+    }
+   },
+   {
+    "s": "Modellarono la massa di cera sciolta a forma di uccello.",
+    "st": {
+     "fa": "آن‌ها موم آب‌شده را برداشتند و از آن یک پرنده ساختند."
+    }
+   },
+   {
+    "s": "Portarono il fratello uccello in alto su una montagna.",
+    "st": {
+     "fa": "آن‌ها برادر پرنده‌شان را به بالای کوه بلندی بردند."
+    }
+   },
+   {
+    "s": "E quando il sole sorse, questo volò via cantando alla luce del mattino.",
+    "st": {
+     "fa": "و وقتی خورشید طلوع کرد، برادرشان آوازخوانان در نور صبح پرواز کرد و رفت."
+    }
+   }
+  ]
+ },
+ {
+  "key": "dataset:storybooks:it:0342",
+  "title": "Punizione",
+  "body": "Un giorno, mamma raccolse molta frutta.\n\n\"Possiamo avere un po' di frutta?\" chiedemmo. \"Mangeremo la frutta stasera,\" disse mamma.\n\nMio fratello Rahim era molto ingordo. Assaggiò tutta la frutta. Mangiò molta di essa.\n\n\"Guarda cosa ha fatto Rahim!\" gridò il mio fratellino più piccolo. \"Rahim è monello ed egoista!\" dissi io.\n\nMamma si arrabbiò con Rahim.\n\nAnche noi eravamo arrabbiati con Rahim, ma lui non si sentiva in colpa.\n\n\"Non punirai Rahim?\" chiese il mio fratellino.\n\n\"Rahim, presto te ne pentirai,\" avvertì la mamma.\n\nRahim cominciò a sentirsi male.\n\n\"Mi fa malissimo la pancia,\" bisbigliò Rahim.\n\nMamma sapeva che questo sarebbe successo. La frutta stava punendo Rahim!\n\nPiù tardi, Rahim chiese scusa a tutti noi. \"Non sarò più così ingordo,\" promise. E noi tutti gli credemmo.\n\n---\n\nTesto: Adelheid Marie Bwire. Illustrazioni: Melany Pietersen. Traduzione: Laura Pighini. Fonte: Storybooks Canada, licenza CC BY 3.0 (creativecommons.org/licenses/by/3.0). Testo rivisto.",
+  "sourceUrl": "https://www.storybookscanada.ca/stories/it/0342/",
+  "image": "images/storybooks/sb-0342.jpg",
+  "sentences": [
+   {
+    "s": "Un giorno, mamma raccolse molta frutta.",
+    "st": {
+     "fa": "یک روز مامان میوهٔ زیادی آورد."
+    }
+   },
+   {
+    "s": "\"Possiamo avere un po' di frutta?\" chiedemmo.",
+    "st": {
+     "fa": "پرسیدیم: «کی می‌توانیم میوه بخوریم؟»"
+    }
+   },
+   {
+    "s": "\"Mangeremo la frutta stasera,\" disse mamma.",
+    "st": {
+     "fa": "مامان گفت: «امشب میوه می‌خوریم.»"
+    }
+   },
+   {
+    "s": "Mio fratello Rahim era molto ingordo.",
+    "st": {
+     "fa": "برادرم رحیم شکمو است."
+    }
+   },
+   {
+    "s": "Assaggiò tutta la frutta.",
+    "st": {
+     "fa": "همهٔ میوه‌ها را می‌چشد."
+    }
+   },
+   {
+    "s": "Mangiò molta di essa.",
+    "st": {
+     "fa": "خیلی زیاد می‌خورد."
+    }
+   },
+   {
+    "s": "\"Guarda cosa ha fatto Rahim!\" gridò il mio fratellino più piccolo.",
+    "st": {
+     "fa": "برادر کوچکم داد زد: «ببین رحیم چه کار کرده!»"
+    }
+   },
+   {
+    "s": "\"Rahim è monello ed egoista!\" dissi io.",
+    "st": {
+     "fa": "من گفتم: «رحیم شیطان و خودخواه است.»"
+    }
+   },
+   {
+    "s": "Mamma si arrabbiò con Rahim.",
+    "st": {
+     "fa": "مامان از دست رحیم عصبانی است."
+    }
+   },
+   {
+    "s": "Anche noi eravamo arrabbiati con Rahim, ma lui non si sentiva in colpa.",
+    "st": {
+     "fa": "ما هم از دست رحیم عصبانی بودیم، اما او احساس گناه نمی‌کرد."
+    }
+   },
+   {
+    "s": "\"Non punirai Rahim?\" chiese il mio fratellino.",
+    "st": {
+     "fa": "برادر کوچکم پرسید: «رحیم را تنبیه نمی‌کنی؟»"
+    }
+   },
+   {
+    "s": "\"Rahim, presto te ne pentirai,\" avvertì la mamma.",
+    "st": {
+     "fa": "مامان هشدار داد: «رحیم، به‌زودی پشیمان می‌شوی.»"
+    }
+   },
+   {
+    "s": "Rahim cominciò a sentirsi male.",
+    "st": {
+     "fa": "حال رحیم بد شد."
+    }
+   },
+   {
+    "s": "\"Mi fa malissimo la pancia,\" bisbigliò Rahim.",
+    "st": {
+     "fa": "رحیم زیر لب گفت: «شکمم خیلی درد می‌کند.»"
+    }
+   },
+   {
+    "s": "Mamma sapeva che questo sarebbe successo.",
+    "st": {
+     "fa": "مامان می‌دانست این‌طور می‌شود."
+    }
+   },
+   {
+    "s": "La frutta stava punendo Rahim!",
+    "st": {
+     "fa": "میوه‌ها رحیم را تنبیه کردند!"
+    }
+   },
+   {
+    "s": "Più tardi, Rahim chiese scusa a tutti noi.",
+    "st": {
+     "fa": "بعدتر رحیم از همه عذرخواهی کرد."
+    }
+   },
+   {
+    "s": "\"Non sarò più così ingordo,\" promise.",
+    "st": {
+     "fa": "او قول داد: «دیگر این‌قدر شکمو نمی‌شوم.»"
+    }
+   },
+   {
+    "s": "E noi tutti gli credemmo.",
+    "st": {
+     "fa": "و ما همه حرفش را باور کردیم."
+    }
+   }
+  ]
+ }
+]
