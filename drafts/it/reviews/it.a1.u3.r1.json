@@ -1,0 +1,118 @@
+{
+ "unit": "it.a1.u3",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.u3",
+   "severity": "minor",
+   "problem": "The three image paths conflict with the requested literal marker. The checker requires those paths in saved drafts.",
+   "fix": "Used the requested marker 2 on t4 in each lesson. The checker still expects expanded paths.",
+   "open": true
+  },
+  {
+   "id": "it.a1.u3.review.application",
+   "severity": "minor",
+   "problem": "Repeated Persian pronouns obscure whose brother the young man is.",
+   "fix": "Named Bruno and clarified Nina’s guess in the feedback for a.",
+   "open": false
+  },
+  {
+   "id": "it.a1.foto",
+   "severity": "minor",
+   "problem": "The age chunk skips solo in the dialogue.",
+   "fix": "Included solo and translated it.",
+   "open": false
+  },
+  {
+   "id": "it.a1.foto",
+   "severity": "minor",
+   "problem": "The age tip suggests that ha applies to any one person, including the speaker or listener.",
+   "fix": "Specified third-person singular.",
+   "open": false
+  },
+  {
+   "id": "it.a1.foto.q1",
+   "severity": "minor",
+   "problem": "Nina can be read as the object of vedere.",
+   "fix": "Made Nina’s point of view explicit.",
+   "open": false
+  },
+  {
+   "id": "it.a1.foto.q4",
+   "severity": "minor",
+   "problem": "The Persian age statement mixes two constructions awkwardly.",
+   "fix": "Used the standard age construction with دارد.",
+   "open": false
+  },
+  {
+   "id": "it.a1.foto.q5",
+   "severity": "major",
+   "problem": "Sono solo vent’anni is grammatical as a statement about duration. A duration reading also makes è a risky distractor.",
+   "fix": "Used the infinitive and past participle of avere as distractors and explained both forms.",
+   "open": false
+  },
+  {
+   "id": "it.a1.zaini.t2",
+   "severity": "minor",
+   "problem": "The Persian repeats هم in an awkward sequence.",
+   "fix": "Used a natural colloquial expression for the two identical bags.",
+   "open": false
+  },
+  {
+   "id": "it.a1.zaini",
+   "severity": "minor",
+   "problem": "The vocabulary entry lo zaino does not occur in the dialogue.",
+   "fix": "Used il mio zaino from t7 and included the possessive in Persian.",
+   "open": false
+  },
+  {
+   "id": "it.a1.zaini",
+   "severity": "minor",
+   "problem": "The production checklist requires a count that the prompt supplies without asking learners to say it.",
+   "fix": "Asked learners to give the count in both languages.",
+   "open": false
+  },
+  {
+   "id": "it.a1.zaini.q2",
+   "severity": "minor",
+   "problem": "The feedback relies on the backpacks being blue, which the stimulus omits.",
+   "fix": "Cited Elena’s instruction about the labels.",
+   "open": false
+  },
+  {
+   "id": "it.a1.zaini.q4",
+   "severity": "minor",
+   "problem": "The feedback invents a movement toward the other bag.",
+   "fix": "Explained the choice through the names on the labels.",
+   "open": false
+  },
+  {
+   "id": "it.a1.uscita.q1",
+   "severity": "major",
+   "problem": "Chi aspetta Viola can also ask who is waiting for Viola.",
+   "fix": "Asked who Viola thinks is coming at noon.",
+   "open": false
+  },
+  {
+   "id": "it.a1.uscita.q5",
+   "severity": "major",
+   "problem": "All three verb forms fit the original gap with different omitted subjects.",
+   "fix": "Added io to t6 and the gap, updated its evidence and synchronized the assessment stimulus and evidence.",
+   "open": false
+  },
+  {
+   "id": "it.a1.uscita",
+   "severity": "minor",
+   "problem": "The listening question allows either Viola or her father to be the subject of aspetta.",
+   "fix": "Asked where Viola waits, with Viola as the only possible subject.",
+   "open": false
+  },
+  {
+   "id": "it.a1.uscita",
+   "severity": "minor",
+   "problem": "The venire tip can suggest that viene applies to anyone other than the speaker, including the listener.",
+   "fix": "Named the subject pronouns for each form.",
+   "open": false
+  }
+ ]
+}

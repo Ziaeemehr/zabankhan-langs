@@ -1,0 +1,56 @@
+{
+ "unit": "ru.a1.u4",
+ "round": 2,
+ "findings": [
+  {
+   "id": "ru.a1.desk.q6",
+   "severity": "major",
+   "problem": "The reorder sentence На скамейке две ручки! also has a sensible order Две ручки на скамейке!, so it does not have only one sensible order.",
+   "fix": "Replaced the sentence with Это твои инициалы! taken from Lena's line in t5 and rebuilt the tokens.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.desk",
+   "severity": "minor",
+   "problem": "The listening question asked about the second pen, but the excerpt never introduces a first or second pen; the near pen is the one with Л.",
+   "fix": "Changed the question to ask about the pen nearby (ближней ручке), matching Petya's этой ручке in t6.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.board.q6",
+   "severity": "major",
+   "problem": "The reorder sentence На картинке чашка чая. has two sensible orders, including Чашка чая на картинке.",
+   "fix": "Replaced it with Что на этой карточке? taken from Pavel's line in t1, which has one natural order.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.reading.q6",
+   "severity": "major",
+   "problem": "The reorder sentence Смотри, он в школе! has two sensible orders, such as Он в школе, смотри!",
+   "fix": "Replaced it with Я читаю комикс про кота. taken from Alina's line in t3, which has one natural order.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.reading.q1",
+   "severity": "minor",
+   "problem": "The Persian feedback for the wrong option Радио only repeated that Nikita says he listens to music and did not say why radio is wrong.",
+   "fix": "Changed the feedback to say Nikita does not mention radio and talks about music.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.u4.assessment.application",
+   "severity": "major",
+   "problem": "The Persian feedback for the wrong option Слушать музыку said Nikita proposes reading comics together in the library, which is not what the distractor is about and misattributes the proposal.",
+   "fix": "Rewrote the distractor feedback: Nikita listens to music, but the two friends are going to read together in the library.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.u4.assessment.application",
+   "severity": "minor",
+   "problem": "The Persian feedback for the wrong option Писать слова only said the friends talk about reading and did not say writing is wrong.",
+   "fix": "Added that the friends talk about reading, not writing.",
+   "open": false
+  }
+ ],
+ "note": "Two reorder sentences and the listening question were replaced again afterwards with whole sentences and simpler words."
+}

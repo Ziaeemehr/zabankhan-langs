@@ -1,0 +1,118 @@
+{
+ "unit": "it.a1.u1",
+ "round": 2,
+ "findings": [
+  {
+   "id": "it.a1.u1.assessment.application",
+   "severity": "minor",
+   "problem": "The Persian question omits the noun after چه in a question about several items.",
+   "fix": "Used چه چیزهایی to ask for the full order.",
+   "open": false
+  },
+  {
+   "id": "it.a1.greeting.t2",
+   "severity": "minor",
+   "problem": "The Persian reply sounds like a promise to do something rather than confirmation that the seat is free.",
+   "fix": "Used بله، البته for the affirmative reply.",
+   "open": false
+  },
+  {
+   "id": "it.a1.greeting.t8",
+   "severity": "minor",
+   "problem": "The Persian response uses an awkward possessive construction.",
+   "fix": "Used اولین جلسهٔ من for Marco’s first class.",
+   "open": false
+  },
+  {
+   "id": "it.a1.greeting",
+   "severity": "minor",
+   "problem": "The isolated adjective libero gives two meanings without showing how to ask about a seat.",
+   "fix": "Used Giulia’s full question with the seat-specific meaning.",
+   "open": false
+  },
+  {
+   "id": "it.a1.greeting.q3",
+   "severity": "minor",
+   "problem": "The extract starts with a negative answer and omits the question that explains it.",
+   "fix": "Included Marco’s preceding question to give the exchange its context.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe.q1",
+   "severity": "minor",
+   "problem": "The Persian objective uses a cumbersome passive modifier and the feedback for c repeats it as a long relative clause.",
+   "fix": "Named Chiara in the objective and shortened the feedback for c.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe.q2",
+   "severity": "minor",
+   "problem": "The Persian objective uses a stiff passive construction and the feedback for c leaves the Italian pastry name unexplained.",
+   "fix": "Used an active objective and gave the Persian meaning of the order in feedback for c.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe.q4",
+   "severity": "minor",
+   "problem": "The dialogue establishes the amount due without showing a payment.",
+   "fix": "Asked how much Chiara has to pay in both languages.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe.q5",
+   "severity": "minor",
+   "problem": "Both consecutive café questions had the correct response in position b.",
+   "fix": "Moved un to a and linked the feedback for una to b.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe",
+   "severity": "minor",
+   "problem": "The elision tip presents the shortening of di before acqua as obligatory in every context.",
+   "fix": "Limited the explanation to the two examples and identified the omitted vowels.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe",
+   "severity": "minor",
+   "problem": "Di’ per favore can be read as a polite request to speak.",
+   "fix": "Used Usa per favore to identify the expression the learner should include.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cognome.t6",
+   "severity": "minor",
+   "problem": "The Persian line drops the auxiliary in an otherwise formal exchange.",
+   "fix": "Restored است to match the register.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cognome.t8",
+   "severity": "minor",
+   "problem": "The Persian shifts from a present state to a completed action and mixes formal and conversational wording.",
+   "fix": "Expressed the present state of the form in Persian.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cognome",
+   "severity": "minor",
+   "problem": "The Italian vocabulary entry lacks the question marking present in its Persian equivalent.",
+   "fix": "Presented Come si scrive? as a standalone question.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cognome.q5",
+   "severity": "minor",
+   "problem": "The gap tests agreement with modulo, unrelated to the lesson’s letter and number work.",
+   "fix": "Kept the same verb choices and tested the singular expression used to locate the letter h, with matching feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cognome.q6",
+   "severity": "major",
+   "problem": "Both Sara Ghirardi and Ghirardi Sara are possible in a registration setting, especially when spoken without punctuation.",
+   "fix": "Used the second sentence of Sara’s introduction to remove the name-order ambiguity.",
+   "open": false
+  }
+ ]
+}

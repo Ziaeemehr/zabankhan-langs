@@ -1,0 +1,2299 @@
+{
+  "language": "ru",
+  "characters": [
+    {
+      "name": "Ольга",
+      "gender": "female",
+      "age": "adult",
+      "look": "Copper bob with a side part, slim, teal cardigan over a white blouse"
+    },
+    {
+      "name": "Андрей",
+      "gender": "male",
+      "age": "adult",
+      "look": "Short wavy black hair, tall and broad, navy overshirt and jeans"
+    },
+    {
+      "name": "Катя",
+      "gender": "female",
+      "age": "teen",
+      "look": "Long brown ponytail with a red tie, lanky, cream hoodie and black jeans"
+    },
+    {
+      "name": "Максим",
+      "gender": "male",
+      "age": "adult",
+      "look": "Close-cut fair hair and a short beard, sturdy, black café apron over a striped shirt"
+    },
+    {
+      "name": "Мария",
+      "gender": "female",
+      "age": "adult",
+      "look": "Dark curls to the chin, petite, mustard coat and brown boots"
+    },
+    {
+      "name": "Дмитрий",
+      "gender": "male",
+      "age": "adult",
+      "look": "Straight chestnut hair brushed back, lean, grey jacket and blue scarf"
+    },
+    {
+      "name": "Анна",
+      "gender": "female",
+      "age": "adult",
+      "look": "Blond braid over one shoulder, medium build, lilac sweater and dark trousers"
+    },
+    {
+      "name": "Иван",
+      "gender": "male",
+      "age": "adult",
+      "look": "Short dark hair with a widow’s peak, stocky, green checked shirt and jeans"
+    },
+    {
+      "name": "Лена",
+      "gender": "female",
+      "age": "child",
+      "look": "Two dark braids with white bows, small and slim, red pinafore over a cream shirt"
+    },
+    {
+      "name": "Петя",
+      "gender": "male",
+      "age": "child",
+      "look": "Tousled sandy hair, small and wiry, blue sweatshirt with a yellow star and jeans"
+    },
+    {
+      "name": "Миша",
+      "gender": "male",
+      "age": "child",
+      "look": "Straight black fringe, round build, orange hoodie and grey joggers"
+    },
+    {
+      "name": "Соня",
+      "gender": "female",
+      "age": "child",
+      "look": "Short blond curls, tall for her age, pink jumper and denim overalls"
+    },
+    {
+      "name": "Зоя",
+      "gender": "female",
+      "age": "senior",
+      "look": "Silver hair in a low bun, short and full-figured, plum cardigan and floral skirt"
+    },
+    {
+      "name": "Борис",
+      "gender": "male",
+      "age": "senior",
+      "look": "Bald crown with white sides and a moustache, broad, brown vest over a blue shirt"
+    },
+    {
+      "name": "Галина",
+      "gender": "female",
+      "age": "senior",
+      "look": "Short ash-grey waves, tall and lean, burgundy coat and patterned headscarf"
+    },
+    {
+      "name": "Виктор",
+      "gender": "male",
+      "age": "senior",
+      "look": "Silver crew cut, wiry, olive jacket and flat cap"
+    },
+    {
+      "name": "Никита",
+      "gender": "male",
+      "age": "teen",
+      "look": "Shaggy dark blond hair, slim, red windbreaker and black trainers"
+    },
+    {
+      "name": "Алина",
+      "gender": "female",
+      "age": "teen",
+      "look": "Straight black hair with blunt bangs, tall and slight, denim jacket and purple backpack"
+    },
+    {
+      "name": "Наталья",
+      "gender": "female",
+      "age": "adult",
+      "look": "Dark auburn hair in a high bun, broad-shouldered, white coat over green scrubs"
+    },
+    {
+      "name": "Сергей",
+      "gender": "male",
+      "age": "adult",
+      "look": "Black buzz cut, muscular, blue work jacket with reflective bands and cargo trousers"
+    },
+    {
+      "name": "Ирина",
+      "gender": "female",
+      "age": "adult",
+      "look": "Shoulder-length honey curls, curvy, navy blazer and pale pink scarf"
+    },
+    {
+      "name": "Павел",
+      "gender": "male",
+      "age": "adult",
+      "look": "Short brown curls and round glasses, lanky, corduroy jacket and cream shirt"
+    },
+    {
+      "name": "Светлана",
+      "gender": "female",
+      "age": "adult",
+      "look": "Salt-and-pepper pixie cut, stocky, purple tunic and black trousers"
+    },
+    {
+      "name": "Роман",
+      "gender": "male",
+      "age": "adult",
+      "look": "Long dark hair tied at the nape, tall and lean, tan jacket and black turtleneck"
+    },
+    {
+      "name": "Даша",
+      "gender": "female",
+      "age": "adult",
+      "look": "Light brown shoulder-length waves, athletic, turquoise tracksuit and white trainers"
+    },
+    {
+      "name": "Олег",
+      "gender": "male",
+      "age": "adult",
+      "look": "Red hair and a neat ginger beard, heavyset, charcoal sweater and khaki trousers"
+    },
+    {
+      "name": "Людмила",
+      "gender": "female",
+      "age": "adult",
+      "look": "Black hair in a French twist, medium build, blue uniform jacket and silver brooch"
+    },
+    {
+      "name": "Тимур",
+      "gender": "male",
+      "age": "adult",
+      "look": "Short black curls, compact and athletic, maroon polo and dark jeans"
+    },
+    {
+      "name": "Вера",
+      "gender": "female",
+      "age": "adult",
+      "look": "Straight fair bob with a side fringe, slender, forest-green dress and beige belt"
+    },
+    {
+      "name": "Фёдор",
+      "gender": "male",
+      "age": "adult",
+      "look": "Receding grey-brown hair and square glasses, tall and heavyset, navy suit and checked tie"
+    }
+  ],
+  "units": [
+    {
+      "id": "ru.a1.u1",
+      "level": "A1",
+      "order": 1,
+      "titleFr": "Знакомство и заказ в кафе",
+      "titleFa": "آشنایی و سفارش در کافه",
+      "lessons": [
+        {
+          "id": "ru.a1.greeting",
+          "order": 1,
+          "titleFr": "Меня зовут Ольга",
+          "situation": "At their first language class, Olga asks Andrei if the seat beside him is free. He welcomes her and they exchange names and hometowns.",
+          "speakers": [
+            "Ольга",
+            "Андрей"
+          ],
+          "canDo": "Greet a new classmate politely and say where you are from.",
+          "canDoFa": "به هم‌کلاسی جدیدتان مؤدبانه سلام کنید، خودتان را معرفی کنید و بگویید اهل کجا هستید.",
+          "grammarNoteIds": [
+            "lichnye-mestoimeniya",
+            "eto-i-nulevaya-svyazka"
+          ],
+          "vocabularyField": "Greetings, names and hometowns",
+          "reviewOf": []
+        },
+        {
+          "id": "ru.a1.cafe",
+          "order": 2,
+          "titleFr": "Один капучино, пожалуйста",
+          "situation": "At a café, Katya tells Maksim she wants a cappuccino and decides to eat in. He brings her apple pie and water too and gives her the total.",
+          "speakers": [
+            "Катя",
+            "Максим"
+          ],
+          "canDo": "Order a drink and a snack and ask for the bill.",
+          "canDoFa": "نوشیدنی و خوراکی سفارش دهید و مبلغ صورتحساب را بپرسید.",
+          "grammarNoteIds": [
+            "rod-sushchestvitelnykh",
+            "chislitelnye-1-100"
+          ],
+          "vocabularyField": "Café orders and prices",
+          "reviewOf": []
+        },
+        {
+          "id": "ru.a1.name",
+          "order": 3,
+          "titleFr": "Как пишется ваше имя?",
+          "situation": "At the course desk, Andrei is unsure how to write Olga’s name on a badge. She spells it aloud and he reads it back with the stress on the first syllable.",
+          "speakers": [
+            "Ольга",
+            "Андрей"
+          ],
+          "canDo": "Spell a name in Cyrillic and check its pronunciation.",
+          "canDoFa": "نامی را با حروف سیریلیک هجی کنید و تلفظش را بررسی کنید.",
+          "grammarNoteIds": [
+            "alfavit-i-zvuki",
+            "udarenie-i-reduktsiya"
+          ],
+          "vocabularyField": "Cyrillic letters and personal names",
+          "reviewOf": [
+            "ru.a1.greeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a1.u2",
+      "level": "A1",
+      "order": 2,
+      "titleFr": "В городе и утром",
+      "titleFa": "مسیریابی در شهر و کارهای صبحگاهی",
+      "lessons": [
+        {
+          "id": "ru.a1.directions",
+          "order": 1,
+          "titleFr": "Где метро?",
+          "situation": "On a city street, Maria asks Dmitri where the metro is and whether it is far. He points out the left turn at the traffic lights and tells her it is a five-minute walk.",
+          "speakers": [
+            "Мария",
+            "Дмитрий"
+          ],
+          "canDo": "Ask where the metro is and follow simple directions.",
+          "canDoFa": "بپرسید مترو کجاست و راهنمایی ساده برای رسیدن به آن را دنبال کنید.",
+          "grammarNoteIds": [
+            "gde-i-kuda"
+          ],
+          "vocabularyField": "Directions and street landmarks",
+          "reviewOf": [
+            "ru.a1.greeting"
+          ]
+        },
+        {
+          "id": "ru.a1.morning",
+          "order": 2,
+          "titleFr": "Утро перед работой",
+          "situation": "Before work, Anna and Ivan compare their mornings to see whether they keep the same hours. They find that Anna gets up half an hour earlier and Ivan takes the bus.",
+          "speakers": [
+            "Анна",
+            "Иван"
+          ],
+          "canDo": "Say when you get up, what you eat and how you get to work.",
+          "canDoFa": "بگویید چه ساعتی بیدار می‌شوید، چه می‌خورید و چطور به محل کار می‌روید.",
+          "grammarNoteIds": [
+            "vremya-i-dni-nedeli",
+            "idti-i-ekhat"
+          ],
+          "vocabularyField": "Breakfast and commuting",
+          "reviewOf": [
+            "ru.a1.cafe"
+          ]
+        },
+        {
+          "id": "ru.a1.exit",
+          "order": 3,
+          "titleFr": "Это выход?",
+          "situation": "At a Moscow metro station, Katya mistakes the entrance for the exit. Nikita reads both signs aloud and she picks the door marked «Выход».",
+          "speakers": [
+            "Катя",
+            "Никита"
+          ],
+          "canDo": "Ask whether a door is the exit and distinguish the two signs.",
+          "canDoFa": "بپرسید آیا این در خروجی است و تابلوهای ورود و خروج را از هم تشخیص دهید.",
+          "grammarNoteIds": [
+            "voprosy-i-otritsanie",
+            "tverdye-i-myagkie-soglasnye"
+          ],
+          "vocabularyField": "Metro signs and doors",
+          "reviewOf": [
+            "ru.a1.directions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a1.u3",
+      "level": "A1",
+      "order": 3,
+      "titleFr": "Семейный альбом",
+      "titleFa": "آلبوم خانوادگی",
+      "lessons": [
+        {
+          "id": "ru.a1.photo",
+          "order": 1,
+          "titleFr": "Это твой брат?",
+          "situation": "At home, Lena points to a boy in an old photo and asks her grandfather Boris if he is his brother. Boris explains that the boy is Lena’s father.",
+          "speakers": [
+            "Лена",
+            "Борис"
+          ],
+          "canDo": "Ask how someone is related to you and identify a family member.",
+          "canDoFa": "بپرسید کسی چه نسبتی با شما دارد و یکی از اعضای خانواده را معرفی کنید.",
+          "grammarNoteIds": [
+            "prityazhatelnye-mestoimeniya",
+            "voprosy-i-otritsanie"
+          ],
+          "vocabularyField": "Family relationships",
+          "reviewOf": [
+            "ru.a1.greeting"
+          ]
+        },
+        {
+          "id": "ru.a1.twins",
+          "order": 2,
+          "titleFr": "Красные шапки",
+          "situation": "At school, Sonya and Petya are matching family photos to names. Petya spots the twins by their identical red hats and Sonya labels the picture.",
+          "speakers": [
+            "Соня",
+            "Петя"
+          ],
+          "canDo": "Describe several people by their clothes and colours.",
+          "canDoFa": "چند نفر را با اشاره به لباس‌ها و رنگ آن‌ها توصیف کنید.",
+          "grammarNoteIds": [
+            "mnozhestvennoe-chislo",
+            "prilagatelnye"
+          ],
+          "vocabularyField": "Clothes and colours in photos",
+          "reviewOf": [
+            "ru.a1.photo"
+          ]
+        },
+        {
+          "id": "ru.a1.pets",
+          "order": 3,
+          "titleFr": "У тебя есть кот?",
+          "situation": "At the dacha, Misha asks his grandmother Zoya whether she has a cat or a dog. She has a cat but no dog, so he draws a cat on her birthday card.",
+          "speakers": [
+            "Зоя",
+            "Миша"
+          ],
+          "canDo": "Say which pets you have and which you do not have.",
+          "canDoFa": "بگویید چه حیوان خانگی‌ای دارید و چه حیوانی ندارید.",
+          "grammarNoteIds": [
+            "u-menya-est-i-net",
+            "prostye-soyuzy"
+          ],
+          "vocabularyField": "Pets and family gifts",
+          "reviewOf": [
+            "ru.a1.photo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a1.u4",
+      "level": "A1",
+      "order": 4,
+      "titleFr": "Уроки и перемены",
+      "titleFa": "کلاس‌ها و زنگ تفریح",
+      "lessons": [
+        {
+          "id": "ru.a1.desk",
+          "order": 1,
+          "titleFr": "Чья это ручка?",
+          "situation": "In a school cloakroom, Lena and Petya find two blue pens on a bench. Petya points to the one with his initials and Lena takes the other.",
+          "speakers": [
+            "Лена",
+            "Петя"
+          ],
+          "canDo": "Point out a particular object and say who owns it.",
+          "canDoFa": "به شیء مشخصی اشاره کنید و بگویید مال چه کسی است.",
+          "grammarNoteIds": [
+            "etot-i-tot",
+            "prityazhatelnye-mestoimeniya"
+          ],
+          "vocabularyField": "School supplies and ownership",
+          "reviewOf": [
+            "ru.a1.twins"
+          ]
+        },
+        {
+          "id": "ru.a1.board",
+          "order": 2,
+          "titleFr": "Как пишется «чай»?",
+          "situation": "In a classroom, Sonya and her teacher Pavel puzzle over a missing letter on a picture card. She chooses а after ч and completes the word «чай».",
+          "speakers": [
+            "Соня",
+            "Павел"
+          ],
+          "canDo": "Choose the correct vowel after ч in a familiar word.",
+          "canDoFa": "بعد از حرف «ч» در واژه‌ای آشنا، واکهٔ درست را انتخاب کنید.",
+          "grammarNoteIds": [
+            "pravila-pravopisaniya",
+            "alfavit-i-zvuki"
+          ],
+          "vocabularyField": "Spelling food and drink words",
+          "reviewOf": [
+            "ru.a1.name"
+          ]
+        },
+        {
+          "id": "ru.a1.reading",
+          "order": 3,
+          "titleFr": "Что ты читаешь?",
+          "situation": "During a school break, Alina reads a comic while Nikita listens to music. They need a quiet activity for the library and settle on reading together.",
+          "speakers": [
+            "Алина",
+            "Никита"
+          ],
+          "canDo": "Ask what someone is doing and describe your own activity.",
+          "canDoFa": "بپرسید کسی چه کار می‌کند و بگویید خودتان مشغول چه کاری هستید.",
+          "grammarNoteIds": [
+            "pervoe-spryazhenie",
+            "vtoroe-spryazhenie"
+          ],
+          "vocabularyField": "Reading and listening",
+          "reviewOf": [
+            "ru.a1.desk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a1.u5",
+      "level": "A1",
+      "order": 5,
+      "titleFr": "В магазине и на рынке",
+      "titleFa": "در فروشگاه و بازار",
+      "lessons": [
+        {
+          "id": "ru.a1.bread",
+          "order": 1,
+          "titleFr": "Два батона",
+          "situation": "At a bakery, Sonya needs enough bread for two families at the dacha. Oleg counts out two loaves and a bag of baranki for her.",
+          "speakers": [
+            "Соня",
+            "Олег"
+          ],
+          "canDo": "Ask for a specific number of bakery items.",
+          "canDoFa": "تعداد مشخصی از نان یا شیرینی را از فروشنده بخواهید.",
+          "grammarNoteIds": [
+            "chislitelnye-1-100",
+            "rod-sushchestvitelnykh"
+          ],
+          "vocabularyField": "Loaves, ring breads and quantities",
+          "reviewOf": [
+            "ru.a1.cafe"
+          ]
+        },
+        {
+          "id": "ru.a1.market",
+          "order": 2,
+          "titleFr": "Я хочу яблоки",
+          "situation": "At a produce stall, Galina wants apples for a pie. Timur offers pears as well and she chooses the sour apples.",
+          "speakers": [
+            "Галина",
+            "Тимур"
+          ],
+          "canDo": "Tell a vendor which fruit you want to buy.",
+          "canDoFa": "به فروشنده بگویید کدام میوه را می‌خواهید بخرید.",
+          "grammarNoteIds": [
+            "khotet-i-cheredovaniya",
+            "vinitelnyy-padezh-obekta"
+          ],
+          "vocabularyField": "Fruit and flavours",
+          "reviewOf": [
+            "ru.a1.bread"
+          ]
+        },
+        {
+          "id": "ru.a1.coat",
+          "order": 3,
+          "titleFr": "Мне нравится эта куртка",
+          "situation": "At a clothing shop, Dasha tries on two jackets for a spring trip. Roman asks which she likes and she picks the blue one.",
+          "speakers": [
+            "Даша",
+            "Роман"
+          ],
+          "canDo": "Say which garment you like and point it out.",
+          "canDoFa": "بگویید از کدام لباس خوشتان می‌آید و به آن اشاره کنید.",
+          "grammarNoteIds": [
+            "nravitsya",
+            "etot-i-tot"
+          ],
+          "vocabularyField": "Outerwear and preferences",
+          "reviewOf": [
+            "ru.a1.twins",
+            "ru.a1.market"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a1.u6",
+      "level": "A1",
+      "order": 6,
+      "titleFr": "Дома",
+      "titleFa": "در خانه",
+      "lessons": [
+        {
+          "id": "ru.a1.keys",
+          "order": 1,
+          "titleFr": "Ключи на полке",
+          "situation": "In their flat, Ivan cannot find the keys to the building entrance. Anna checks the hall and spots them on the shelf.",
+          "speakers": [
+            "Анна",
+            "Иван"
+          ],
+          "canDo": "Ask where a household object is and name its location.",
+          "canDoFa": "بپرسید وسیله‌ای در خانه کجاست و جای آن را مشخص کنید.",
+          "grammarNoteIds": [
+            "predlozhnyy-padezh-mesta",
+            "voprosy-i-otritsanie"
+          ],
+          "vocabularyField": "Hall furniture and keys",
+          "reviewOf": [
+            "ru.a1.directions",
+            "ru.a1.desk"
+          ]
+        },
+        {
+          "id": "ru.a1.room",
+          "order": 2,
+          "titleFr": "Куда поставить стол?",
+          "situation": "In a new flat, Maria and Dmitri need a place for a desk. They move it from the bedroom into the living room to free up space.",
+          "speakers": [
+            "Мария",
+            "Дмитрий"
+          ],
+          "canDo": "Distinguish where furniture is from where it is going.",
+          "canDoFa": "بگویید وسیله‌ای الان کجاست و قرار است به کجا منتقل شود.",
+          "grammarNoteIds": [
+            "gde-i-kuda",
+            "predlozhnyy-padezh-mesta"
+          ],
+          "vocabularyField": "Rooms and furniture",
+          "reviewOf": [
+            "ru.a1.keys"
+          ]
+        },
+        {
+          "id": "ru.a1.bath",
+          "order": 3,
+          "titleFr": "Кто первый?",
+          "situation": "At home before school, Lena and Misha both need the bathroom. Misha washes quickly while Lena gets dressed first.",
+          "speakers": [
+            "Лена",
+            "Миша"
+          ],
+          "canDo": "Describe how you get ready and how fast you do things.",
+          "canDoFa": "شرح دهید چطور آماده می‌شوید و کارها را با چه سرعتی انجام می‌دهید.",
+          "grammarNoteIds": [
+            "vozvratnye-glagoly",
+            "narechiya"
+          ],
+          "vocabularyField": "Washing and dressing",
+          "reviewOf": [
+            "ru.a1.morning",
+            "ru.a1.keys"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a1.u7",
+      "level": "A1",
+      "order": 7,
+      "titleFr": "За столом",
+      "titleFa": "سر سفره",
+      "lessons": [
+        {
+          "id": "ru.a1.soup",
+          "order": 1,
+          "titleFr": "Что на обед?",
+          "situation": "In a stolovaya, Boris wants a hot lunch but the borscht is gone. Zoya points to the shchi and he orders soup and buckwheat.",
+          "speakers": [
+            "Зоя",
+            "Борис"
+          ],
+          "canDo": "Choose a soup and a side from a canteen menu.",
+          "canDoFa": "از منوی غذاخوری یک سوپ و یک دورچین انتخاب کنید.",
+          "grammarNoteIds": [
+            "vinitelnyy-padezh-obekta",
+            "khotet-i-cheredovaniya"
+          ],
+          "vocabularyField": "Soups and side dishes",
+          "reviewOf": [
+            "ru.a1.market",
+            "ru.a1.cafe"
+          ]
+        },
+        {
+          "id": "ru.a1.blini",
+          "order": 2,
+          "titleFr": "С чем блины?",
+          "situation": "At a Maslenitsa stall, Katya asks Maksim about fillings for blini. There is no jam left, so she takes sour cream and honey.",
+          "speakers": [
+            "Катя",
+            "Максим"
+          ],
+          "canDo": "Ask what is available and choose between two toppings.",
+          "canDoFa": "بپرسید چه چیزهایی موجود است و از بین دو چاشنی یکی را انتخاب کنید.",
+          "grammarNoteIds": [
+            "prostye-soyuzy",
+            "u-menya-est-i-net"
+          ],
+          "vocabularyField": "Pancakes and toppings",
+          "reviewOf": [
+            "ru.a1.pets",
+            "ru.a1.soup"
+          ]
+        },
+        {
+          "id": "ru.a1.dinner",
+          "order": 3,
+          "titleFr": "Вчера на ужин",
+          "situation": "In their kitchen, Vera and Timur try to remember what they ate yesterday. They recall having pelmeni for dinner and decide on fish today.",
+          "speakers": [
+            "Вера",
+            "Тимур"
+          ],
+          "canDo": "Say what you and another person ate yesterday.",
+          "canDoFa": "بگویید دیروز خودتان و شخص دیگری چه غذایی خوردید.",
+          "grammarNoteIds": [
+            "proshedshee-vremya",
+            "vinitelnyy-padezh-obekta"
+          ],
+          "vocabularyField": "Meals and yesterday’s menu",
+          "reviewOf": [
+            "ru.a1.soup",
+            "ru.a1.morning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a1.u8",
+      "level": "A1",
+      "order": 8,
+      "titleFr": "Встречи и записи",
+      "titleFa": "قرارها و نوبت‌ها",
+      "lessons": [
+        {
+          "id": "ru.a1.clinic",
+          "order": 1,
+          "titleFr": "Запись к врачу",
+          "situation": "At a polyclinic reception desk, Galina asks Fyodor for a Monday appointment. The doctor has no openings then, so she takes Tuesday at ten.",
+          "speakers": [
+            "Галина",
+            "Фёдор"
+          ],
+          "canDo": "Ask for an appointment and confirm a day and time.",
+          "canDoFa": "نوبت بگیرید و روز و ساعت آن را تأیید کنید.",
+          "grammarNoteIds": [
+            "vremya-i-dni-nedeli",
+            "u-menya-est-i-net"
+          ],
+          "vocabularyField": "Clinic schedules and weekdays",
+          "reviewOf": [
+            "ru.a1.morning",
+            "ru.a1.pets"
+          ]
+        },
+        {
+          "id": "ru.a1.call",
+          "order": 2,
+          "titleFr": "Когда позвонить?",
+          "situation": "On the phone, Irina wants to discuss a school event with Pavel. He will be teaching until four, so they agree to talk at five.",
+          "speakers": [
+            "Ирина",
+            "Павел"
+          ],
+          "canDo": "Arrange a call around a future activity.",
+          "canDoFa": "زمان تماس را با توجه به کاری که قرار است انجام دهید هماهنگ کنید.",
+          "grammarNoteIds": [
+            "budushchee-slozhnoe",
+            "vremya-i-dni-nedeli"
+          ],
+          "vocabularyField": "Phone calls and work hours",
+          "reviewOf": [
+            "ru.a1.clinic",
+            "ru.a1.reading"
+          ]
+        },
+        {
+          "id": "ru.a1.cinema",
+          "order": 3,
+          "titleFr": "Встречаемся у кассы",
+          "situation": "Outside a cinema, Alina and Nikita see two entrances and need a clear meeting point for Friday. They agree to meet inside at the ticket counter.",
+          "speakers": [
+            "Алина",
+            "Никита"
+          ],
+          "canDo": "Agree on a meeting place and say when to meet.",
+          "canDoFa": "روی محل قرار توافق کنید و زمان دیدار را بگویید.",
+          "grammarNoteIds": [
+            "vozvratnye-glagoly",
+            "predlozhnyy-padezh-mesta"
+          ],
+          "vocabularyField": "Cinema entrances and meeting points",
+          "reviewOf": [
+            "ru.a1.call",
+            "ru.a1.keys"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a1.u9",
+      "level": "A1",
+      "order": 9,
+      "titleFr": "Погода и свободное время",
+      "titleFa": "آب‌وهوا و اوقات فراغت",
+      "lessons": [
+        {
+          "id": "ru.a1.snow",
+          "order": 1,
+          "titleFr": "Сегодня мороз",
+          "situation": "At a courtyard ice rink, Dasha and Viktor feel the wind picking up. They decide the wind is too strong for a long skate and plan one short lap.",
+          "speakers": [
+            "Даша",
+            "Виктор"
+          ],
+          "canDo": "Describe the weather and say how windy it is.",
+          "canDoFa": "وضع هوا را توصیف کنید و بگویید باد چقدر شدید است.",
+          "grammarNoteIds": [
+            "narechiya",
+            "prilagatelnye"
+          ],
+          "vocabularyField": "Frost, wind and skating",
+          "reviewOf": [
+            "ru.a1.coat",
+            "ru.a1.bath"
+          ]
+        },
+        {
+          "id": "ru.a1.music",
+          "order": 2,
+          "titleFr": "На чём ты играешь?",
+          "situation": "At a local cultural centre, Vera and Roman need music for a dance. He plays guitar and she likes folk songs, so they choose a familiar tune.",
+          "speakers": [
+            "Вера",
+            "Роман"
+          ],
+          "canDo": "Say what instrument you play and what music you like.",
+          "canDoFa": "بگویید چه سازی می‌زنید و چه موسیقی‌ای دوست دارید.",
+          "grammarNoteIds": [
+            "vtoroe-spryazhenie",
+            "nravitsya"
+          ],
+          "vocabularyField": "Instruments and musical tastes",
+          "reviewOf": [
+            "ru.a1.reading",
+            "ru.a1.coat"
+          ]
+        },
+        {
+          "id": "ru.a1.rain",
+          "order": 3,
+          "titleFr": "В выходные будет дождь",
+          "situation": "In a Kazan park, Olga and Andrei check the weekend forecast before a picnic. Rain is expected, so they plan to play chess indoors.",
+          "speakers": [
+            "Ольга",
+            "Андрей"
+          ],
+          "canDo": "Describe a weekend plan and offer an indoor alternative.",
+          "canDoFa": "برنامهٔ آخر هفته را شرح دهید و فعالیت دیگری در فضای سرپوشیده پیشنهاد کنید.",
+          "grammarNoteIds": [
+            "budushchee-slozhnoe",
+            "prostye-soyuzy"
+          ],
+          "vocabularyField": "Forecasts and indoor games",
+          "reviewOf": [
+            "ru.a1.snow",
+            "ru.a1.call"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a1.u10",
+      "level": "A1",
+      "order": 10,
+      "titleFr": "Поездки по городу",
+      "titleFa": "رفت‌وآمد در شهر",
+      "lessons": [
+        {
+          "id": "ru.a1.tram",
+          "order": 1,
+          "titleFr": "Какой трамвай идёт в центр?",
+          "situation": "At a Yekaterinburg tram stop, Svetlana asks driver Sergei which tram goes downtown. He identifies route five and she boards it.",
+          "speakers": [
+            "Светлана",
+            "Сергей"
+          ],
+          "canDo": "Ask which numbered route goes to your destination.",
+          "canDoFa": "بپرسید کدام خط به مقصدتان می‌رود.",
+          "grammarNoteIds": [
+            "idti-i-ekhat",
+            "chislitelnye-1-100"
+          ],
+          "vocabularyField": "Tram routes and destinations",
+          "reviewOf": [
+            "ru.a1.directions",
+            "ru.a1.morning"
+          ]
+        },
+        {
+          "id": "ru.a1.card",
+          "order": 2,
+          "titleFr": "Где моя «Тройка»?",
+          "situation": "At a Moscow metro gate, Maria cannot find her Troika travel card. Dmitri remembers it was in her coat pocket and she finds it there.",
+          "speakers": [
+            "Мария",
+            "Дмитрий"
+          ],
+          "canDo": "Say where an item was and check where it is now.",
+          "canDoFa": "بگویید وسیله‌ای قبلاً کجا بوده و بررسی کنید الان کجاست.",
+          "grammarNoteIds": [
+            "proshedshee-vremya",
+            "predlozhnyy-padezh-mesta"
+          ],
+          "vocabularyField": "Travel cards and pockets",
+          "reviewOf": [
+            "ru.a1.dinner",
+            "ru.a1.keys"
+          ]
+        },
+        {
+          "id": "ru.a1.station",
+          "order": 3,
+          "titleFr": "На вокзал или в аэропорт?",
+          "situation": "At a bus terminal, Oleg is about to board the airport bus with a train ticket. Dispatcher Lyudmila checks his destination and directs him to the station bus.",
+          "speakers": [
+            "Людмила",
+            "Олег"
+          ],
+          "canDo": "Confirm your destination and choose the right bus.",
+          "canDoFa": "مقصدتان را تأیید کنید و اتوبوس درست را انتخاب کنید.",
+          "grammarNoteIds": [
+            "gde-i-kuda",
+            "idti-i-ekhat"
+          ],
+          "vocabularyField": "Railway stations and airports",
+          "reviewOf": [
+            "ru.a1.tram",
+            "ru.a1.cinema"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u1",
+      "level": "A2",
+      "order": 1,
+      "titleFr": "Как прошли выходные",
+      "titleFa": "آخر هفته چطور گذشت؟",
+      "lessons": [
+        {
+          "id": "ru.a2.weekend",
+          "order": 1,
+          "titleFr": "Читала или прочитала?",
+          "situation": "At a Kazan book club, Andrei wants to discuss the ending of a story. Olga spent Sunday reading but has yet to finish, so they discuss the opening instead.",
+          "speakers": [
+            "Ольга",
+            "Андрей"
+          ],
+          "canDo": "Distinguish time spent reading from finishing a book.",
+          "canDoFa": "تفاوت بین وقت گذاشتن برای خواندن کتاب و تمام کردن آن را بیان کنید.",
+          "grammarNoteIds": [
+            "vid-glagola-vvedenie",
+            "vid-v-proshedshem"
+          ],
+          "vocabularyField": "Reading and completed actions",
+          "reviewOf": []
+        },
+        {
+          "id": "ru.a2.letter",
+          "order": 2,
+          "titleFr": "Письмо из Самары",
+          "situation": "At the post office, Galina asks Pavel whether he sent the letter they wrote yesterday. He only wrote the address, so they post it together.",
+          "speakers": [
+            "Галина",
+            "Павел"
+          ],
+          "canDo": "Report which steps of a task you completed.",
+          "canDoFa": "بگویید کدام مراحل یک کار را به پایان رسانده‌اید.",
+          "grammarNoteIds": [
+            "obrazovanie-vidovykh-par",
+            "vid-v-proshedshem"
+          ],
+          "vocabularyField": "Letters and postage",
+          "reviewOf": []
+        },
+        {
+          "id": "ru.a2.guest",
+          "order": 3,
+          "titleFr": "Кого ты встретила?",
+          "situation": "At a family dinner, Timur asks Vera who met her at the station. She explains that she met her cousin there by chance and shows him their photo.",
+          "speakers": [
+            "Вера",
+            "Тимур"
+          ],
+          "canDo": "Describe a chance encounter and identify the person you met.",
+          "canDoFa": "از یک دیدار اتفاقی بگویید و مشخص کنید چه کسی را دیده‌اید.",
+          "grammarNoteIds": [
+            "odushevlennost",
+            "roditelnyy-padezh"
+          ],
+          "vocabularyField": "Relatives and encounters",
+          "reviewOf": [
+            "ru.a2.weekend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u2",
+      "level": "A2",
+      "order": 2,
+      "titleFr": "Поездки за город",
+      "titleFa": "سفر به بیرون شهر",
+      "lessons": [
+        {
+          "id": "ru.a2.ticket",
+          "order": 1,
+          "titleFr": "На первое мая",
+          "situation": "At the Samara ticket office, Boris wants two lower berths for May Day. Lyudmila has none left on May first, so he books both for April thirtieth.",
+          "speakers": [
+            "Людмила",
+            "Борис"
+          ],
+          "canDo": "Ask for berths on a given date and accept another date.",
+          "canDoFa": "برای تاریخ معینی تخت قطار بخواهید و در صورت لزوم تاریخ دیگری را بپذیرید.",
+          "grammarNoteIds": [
+            "poryadkovye-i-data",
+            "roditelnyy-mnozhestvennogo"
+          ],
+          "vocabularyField": "Train berths and calendar dates",
+          "reviewOf": [
+            "ru.a2.letter"
+          ]
+        },
+        {
+          "id": "ru.a2.platform",
+          "order": 2,
+          "titleFr": "Без четверти семь",
+          "situation": "On the platform in Kazan, Maria thinks the train leaves at seven fifteen. Dmitri reads the departure time as quarter to seven and they hurry aboard.",
+          "speakers": [
+            "Мария",
+            "Дмитрий"
+          ],
+          "canDo": "Clarify a departure time using hours and minutes.",
+          "canDoFa": "ساعت حرکت را با ذکر ساعت و دقیقه روشن کنید.",
+          "grammarNoteIds": [
+            "vremya-po-chasam",
+            "pristavki-po-pri-u"
+          ],
+          "vocabularyField": "Timetables and departures",
+          "reviewOf": [
+            "ru.a2.ticket"
+          ]
+        },
+        {
+          "id": "ru.a2.ferry",
+          "order": 3,
+          "titleFr": "Каждое лето на Волге",
+          "situation": "At the Volga river pier, Zoya asks Viktor how he usually reaches his dacha. The ferry is out of service today, so he takes her to the bus stop.",
+          "speakers": [
+            "Зоя",
+            "Виктор"
+          ],
+          "canDo": "Contrast a regular journey with today’s route.",
+          "canDoFa": "مسیر همیشگی را با مسیر امروز مقایسه کنید.",
+          "grammarNoteIds": [
+            "khodit-i-ezdit",
+            "predlogi-i-padezhi"
+          ],
+          "vocabularyField": "River crossings and transport",
+          "reviewOf": [
+            "ru.a2.platform",
+            "ru.a2.guest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u3",
+      "level": "A2",
+      "order": 3,
+      "titleFr": "У врача и в аптеке",
+      "titleFa": "در مطب و داروخانه",
+      "lessons": [
+        {
+          "id": "ru.a2.fever",
+          "order": 1,
+          "titleFr": "Сколько ему лет?",
+          "situation": "At the polyclinic, Ivan asks nurse Natalya whether his son can return to school after a fever. She asks his age and arranges a follow-up visit before his return.",
+          "speakers": [
+            "Наталья",
+            "Иван"
+          ],
+          "canDo": "Give a child’s age and ask about permission and necessity.",
+          "canDoFa": "سن کودک را بگویید و بپرسید چه کاری مجاز یا لازم است.",
+          "grammarNoteIds": [
+            "vozrast-i-modalnye-slova",
+            "sklonenie-mestoimeniy"
+          ],
+          "vocabularyField": "Age, symptoms and follow-up visits",
+          "reviewOf": [
+            "ru.a2.ticket"
+          ]
+        },
+        {
+          "id": "ru.a2.pharmacy",
+          "order": 2,
+          "titleFr": "Для кого лекарство?",
+          "situation": "At a pharmacy, Oleg hands pharmacist Svetlana two prescriptions and mixes up the names. She checks the labels and he separates his mother’s medicine from his own.",
+          "speakers": [
+            "Светлана",
+            "Олег"
+          ],
+          "canDo": "Explain who a prescription is for and who will receive it.",
+          "canDoFa": "توضیح دهید نسخه برای چه کسی است و دارو را به چه کسی می‌دهید.",
+          "grammarNoteIds": [
+            "roditelnyy-padezh",
+            "datelnyy-padezh"
+          ],
+          "vocabularyField": "Prescriptions and recipients",
+          "reviewOf": [
+            "ru.a2.fever"
+          ]
+        },
+        {
+          "id": "ru.a2.visit",
+          "order": 3,
+          "titleFr": "Что сказал врач?",
+          "situation": "At the polyclinic, Sergei asks nurse Natalya to repeat the doctor’s instructions for his next visit. She reads the note and reminds him to bring his test results.",
+          "speakers": [
+            "Наталья",
+            "Сергей"
+          ],
+          "canDo": "Relay a doctor’s instructions and give a simple reminder.",
+          "canDoFa": "دستور پزشک را منتقل کنید و نکته‌ای را یادآوری کنید.",
+          "grammarNoteIds": [
+            "kosvennaya-rech-osnovy",
+            "imperativ"
+          ],
+          "vocabularyField": "Medical paperwork and instructions",
+          "reviewOf": [
+            "ru.a2.fever",
+            "ru.a2.letter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u4",
+      "level": "A2",
+      "order": 4,
+      "titleFr": "Рабочий день",
+      "titleFa": "روز کاری",
+      "lessons": [
+        {
+          "id": "ru.a2.shift",
+          "order": 1,
+          "titleFr": "Кто будет работать утром?",
+          "situation": "At the café, Anna needs to leave early for a parent meeting. Maksim agrees to cover her shift if she finishes the stock list before lunch.",
+          "speakers": [
+            "Анна",
+            "Максим"
+          ],
+          "canDo": "Agree on a future task and state a condition.",
+          "canDoFa": "دربارهٔ کاری در آینده توافق کنید و شرطی برای انجام آن بگذارید.",
+          "grammarNoteIds": [
+            "vid-v-budushchem",
+            "chtoby-potomu-chto-esli-kogda"
+          ],
+          "vocabularyField": "Shift changes and deadlines",
+          "reviewOf": [
+            "ru.a2.visit",
+            "ru.a2.platform"
+          ]
+        },
+        {
+          "id": "ru.a2.team",
+          "order": 2,
+          "titleFr": "С кем вы работаете?",
+          "situation": "At a district library, Irina is unsure who can help her set up a children’s event. Fyodor explains that he works with the librarians and introduces her to the team.",
+          "speakers": [
+            "Ирина",
+            "Фёдор"
+          ],
+          "canDo": "Say who you work with and who can help with a task.",
+          "canDoFa": "بگویید با چه کسانی کار می‌کنید و چه کسی می‌تواند کمک کند.",
+          "grammarNoteIds": [
+            "tvoritelnyy-padezh",
+            "padezhi-mnozhestvennogo-chisla"
+          ],
+          "vocabularyField": "Colleagues and duties",
+          "reviewOf": [
+            "ru.a2.guest"
+          ]
+        },
+        {
+          "id": "ru.a2.report",
+          "order": 3,
+          "titleFr": "Отчёт ещё не готов",
+          "situation": "In the staff room, Vera asks Pavel about the school trip report. The text is ready but the photos are missing, so they send the text first.",
+          "speakers": [
+            "Вера",
+            "Павел"
+          ],
+          "canDo": "Ask about a report and describe what is ready.",
+          "canDoFa": "دربارهٔ گزارش بپرسید و بگویید کدام بخش آماده است.",
+          "grammarNoteIds": [
+            "kratkie-prilagatelnye",
+            "predlozhnyy-padezh-temy"
+          ],
+          "vocabularyField": "Reports and progress",
+          "reviewOf": [
+            "ru.a2.team",
+            "ru.a2.shift"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u5",
+      "level": "A2",
+      "order": 5,
+      "titleFr": "Снимаем квартиру",
+      "titleFa": "اجارهٔ خانه",
+      "lessons": [
+        {
+          "id": "ru.a2.rent",
+          "order": 1,
+          "titleFr": "Рядом с парком",
+          "situation": "In Kazan, Maria asks landlord Roman about a quiet flat near a park. The advertised flat faces a busy road, so he shows her one overlooking the courtyard.",
+          "speakers": [
+            "Мария",
+            "Роман"
+          ],
+          "canDo": "Ask about a flat’s location and describe its surroundings.",
+          "canDoFa": "موقعیت خانه را بپرسید و اطراف آن را توصیف کنید.",
+          "grammarNoteIds": [
+            "sklonenie-prilagatelnykh",
+            "predlogi-i-padezhi"
+          ],
+          "vocabularyField": "Rental listings and neighbourhoods",
+          "reviewOf": [
+            "ru.a2.ferry"
+          ]
+        },
+        {
+          "id": "ru.a2.choice",
+          "order": 2,
+          "titleFr": "Какая квартира дешевле?",
+          "situation": "At a letting agency, Olga and Andrei compare two flats. The cheaper one is farther from the metro, but its shorter walk to work wins them over.",
+          "speakers": [
+            "Ольга",
+            "Андрей"
+          ],
+          "canDo": "Compare rent and distance and explain a choice.",
+          "canDoFa": "اجاره و فاصله را مقایسه کنید و دلیل انتخابتان را بگویید.",
+          "grammarNoteIds": [
+            "stepeni-sravneniya",
+            "sklonenie-prilagatelnykh"
+          ],
+          "vocabularyField": "Rent, distance and commuting",
+          "reviewOf": [
+            "ru.a2.rent",
+            "ru.a2.shift"
+          ]
+        },
+        {
+          "id": "ru.a2.deposit",
+          "order": 3,
+          "titleFr": "Залог за квартиру",
+          "situation": "At a lease signing, Dmitri asks agent Irina which payment he will get back. She points to the clause about the deposit and he marks it on his copy.",
+          "speakers": [
+            "Ирина",
+            "Дмитрий"
+          ],
+          "canDo": "Identify a payment by describing the clause that explains it.",
+          "canDoFa": "با توضیح بندی از قرارداد مشخص کنید کدام مبلغ را پس می‌گیرید.",
+          "grammarNoteIds": [
+            "kotoryy",
+            "sklonenie-mestoimeniy"
+          ],
+          "vocabularyField": "Lease terms and deposits",
+          "reviewOf": [
+            "ru.a2.choice",
+            "ru.a2.report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u6",
+      "level": "A2",
+      "order": 6,
+      "titleFr": "Бытовые услуги",
+      "titleFa": "خدمات روزمره",
+      "lessons": [
+        {
+          "id": "ru.a2.parcel",
+          "order": 1,
+          "titleFr": "Какой номер квартиры?",
+          "situation": "At a Russian Post counter, Timur has the house number but no flat number for his parcel. Lyudmila checks the address with him and he finds the missing number in a message.",
+          "speakers": [
+            "Людмила",
+            "Тимур"
+          ],
+          "canDo": "Check a postal address and name a missing detail.",
+          "canDoFa": "نشانی پستی را بررسی کنید و جزء جاافتاده را نام ببرید.",
+          "grammarNoteIds": [
+            "roditelnyy-padezh",
+            "sklonenie-mestoimeniy"
+          ],
+          "vocabularyField": "Addresses, parcels and labels",
+          "reviewOf": [
+            "ru.a2.letter",
+            "ru.a2.deposit"
+          ]
+        },
+        {
+          "id": "ru.a2.repair",
+          "order": 2,
+          "titleFr": "Почините до пятницы",
+          "situation": "At a repair shop, Dasha needs her bicycle by Friday. Sergei can replace the chain in time but cannot paint the frame, so she asks for the chain alone.",
+          "speakers": [
+            "Даша",
+            "Сергей"
+          ],
+          "canDo": "Request a repair and agree on a deadline.",
+          "canDoFa": "درخواست تعمیر کنید و دربارهٔ مهلت تحویل توافق کنید.",
+          "grammarNoteIds": [
+            "imperativ",
+            "obrazovanie-vidovykh-par"
+          ],
+          "vocabularyField": "Bicycle parts and repairs",
+          "reviewOf": [
+            "ru.a2.shift"
+          ]
+        },
+        {
+          "id": "ru.a2.pickup",
+          "order": 3,
+          "titleFr": "Кто-то забрал заказ",
+          "situation": "At a parcel pickup point, Katya hears from Oleg that someone has collected her order. She calls home and learns that her brother picked it up.",
+          "speakers": [
+            "Катя",
+            "Олег"
+          ],
+          "canDo": "Report what a clerk said when the person involved is unknown.",
+          "canDoFa": "وقتی هویت فردی مشخص نیست، گفتهٔ متصدی را نقل کنید.",
+          "grammarNoteIds": [
+            "neopredelennye-mestoimeniya-osnovy",
+            "kosvennaya-rech-osnovy"
+          ],
+          "vocabularyField": "Orders and collection codes",
+          "reviewOf": [
+            "ru.a2.parcel",
+            "ru.a2.visit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u7",
+      "level": "A2",
+      "order": 7,
+      "titleFr": "В гости",
+      "titleFa": "مهمانی و دیدوبازدید",
+      "lessons": [
+        {
+          "id": "ru.a2.invite",
+          "order": 1,
+          "titleFr": "Приходите на чай",
+          "situation": "On the phone, Zoya invites Boris over for tea after his train arrives. He expects to arrive late, so they settle on half past eight.",
+          "speakers": [
+            "Зоя",
+            "Борис"
+          ],
+          "canDo": "Invite someone over and arrange a time around their arrival.",
+          "canDoFa": "کسی را دعوت کنید و با توجه به زمان رسیدنش ساعت قرار را تعیین کنید.",
+          "grammarNoteIds": [
+            "pristavki-po-pri-u",
+            "vremya-po-chasam"
+          ],
+          "vocabularyField": "Invitations and arrival times",
+          "reviewOf": [
+            "ru.a2.platform"
+          ]
+        },
+        {
+          "id": "ru.a2.gift",
+          "order": 2,
+          "titleFr": "Что принести с собой?",
+          "situation": "Before a birthday party, Lena asks her father Pavel whether to take her own board game. They decide to pack it and give the birthday boy a book.",
+          "speakers": [
+            "Лена",
+            "Павел"
+          ],
+          "canDo": "Say what you will bring for yourself and what you will give someone else.",
+          "canDoFa": "بگویید برای خودتان چه می‌برید و به دیگری چه هدیه‌ای می‌دهید.",
+          "grammarNoteIds": [
+            "sebya-i-svoy",
+            "datelnyy-padezh"
+          ],
+          "vocabularyField": "Gifts and party games",
+          "reviewOf": [
+            "ru.a2.invite",
+            "ru.a2.pharmacy"
+          ]
+        },
+        {
+          "id": "ru.a2.table",
+          "order": 3,
+          "titleFr": "Нам не хватит чашек",
+          "situation": "At Zoya’s kitchen table, Sonya counts too few cups for the guests. Petya offers to serve the children juice in glasses and Zoya sets out the cups for the adults.",
+          "speakers": [
+            "Соня",
+            "Петя",
+            "Зоя"
+          ],
+          "canDo": "Explain a shortage and divide items among guests.",
+          "canDoFa": "کمبود وسایل را توضیح دهید و آن‌ها را بین مهمانان تقسیم کنید.",
+          "grammarNoteIds": [
+            "roditelnyy-mnozhestvennogo",
+            "padezhi-mnozhestvennogo-chisla"
+          ],
+          "vocabularyField": "Tableware and serving guests",
+          "reviewOf": [
+            "ru.a2.gift",
+            "ru.a2.ticket"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u8",
+      "level": "A2",
+      "order": 8,
+      "titleFr": "Планы на каникулы",
+      "titleFa": "برنامهٔ تعطیلات",
+      "lessons": [
+        {
+          "id": "ru.a2.camp",
+          "order": 1,
+          "titleFr": "Лагерь на озере",
+          "situation": "At school, Alina and Nikita compare two summer camps in Karelia. They pick the one that offers a longer kayaking trip.",
+          "speakers": [
+            "Алина",
+            "Никита"
+          ],
+          "canDo": "Compare programmes and describe the option you prefer.",
+          "canDoFa": "برنامه‌ها را مقایسه کنید و گزینهٔ دلخواهتان را توصیف کنید.",
+          "grammarNoteIds": [
+            "kotoryy",
+            "stepeni-sravneniya"
+          ],
+          "vocabularyField": "Summer camps and outdoor sports",
+          "reviewOf": [
+            "ru.a2.choice"
+          ]
+        },
+        {
+          "id": "ru.a2.packing",
+          "order": 2,
+          "titleFr": "Что взять в поход?",
+          "situation": "At home, Nikita plans to carry everything himself on a hike. Galina weighs his bag and they decide to share the tent with a friend.",
+          "speakers": [
+            "Галина",
+            "Никита"
+          ],
+          "canDo": "Describe what you will carry and what you will share.",
+          "canDoFa": "بگویید خودتان چه چیزهایی می‌برید و کدام وسایل را با دیگری شریک می‌شوید.",
+          "grammarNoteIds": [
+            "vid-v-budushchem",
+            "sebya-i-svoy"
+          ],
+          "vocabularyField": "Hiking gear and packing",
+          "reviewOf": [
+            "ru.a2.camp",
+            "ru.a2.gift"
+          ]
+        },
+        {
+          "id": "ru.a2.rainplan",
+          "order": 3,
+          "titleFr": "Если пойдёт дождь",
+          "situation": "At a lakeside café, Katya and Maksim plan a boat ride. They decide to visit the local history museum if it rains.",
+          "speakers": [
+            "Катя",
+            "Максим"
+          ],
+          "canDo": "Make a plan that depends on the weather.",
+          "canDoFa": "برنامه‌ای تنظیم کنید که به وضع هوا بستگی دارد.",
+          "grammarNoteIds": [
+            "chtoby-potomu-chto-esli-kogda",
+            "vid-v-budushchem"
+          ],
+          "vocabularyField": "Weather and alternative outings",
+          "reviewOf": [
+            "ru.a2.camp",
+            "ru.a2.shift"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u9",
+      "level": "A2",
+      "order": 9,
+      "titleFr": "Что случилось?",
+      "titleFa": "چه اتفاقی افتاده؟",
+      "lessons": [
+        {
+          "id": "ru.a2.bag",
+          "order": 1,
+          "titleFr": "Куда пропал рюкзак?",
+          "situation": "At a bus depot, Alina tells Viktor she left her backpack on a bus. He finds a bag someone handed in and she recognises its purple straps.",
+          "speakers": [
+            "Алина",
+            "Виктор"
+          ],
+          "canDo": "Explain how you lost an item and identify it when found.",
+          "canDoFa": "شرح دهید چطور وسیله‌ای را گم کردید و پس از پیدا شدن آن را تشخیص دهید.",
+          "grammarNoteIds": [
+            "neopredelennye-mestoimeniya-osnovy",
+            "vid-v-proshedshem"
+          ],
+          "vocabularyField": "Lost property and identifying details",
+          "reviewOf": [
+            "ru.a2.pickup",
+            "ru.a2.ferry"
+          ]
+        },
+        {
+          "id": "ru.a2.noise",
+          "order": 2,
+          "titleFr": "Кто шумит наверху?",
+          "situation": "In an apartment stairwell, Anna asks caretaker Sergei about drilling upstairs. He relays the neighbours’ promise to stop by six and she moves her online class to seven.",
+          "speakers": [
+            "Анна",
+            "Сергей"
+          ],
+          "canDo": "Ask about a disturbance and report a neighbour’s response.",
+          "canDoFa": "دربارهٔ مزاحمت بپرسید و پاسخ همسایه را نقل کنید.",
+          "grammarNoteIds": [
+            "predlozhnyy-padezh-temy",
+            "kosvennaya-rech-osnovy"
+          ],
+          "vocabularyField": "Building repairs and noise",
+          "reviewOf": [
+            "ru.a2.report",
+            "ru.a2.visit"
+          ]
+        },
+        {
+          "id": "ru.a2.wrong",
+          "order": 3,
+          "titleFr": "Не тот размер",
+          "situation": "At a shoe shop, Vera shows Roman that the boots in her box are different sizes. He checks the pair and exchanges the left boot for the correct size.",
+          "speakers": [
+            "Вера",
+            "Роман"
+          ],
+          "canDo": "Describe a mismatch and ask for an exchange.",
+          "canDoFa": "مغایرت کالا را توضیح دهید و درخواست تعویض کنید.",
+          "grammarNoteIds": [
+            "sklonenie-prilagatelnykh",
+            "sklonenie-mestoimeniy"
+          ],
+          "vocabularyField": "Footwear, sizes and exchanges",
+          "reviewOf": [
+            "ru.a2.choice",
+            "ru.a2.pickup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.a2.u10",
+      "level": "A2",
+      "order": 10,
+      "titleFr": "Поездка в Петербург",
+      "titleFa": "سفر به سن‌پترزبورگ",
+      "lessons": [
+        {
+          "id": "ru.a2.hotel",
+          "order": 1,
+          "titleFr": "До пятого июня",
+          "situation": "At a hotel in St Petersburg, Irina finds that her booking ends a day early. Receptionist Fyodor checks the dates and adds one day, extending her stay to the fifth of June.",
+          "speakers": [
+            "Ирина",
+            "Фёдор"
+          ],
+          "canDo": "Check the dates of a booking and request an extra night.",
+          "canDoFa": "تاریخ‌های رزرو را بررسی کنید و یک شب بیشتر درخواست کنید.",
+          "grammarNoteIds": [
+            "beglye-glasnye",
+            "poryadkovye-i-data"
+          ],
+          "vocabularyField": "Booking dates and lengths of stay in days",
+          "reviewOf": [
+            "ru.a2.ticket",
+            "ru.a2.parcel"
+          ]
+        },
+        {
+          "id": "ru.a2.museum",
+          "order": 2,
+          "titleFr": "Экскурсия по Эрмитажу",
+          "situation": "In the Hermitage foyer, Dasha cannot find her guide. Pavel describes the guide holding a blue folder and Dasha spots him by the stairs.",
+          "speakers": [
+            "Даша",
+            "Павел"
+          ],
+          "canDo": "Identify a person in a crowd by a distinguishing detail.",
+          "canDoFa": "با ذکر یک نشانه، فردی را در میان جمعیت شناسایی کنید.",
+          "grammarNoteIds": [
+            "odushevlennost",
+            "kotoryy"
+          ],
+          "vocabularyField": "Guided tours and personal descriptions",
+          "reviewOf": [
+            "ru.a2.guest",
+            "ru.a2.bag"
+          ]
+        },
+        {
+          "id": "ru.a2.bridge",
+          "order": 3,
+          "titleFr": "До развода мостов",
+          "situation": "On the Neva embankment, Maria and Dmitri want to watch the bridges open but need to get back across the river. They cross first so they can watch from the hotel side.",
+          "speakers": [
+            "Мария",
+            "Дмитрий"
+          ],
+          "canDo": "Explain why the order of two travel decisions matters.",
+          "canDoFa": "توضیح دهید چرا ترتیب انجام دو کار در سفر مهم است.",
+          "grammarNoteIds": [
+            "pristavki-po-pri-u",
+            "chtoby-potomu-chto-esli-kogda"
+          ],
+          "vocabularyField": "Drawbridges and riverbanks",
+          "reviewOf": [
+            "ru.a2.hotel",
+            "ru.a2.rainplan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u1",
+      "level": "B1",
+      "order": 1,
+      "titleFr": "Как вы считаете?",
+      "titleFa": "نظر شما چیست؟",
+      "lessons": [
+        {
+          "id": "ru.b1.yard",
+          "order": 1,
+          "titleFr": "Нужна ли во дворе парковка?",
+          "situation": "At a residents’ meeting, Anna opposes turning the courtyard playground into parking. Ivan suggests using the empty lot behind the building and they agree to put both proposals to a vote.",
+          "speakers": [
+            "Анна",
+            "Иван"
+          ],
+          "canDo": "State a position and suggest a compromise politely.",
+          "canDoFa": "موضعتان را بیان کنید و مؤدبانه راه‌حلی میانه پیشنهاد دهید.",
+          "grammarNoteIds": [
+            "upravlenie-glagolov",
+            "soslagatelnoe-naklonenie"
+          ],
+          "vocabularyField": "Courtyard planning and objections",
+          "reviewOf": []
+        },
+        {
+          "id": "ru.b1.quiet",
+          "order": 2,
+          "titleFr": "Я бы не стал спорить",
+          "situation": "At a book club, Andrei wants to challenge a guest’s interpretation of a story. Olga suggests asking for an example first and he agrees to open with a question.",
+          "speakers": [
+            "Ольга",
+            "Андрей"
+          ],
+          "canDo": "Disagree tactfully and suggest how to start a discussion.",
+          "canDoFa": "مخالفتتان را با ملاحظه بیان کنید و راهی برای شروع بحث پیشنهاد دهید.",
+          "grammarNoteIds": [
+            "vid-v-infinitive-i-otritsanii",
+            "soslagatelnoe-naklonenie"
+          ],
+          "vocabularyField": "Literary opinions and tactful disagreement",
+          "reviewOf": []
+        },
+        {
+          "id": "ru.b1.library",
+          "order": 3,
+          "titleFr": "Даже если вход бесплатный",
+          "situation": "At a library, Katya argues that free admission will attract teenagers. Pavel points out that the talks clash with classes, so they propose an evening series.",
+          "speakers": [
+            "Катя",
+            "Павел"
+          ],
+          "canDo": "Concede a point and explain why a condition may be insufficient.",
+          "canDoFa": "نکته‌ای از حرف طرف مقابل را بپذیرید و توضیح دهید چرا یک شرط ممکن است کافی نباشد.",
+          "grammarNoteIds": [
+            "realnoe-i-nerealnoe-uslovie",
+            "ustupka"
+          ],
+          "vocabularyField": "Public events and attendance",
+          "reviewOf": [
+            "ru.b1.yard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u2",
+      "level": "B1",
+      "order": 2,
+      "titleFr": "Новости района",
+      "titleFa": "اخبار محله",
+      "lessons": [
+        {
+          "id": "ru.b1.water",
+          "order": 1,
+          "titleFr": "Воду уже включили?",
+          "situation": "In a Kazan apartment block, Galina sees a notice saying water service has been restored. Sergei checks the maintenance log and explains that only the next building has been reconnected.",
+          "speakers": [
+            "Галина",
+            "Сергей"
+          ],
+          "canDo": "Check a service announcement and distinguish completed work from work in progress.",
+          "canDoFa": "اطلاعیهٔ خدماتی را بررسی کنید و کار پایان‌یافته را از کار در حال انجام تشخیص دهید.",
+          "grammarNoteIds": [
+            "kratkie-stradatelnye-prichastiya",
+            "passiv"
+          ],
+          "vocabularyField": "Utility notices and restoration",
+          "reviewOf": [
+            "ru.b1.yard"
+          ]
+        },
+        {
+          "id": "ru.b1.route",
+          "order": 2,
+          "titleFr": "Куда перенесли остановку?",
+          "situation": "At a closed tram stop, Svetlana asks Viktor what the driver announced. He relays the instructions to walk to the square and board there, and they find the temporary stop.",
+          "speakers": [
+            "Светлана",
+            "Виктор"
+          ],
+          "canDo": "Report travel instructions and explain how to reach a new stop.",
+          "canDoFa": "راهنمایی سفر را نقل کنید و راه رسیدن به ایستگاه جدید را توضیح دهید.",
+          "grammarNoteIds": [
+            "pristavki-v-vy-pod-ot-do",
+            "kosvennaya-rech"
+          ],
+          "vocabularyField": "Route changes and public announcements",
+          "reviewOf": [
+            "ru.b1.water"
+          ]
+        },
+        {
+          "id": "ru.b1.fair",
+          "order": 3,
+          "titleFr": "Сколько человек пришло?",
+          "situation": "At a district newspaper office, Irina questions the attendance figure for a book fair. Fyodor separates the 120 registered readers from the 85 who actually came and they correct the headline.",
+          "speakers": [
+            "Ирина",
+            "Фёдор"
+          ],
+          "canDo": "Compare reported figures and specify which group each number describes.",
+          "canDoFa": "آمار گزارش‌شده را مقایسه کنید و مشخص کنید هر عدد به کدام گروه مربوط است.",
+          "grammarNoteIds": [
+            "sklonenie-chislitelnykh",
+            "deystvitelnye-prichastiya"
+          ],
+          "vocabularyField": "Attendance figures and reporting",
+          "reviewOf": [
+            "ru.b1.library"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u3",
+      "level": "B1",
+      "order": 3,
+      "titleFr": "Собеседование",
+      "titleFa": "مصاحبهٔ شغلی",
+      "lessons": [
+        {
+          "id": "ru.b1.experience",
+          "order": 1,
+          "titleFr": "Чем вы занимались раньше?",
+          "situation": "At a Samara bakery interview, Oleg asks Vera whether she has managed orders before. She describes how she reorganised deliveries at her last job and he invites her to a trial shift.",
+          "speakers": [
+            "Вера",
+            "Олег"
+          ],
+          "canDo": "Describe a responsibility and explain what you changed in a previous job.",
+          "canDoFa": "یکی از مسئولیت‌هایتان را شرح دهید و بگویید در شغل قبلی چه تغییری ایجاد کردید.",
+          "grammarNoteIds": [
+            "upravlenie-glagolov",
+            "pristavki-glagolov"
+          ],
+          "vocabularyField": "Work experience and deliveries",
+          "reviewOf": [
+            "ru.b1.quiet"
+          ]
+        },
+        {
+          "id": "ru.b1.gap",
+          "order": 2,
+          "titleFr": "Перерыв в работе",
+          "situation": "At a design studio interview, Irina asks Roman about a gap in his CV. He explains that he cared for his father after surgery and took a design course before returning to work.",
+          "speakers": [
+            "Ирина",
+            "Роман"
+          ],
+          "canDo": "Explain a career break and reconstruct the sequence of events.",
+          "canDoFa": "دلیل وقفه در کارتان را توضیح دهید و رویدادها را به ترتیب بیان کنید.",
+          "grammarNoteIds": [
+            "tsel-i-prichina",
+            "vyrazhenie-vremeni"
+          ],
+          "vocabularyField": "CVs, caregiving and training",
+          "reviewOf": [
+            "ru.b1.experience"
+          ]
+        },
+        {
+          "id": "ru.b1.offer",
+          "order": 3,
+          "titleFr": "Если бы график был гибким",
+          "situation": "At a café interview, Dasha cannot cover every Saturday because she coaches skaters. Maksim offers alternating weekends and she accepts the revised schedule.",
+          "speakers": [
+            "Даша",
+            "Максим"
+          ],
+          "canDo": "Negotiate working hours by proposing a hypothetical arrangement.",
+          "canDoFa": "با پیشنهاد یک برنامهٔ فرضی دربارهٔ ساعت کاری مذاکره کنید.",
+          "grammarNoteIds": [
+            "realnoe-i-nerealnoe-uslovie",
+            "soslagatelnoe-naklonenie"
+          ],
+          "vocabularyField": "Work schedules and negotiation",
+          "reviewOf": [
+            "ru.b1.experience",
+            "ru.b1.library"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u4",
+      "level": "B1",
+      "order": 4,
+      "titleFr": "Учёба и выбор профессии",
+      "titleFa": "تحصیل و انتخاب شغل",
+      "lessons": [
+        {
+          "id": "ru.b1.course",
+          "order": 1,
+          "titleFr": "Курс для начинающих",
+          "situation": "At a technical college open day, Alina confuses two programming courses. Pavel explains that the course for beginners requires no experience and she chooses it over the course for working programmers.",
+          "speakers": [
+            "Алина",
+            "Павел"
+          ],
+          "canDo": "Interpret course descriptions and identify the intended students.",
+          "canDoFa": "شرح دوره‌ها را تفسیر کنید و مشخص کنید هر دوره برای چه کسانی است.",
+          "grammarNoteIds": [
+            "deystvitelnye-prichastiya",
+            "slovoobrazovanie"
+          ],
+          "vocabularyField": "Course levels and related words for study and work",
+          "reviewOf": [
+            "ru.b1.fair"
+          ]
+        },
+        {
+          "id": "ru.b1.deadline",
+          "order": 2,
+          "titleFr": "Работа, отправленная вчера",
+          "situation": "At a university office, Katya’s assignment appears overdue. Fyodor finds the version submitted yesterday under her old surname and updates the record.",
+          "speakers": [
+            "Катя",
+            "Фёдор"
+          ],
+          "canDo": "Identify a submitted document and clarify its status.",
+          "canDoFa": "مدرک ارسال‌شده را شناسایی کنید و وضعیت آن را روشن کنید.",
+          "grammarNoteIds": [
+            "stradatelnye-prichastiya",
+            "kratkie-stradatelnye-prichastiya"
+          ],
+          "vocabularyField": "Assignments and submission records",
+          "reviewOf": [
+            "ru.b1.water",
+            "ru.b1.course"
+          ]
+        },
+        {
+          "id": "ru.b1.project",
+          "order": 3,
+          "titleFr": "Как разделить работу?",
+          "situation": "In a school computer lab, Alina and Nikita both want to present their research. Pavel suggests rehearsing together first, and the two students divide the talk after timing each section.",
+          "speakers": [
+            "Алина",
+            "Никита",
+            "Павел"
+          ],
+          "canDo": "Describe how two people divide a task after a trial run.",
+          "canDoFa": "توضیح دهید دو نفر پس از یک اجرای آزمایشی چطور کار را تقسیم می‌کنند.",
+          "grammarNoteIds": [
+            "sobiratelnye-chislitelnye",
+            "deeprichastiya"
+          ],
+          "vocabularyField": "Group projects and rehearsals",
+          "reviewOf": [
+            "ru.b1.course",
+            "ru.b1.gap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u5",
+      "level": "B1",
+      "order": 5,
+      "titleFr": "Город и природа",
+      "titleFa": "شهر و طبیعت",
+      "lessons": [
+        {
+          "id": "ru.b1.bins",
+          "order": 1,
+          "titleFr": "Куда сдать батарейки?",
+          "situation": "At a recycling point, Lena is about to drop used batteries into the glass bin. Boris tells her never to put batteries there and asks her to take these to the collection box inside the shop.",
+          "speakers": [
+            "Лена",
+            "Борис"
+          ],
+          "canDo": "Warn against a repeated practice and give a specific instruction.",
+          "canDoFa": "دربارهٔ تکرار کاری هشدار دهید و دستور مشخصی بدهید.",
+          "grammarNoteIds": [
+            "vid-v-imperative",
+            "vid-v-infinitive-i-otritsanii"
+          ],
+          "vocabularyField": "Sorting waste and collection points",
+          "reviewOf": [
+            "ru.b1.route"
+          ]
+        },
+        {
+          "id": "ru.b1.river",
+          "order": 2,
+          "titleFr": "Почему обмелела река?",
+          "situation": "At a Volga riverside garden, Zoya wonders why the boat landing is dry. Viktor describes the long spell without rain and they choose a deeper channel for launching the boat.",
+          "speakers": [
+            "Зоя",
+            "Виктор"
+          ],
+          "canDo": "Explain a change in natural conditions and its practical consequences.",
+          "canDoFa": "تغییری در شرایط طبیعی و پیامدهای عملی آن را توضیح دهید.",
+          "grammarNoteIds": [
+            "tsel-i-prichina",
+            "bezlichnye-predlozheniya"
+          ],
+          "vocabularyField": "River levels and dry weather",
+          "reviewOf": [
+            "ru.b1.gap",
+            "ru.b1.water"
+          ]
+        },
+        {
+          "id": "ru.b1.cleanup",
+          "order": 3,
+          "titleFr": "Субботник в парке",
+          "situation": "At a Saturday park cleanup, Dasha and Sergei find the footbridge closed. They divide the four volunteers into pairs and take a detour around the pond to collect litter on both banks.",
+          "speakers": [
+            "Даша",
+            "Сергей"
+          ],
+          "canDo": "Describe a detour and coordinate small groups of volunteers.",
+          "canDoFa": "مسیر جایگزین را شرح دهید و گروه‌های کوچک داوطلبان را هماهنگ کنید.",
+          "grammarNoteIds": [
+            "pristavki-za-pere-pro-ob-s-raz",
+            "sobiratelnye-chislitelnye"
+          ],
+          "vocabularyField": "Volunteer work and walking routes",
+          "reviewOf": [
+            "ru.b1.route",
+            "ru.b1.project"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u6",
+      "level": "B1",
+      "order": 6,
+      "titleFr": "Жалобы и решения",
+      "titleFa": "شکایت و راه‌حل",
+      "lessons": [
+        {
+          "id": "ru.b1.heat",
+          "order": 1,
+          "titleFr": "В квартире холодно",
+          "situation": "At the building management office, Galina says nobody answered her heating complaint. Sergei explains that there is nobody to send today and books the first visit tomorrow morning.",
+          "speakers": [
+            "Галина",
+            "Сергей"
+          ],
+          "canDo": "Explain why a problem remains unresolved and request a definite response.",
+          "canDoFa": "توضیح دهید چرا مشکل هنوز حل نشده و پاسخ مشخصی بخواهید.",
+          "grammarNoteIds": [
+            "nikto-i-nekogo",
+            "bezlichnye-predlozheniya"
+          ],
+          "vocabularyField": "Heating faults and maintenance requests",
+          "reviewOf": [
+            "ru.b1.water",
+            "ru.b1.river"
+          ]
+        },
+        {
+          "id": "ru.b1.refund",
+          "order": 2,
+          "titleFr": "Верните деньги за билет",
+          "situation": "At a theatre box office, Maria asks for a refund after a performance is cancelled. Oleg offers seats for another night, but she explains that she is leaving town and he processes the refund.",
+          "speakers": [
+            "Мария",
+            "Олег"
+          ],
+          "canDo": "Request a refund firmly and justify declining an alternative.",
+          "canDoFa": "با قاطعیت درخواست بازپرداخت کنید و دلیل رد پیشنهاد جایگزین را بگویید.",
+          "grammarNoteIds": [
+            "vid-v-imperative",
+            "upravlenie-glagolov"
+          ],
+          "vocabularyField": "Cancellations and refunds",
+          "reviewOf": [
+            "ru.b1.bins",
+            "ru.b1.offer"
+          ]
+        },
+        {
+          "id": "ru.b1.delivery",
+          "order": 3,
+          "titleFr": "Заказ привезли не полностью",
+          "situation": "At a furniture shop, Svetlana shows delivery clerk Timur the list of parts included in her order. He finds that the missing shelf was sent to another address and arranges a second delivery.",
+          "speakers": [
+            "Светлана",
+            "Тимур"
+          ],
+          "canDo": "Use a written record to document a delivery error and agree on a remedy.",
+          "canDoFa": "با استناد به مدرکی کتبی خطای تحویل را شرح دهید و دربارهٔ جبران آن توافق کنید.",
+          "grammarNoteIds": [
+            "passiv",
+            "stradatelnye-prichastiya"
+          ],
+          "vocabularyField": "Invoices and missing parts",
+          "reviewOf": [
+            "ru.b1.deadline",
+            "ru.b1.refund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u7",
+      "level": "B1",
+      "order": 7,
+      "titleFr": "Друзья и близкие",
+      "titleFa": "دوستان و نزدیکان",
+      "lessons": [
+        {
+          "id": "ru.b1.secret",
+          "order": 1,
+          "titleFr": "Кое-что для мамы",
+          "situation": "At a craft shop, Sonya wants to keep her mother’s birthday present a secret. Petya asks whether he can tell anyone and they agree to share the surprise only with their grandfather.",
+          "speakers": [
+            "Соня",
+            "Петя"
+          ],
+          "canDo": "Hint at a surprise and agree on what to keep private.",
+          "canDoFa": "به‌طور سربسته از یک غافلگیری بگویید و توافق کنید چه چیزی را راز نگه دارید.",
+          "grammarNoteIds": [
+            "to-nibud-koe",
+            "vid-v-infinitive-i-otritsanii"
+          ],
+          "vocabularyField": "Secrets and surprises",
+          "reviewOf": [
+            "ru.b1.quiet"
+          ]
+        },
+        {
+          "id": "ru.b1.message",
+          "order": 2,
+          "titleFr": "Что она просила передать?",
+          "situation": "At home, Anna asks Ivan to pass on her sister’s request about a family visit. Nobody can collect the children on Friday, so Ivan calls back to suggest Saturday.",
+          "speakers": [
+            "Анна",
+            "Иван"
+          ],
+          "canDo": "Relay a relative’s request and explain why nobody can carry it out.",
+          "canDoFa": "درخواست یکی از بستگان را منتقل کنید و توضیح دهید چرا هیچ‌کس نمی‌تواند آن را انجام دهد.",
+          "grammarNoteIds": [
+            "kosvennaya-rech",
+            "nikto-i-nekogo"
+          ],
+          "vocabularyField": "Family messages and childcare",
+          "reviewOf": [
+            "ru.b1.heat",
+            "ru.b1.route"
+          ]
+        },
+        {
+          "id": "ru.b1.apology",
+          "order": 3,
+          "titleFr": "Я неправильно тебя понял",
+          "situation": "At a railway station, Olga is hurt that Andrei left without saying goodbye. He explains that he had misunderstood her message before boarding and they agree to call next time.",
+          "speakers": [
+            "Ольга",
+            "Андрей"
+          ],
+          "canDo": "Acknowledge a misunderstanding and explain what happened beforehand.",
+          "canDoFa": "سوءتفاهم را بپذیرید و توضیح دهید پیش از آن چه اتفاقی افتاده بود.",
+          "grammarNoteIds": [
+            "ustupka",
+            "vyrazhenie-vremeni"
+          ],
+          "vocabularyField": "Apologies and misunderstandings",
+          "reviewOf": [
+            "ru.b1.message",
+            "ru.b1.gap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u8",
+      "level": "B1",
+      "order": 8,
+      "titleFr": "СМИ и интернет",
+      "titleFa": "رسانه‌ها و اینترنت",
+      "lessons": [
+        {
+          "id": "ru.b1.rumour",
+          "order": 1,
+          "titleFr": "Кто-то написал в чате",
+          "situation": "In a neighbourhood chat, Irina sees a claim that the school will close. Dmitri traces it to a parent discussing one classroom and they post a correction.",
+          "speakers": [
+            "Ирина",
+            "Дмитрий"
+          ],
+          "canDo": "Distinguish a rumour from a verified report and identify its source.",
+          "canDoFa": "شایعه را از خبر تأییدشده تشخیص دهید و منبع آن را مشخص کنید.",
+          "grammarNoteIds": [
+            "to-nibud-koe",
+            "deystvitelnye-prichastiya"
+          ],
+          "vocabularyField": "Online rumours and sources",
+          "reviewOf": [
+            "ru.b1.fair",
+            "ru.b1.secret"
+          ]
+        },
+        {
+          "id": "ru.b1.headline",
+          "order": 2,
+          "titleFr": "О чём идёт речь?",
+          "situation": "At a newsroom, Vera reads a headline saying a film festival has ended. Roman checks the programme and they replace it with «Фестиваль идёт уже неделю» to show the event is still underway.",
+          "speakers": [
+            "Вера",
+            "Роман"
+          ],
+          "canDo": "Interpret figurative motion verbs in a headline and clarify the timing.",
+          "canDoFa": "معنای مجازی فعل‌های حرکت را در تیتر تشخیص دهید و زمان رویداد را روشن کنید.",
+          "grammarNoteIds": [
+            "perenosnoe-znachenie-dvizheniya",
+            "slovoobrazovanie"
+          ],
+          "vocabularyField": "Headlines and ongoing events",
+          "reviewOf": [
+            "ru.b1.rumour",
+            "ru.b1.course"
+          ]
+        },
+        {
+          "id": "ru.b1.podcast",
+          "order": 3,
+          "titleFr": "После записи",
+          "situation": "In a community radio studio, Katya hears a long silence after replaying an interview. Maksim cuts the pause and they record a new introduction to connect the two sections.",
+          "speakers": [
+            "Катя",
+            "Максим"
+          ],
+          "canDo": "Describe editing steps and explain what you changed after listening.",
+          "canDoFa": "مراحل تدوین را شرح دهید و بگویید پس از شنیدن ضبط چه چیزی را تغییر دادید.",
+          "grammarNoteIds": [
+            "deeprichastiya",
+            "pristavki-glagolov"
+          ],
+          "vocabularyField": "Audio recording and editing",
+          "reviewOf": [
+            "ru.b1.project",
+            "ru.b1.experience"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u9",
+      "level": "B1",
+      "order": 9,
+      "titleFr": "Культурная жизнь",
+      "titleFa": "زندگی فرهنگی",
+      "lessons": [
+        {
+          "id": "ru.b1.theatre",
+          "order": 1,
+          "titleFr": "Первый раз в театре",
+          "situation": "At the Bolshoi Theatre, Alina wants to enter the auditorium after the curtain rises. Usher Viktor asks her to wait and shows her where to go during the interval.",
+          "speakers": [
+            "Алина",
+            "Виктор"
+          ],
+          "canDo": "Give directions and explain when entry is permitted.",
+          "canDoFa": "مسیر را نشان دهید و توضیح دهید چه زمانی ورود مجاز است.",
+          "grammarNoteIds": [
+            "pristavki-v-vy-pod-ot-do",
+            "vid-v-imperative"
+          ],
+          "vocabularyField": "Theatre etiquette and seating",
+          "reviewOf": [
+            "ru.b1.route",
+            "ru.b1.refund"
+          ]
+        },
+        {
+          "id": "ru.b1.festival",
+          "order": 2,
+          "titleFr": "На Сабантуе",
+          "situation": "At Sabantuy in Kazan, Olga wants to see both the horse races and the belt wrestling. Timur checks the programme and they choose the wrestling final at half past four despite the longer walk.",
+          "speakers": [
+            "Ольга",
+            "Тимур"
+          ],
+          "canDo": "Weigh two events using exact times and explain a preference despite a drawback.",
+          "canDoFa": "دو برنامه را با توجه به ساعت دقیقشان بسنجید و با وجود یک عیب دلیل ترجیحتان را بگویید.",
+          "grammarNoteIds": [
+            "sklonenie-chislitelnykh",
+            "ustupka"
+          ],
+          "vocabularyField": "Festival schedules and traditional sports",
+          "reviewOf": [
+            "ru.b1.fair",
+            "ru.b1.library"
+          ]
+        },
+        {
+          "id": "ru.b1.exhibit",
+          "order": 3,
+          "titleFr": "Картина, которую считали утраченной",
+          "situation": "At the Tretyakov Gallery, Maria thinks a painting listed as lost is a copy. Pavel reads the exhibition label with her and they learn that the original was found and restored.",
+          "speakers": [
+            "Мария",
+            "Павел"
+          ],
+          "canDo": "Explain the history of an artwork using information from a label.",
+          "canDoFa": "با استفاده از اطلاعات برچسب نمایشگاه، سرگذشت یک اثر هنری را شرح دهید.",
+          "grammarNoteIds": [
+            "stradatelnye-prichastiya",
+            "kratkie-stradatelnye-prichastiya"
+          ],
+          "vocabularyField": "Artwork, provenance and restoration",
+          "reviewOf": [
+            "ru.b1.delivery",
+            "ru.b1.deadline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.b1.u10",
+      "level": "B1",
+      "order": 10,
+      "titleFr": "Планы на будущее",
+      "titleFa": "برنامه‌های آینده",
+      "lessons": [
+        {
+          "id": "ru.b1.move",
+          "order": 1,
+          "titleFr": "Если бы мы переехали",
+          "situation": "At home, Anna and Ivan consider moving to a smaller town to be closer to family. A longer commute would complicate childcare, so they decide to try working remotely for a month first.",
+          "speakers": [
+            "Анна",
+            "Иван"
+          ],
+          "canDo": "Compare likely and imagined consequences of moving and explain a trial plan.",
+          "canDoFa": "پیامدهای محتمل و فرضی اسباب‌کشی را مقایسه کنید و برنامه‌ای آزمایشی را توضیح دهید.",
+          "grammarNoteIds": [
+            "realnoe-i-nerealnoe-uslovie",
+            "tsel-i-prichina"
+          ],
+          "vocabularyField": "Relocation and remote work",
+          "reviewOf": [
+            "ru.b1.offer",
+            "ru.b1.message"
+          ]
+        },
+        {
+          "id": "ru.b1.business",
+          "order": 2,
+          "titleFr": "С чего начать своё дело?",
+          "situation": "At a Samara bakery, Vera and Oleg plan a weekend stall for fresh pirozhki. Their budget covers only one oven, so they calculate how many pies they can bake in two hours and limit advance orders.",
+          "speakers": [
+            "Вера",
+            "Олег"
+          ],
+          "canDo": "Set a production target and explain a limit using quantities.",
+          "canDoFa": "هدف تولید را تعیین کنید و با ذکر مقدارها محدودیت را توضیح دهید.",
+          "grammarNoteIds": [
+            "vid-v-infinitive-i-otritsanii",
+            "sklonenie-chislitelnykh"
+          ],
+          "vocabularyField": "Small business budgets and capacity",
+          "reviewOf": [
+            "ru.b1.experience",
+            "ru.b1.fair"
+          ]
+        },
+        {
+          "id": "ru.b1.choice",
+          "order": 3,
+          "titleFr": "После школы",
+          "situation": "At a school careers meeting, Alina wants to apply to university while Nikita plans to start an apprenticeship. Pavel explains how admissions are progressing and they agree to compare options after visiting a technical college.",
+          "speakers": [
+            "Алина",
+            "Никита",
+            "Павел"
+          ],
+          "canDo": "Outline different paths after school and agree on when to reassess them.",
+          "canDoFa": "مسیرهای گوناگون پس از مدرسه را شرح دهید و برای بررسی دوبارهٔ آن‌ها زمانی تعیین کنید.",
+          "grammarNoteIds": [
+            "vyrazhenie-vremeni",
+            "perenosnoe-znachenie-dvizheniya"
+          ],
+          "vocabularyField": "Education pathways and long-term plans",
+          "reviewOf": [
+            "ru.b1.course",
+            "ru.b1.move"
+          ]
+        }
+      ]
+    }
+  ]
+}

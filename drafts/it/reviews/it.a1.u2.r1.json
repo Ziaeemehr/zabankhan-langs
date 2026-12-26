@@ -1,0 +1,111 @@
+{
+ "unit": "it.a1.u2",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.directions",
+   "severity": "minor",
+   "problem": "The dialogue uses al semaforo, so il semaforo is not a verbatim chunk.",
+   "fix": "Used al semaforo with its contextual Persian meaning.",
+   "open": false
+  },
+  {
+   "id": "it.a1.directions",
+   "severity": "major",
+   "problem": "The production task only asks for the location and distance, leaving the route request out of the stated goal and practice.",
+   "fix": "Aligned the goal, prompts, model and checklist with asking how to reach the station.",
+   "open": false
+  },
+  {
+   "id": "it.a1.directions.q2",
+   "severity": "minor",
+   "problem": "The question describes an observed trip, while the speaker gives directions. The Persian feedback for c uses an awkward expression for a landmark.",
+   "fix": "Asked how far Sofia should go straight and used the instruction in the feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.directions.q5",
+   "severity": "minor",
+   "problem": "The Persian objective describes reconstructing the directions instead of choosing the contracted preposition.",
+   "fix": "Named the grammar task and explained the contraction in context.",
+   "open": false
+  },
+  {
+   "id": "it.a1.morning",
+   "severity": "minor",
+   "problem": "The wording about hours from two onward leaves the rule for one o’clock unclear.",
+   "fix": "Specified all’una and alle for the other hours.",
+   "open": false
+  },
+  {
+   "id": "it.a1.morning",
+   "severity": "minor",
+   "problem": "The morning activity leaves out the reason for comparing routines in the curriculum.",
+   "fix": "Added a question about leaving together to the production task, model and checklist while preserving the recorded turns.",
+   "open": false
+  },
+  {
+   "id": "it.a1.morning.q2",
+   "severity": "minor",
+   "problem": "The Persian gloss for the half hour is awkward in isolation.",
+   "fix": "Used the complete time in the feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.morning.q3",
+   "severity": "minor",
+   "problem": "The feedback for the toast distractor relies on a later turn outside the stimulus.",
+   "fix": "Made Elena’s answer explicit alongside Paolo’s breakfast.",
+   "open": false
+  },
+  {
+   "id": "it.a1.morning.q4",
+   "severity": "minor",
+   "problem": "The final name can sound like a direct address in the transport question.",
+   "fix": "Placed Paolo next to the verb.",
+   "open": false
+  },
+  {
+   "id": "it.a1.farmacia.t2",
+   "severity": "minor",
+   "problem": "The Persian dialogue switches between colloquial and polite standard forms across t2–t6. The contraction attached to the square’s name obscures it.",
+   "fix": "Used consistent polite Persian throughout those turns and kept the place name distinct.",
+   "open": false
+  },
+  {
+   "id": "it.a1.farmacia.q1",
+   "severity": "minor",
+   "problem": "The Persian wording can suggest that Rosa is asking the pharmacy itself.",
+   "fix": "Restated her question about a nearby pharmacy.",
+   "open": false
+  },
+  {
+   "id": "it.a1.farmacia.q2",
+   "severity": "minor",
+   "problem": "The Persian feedback uses an awkward construction for naming the square.",
+   "fix": "Gave the location directly.",
+   "open": false
+  },
+  {
+   "id": "it.a1.farmacia.q4",
+   "severity": "minor",
+   "problem": "Behind the square is an implausible location for a landmark explicitly across the square.",
+   "fix": "Contrasted the near and far sides of the square and explained the distinction in Persian.",
+   "open": false
+  },
+  {
+   "id": "it.a1.farmacia.q5",
+   "severity": "minor",
+   "problem": "The Persian objective uses an unnatural construction for asking about existence.",
+   "fix": "Rephrased it as a question about a nearby pharmacy.",
+   "open": false
+  },
+  {
+   "id": "it.a1.farmacia",
+   "severity": "major",
+   "problem": "The listening question leaves the moment unclear after Carlo draws attention to another landmark.",
+   "fix": "Used only Rosa’s statement about what she sees.",
+   "open": false
+  }
+ ]
+}

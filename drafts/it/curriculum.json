@@ -1,0 +1,2329 @@
+{
+  "language": "it",
+  "characters": [
+    {
+      "name": "Giulia",
+      "gender": "female",
+      "age": "adult",
+      "look": "Dark brown bob with bangs, petite, mustard cardigan and jeans"
+    },
+    {
+      "name": "Marco",
+      "gender": "male",
+      "age": "adult",
+      "look": "Short black curls, broad shoulders, navy polo and beige chinos"
+    },
+    {
+      "name": "Chiara",
+      "gender": "female",
+      "age": "adult",
+      "look": "Long auburn braid, tall and slim, cream blouse and green trousers"
+    },
+    {
+      "name": "Luca",
+      "gender": "male",
+      "age": "adult",
+      "look": "Close-cropped brown hair, stocky, white shirt and burgundy bar apron"
+    },
+    {
+      "name": "Sofia",
+      "gender": "female",
+      "age": "adult",
+      "look": "Wavy chestnut hair to the shoulders, medium build, red jacket and jeans"
+    },
+    {
+      "name": "Matteo",
+      "gender": "male",
+      "age": "adult",
+      "look": "Sandy hair brushed back, lanky, blue denim shirt and black trousers"
+    },
+    {
+      "name": "Elena",
+      "gender": "female",
+      "age": "adult",
+      "look": "Black hair in a high bun, athletic, teal sweater and dark jeans"
+    },
+    {
+      "name": "Paolo",
+      "gender": "male",
+      "age": "adult",
+      "look": "Short dark hair with a receding hairline, heavyset, grey blazer and blue shirt"
+    },
+    {
+      "name": "Sara",
+      "gender": "female",
+      "age": "adult",
+      "look": "Long black curls, slender, rust tunic and navy trousers"
+    },
+    {
+      "name": "Davide",
+      "gender": "male",
+      "age": "adult",
+      "look": "Shaved head and short black beard, muscular, olive overshirt and jeans"
+    },
+    {
+      "name": "Rosa",
+      "gender": "female",
+      "age": "senior",
+      "look": "Silver curls cut short, round build, purple cardigan and plaid skirt"
+    },
+    {
+      "name": "Carlo",
+      "gender": "male",
+      "age": "senior",
+      "look": "White hair at the temples and grey moustache, tall and lean, brown vest and checked shirt"
+    },
+    {
+      "name": "Nina",
+      "gender": "female",
+      "age": "child",
+      "look": "Two dark braids, small and sturdy, yellow overalls and striped T-shirt"
+    },
+    {
+      "name": "Leo",
+      "gender": "male",
+      "age": "child",
+      "look": "Tousled blond hair, slim, green hoodie and navy shorts"
+    },
+    {
+      "name": "Emma",
+      "gender": "female",
+      "age": "teen",
+      "look": "Straight black hair with a blue clip, tall and wiry, lilac sweatshirt and jeans"
+    },
+    {
+      "name": "Tommaso",
+      "gender": "male",
+      "age": "teen",
+      "look": "Thick brown fringe, compact build, red hoodie and black joggers"
+    },
+    {
+      "name": "Amina",
+      "gender": "female",
+      "age": "adult",
+      "look": "Short tight black curls, tall and athletic, orange jacket and dark trousers"
+    },
+    {
+      "name": "Pietro",
+      "gender": "male",
+      "age": "adult",
+      "look": "Wavy dark hair and stubble, medium build, burgundy sweater and grey jeans"
+    },
+    {
+      "name": "Lucia",
+      "gender": "female",
+      "age": "adult",
+      "look": "Brown hair in a low ponytail, curvy, white blouse and denim apron"
+    },
+    {
+      "name": "Enzo",
+      "gender": "male",
+      "age": "senior",
+      "look": "Bald crown with white fringe, stocky, navy cardigan and tan trousers"
+    },
+    {
+      "name": "Beatrice",
+      "gender": "female",
+      "age": "adult",
+      "look": "Blond pixie cut, petite, navy dress and cream scarf"
+    },
+    {
+      "name": "Andrea",
+      "gender": "male",
+      "age": "adult",
+      "look": "Long black hair tied back, lean, plaid overshirt and black jeans"
+    },
+    {
+      "name": "Marta",
+      "gender": "female",
+      "age": "adult",
+      "look": "Chin-length red curls, broad build, forest green jacket and brown trousers"
+    },
+    {
+      "name": "Giovanni",
+      "gender": "male",
+      "age": "adult",
+      "look": "Short salt-and-pepper hair, tall and broad, pale blue shirt and charcoal slacks"
+    },
+    {
+      "name": "Viola",
+      "gender": "female",
+      "age": "child",
+      "look": "Light brown pigtails, slight build, pink sweater and denim skirt"
+    },
+    {
+      "name": "Filippo",
+      "gender": "male",
+      "age": "child",
+      "look": "Short black curls, small and round-faced, blue sweatshirt and corduroy trousers"
+    },
+    {
+      "name": "Francesca",
+      "gender": "female",
+      "age": "senior",
+      "look": "Straight white bob, slender, red glasses and a turquoise coat"
+    },
+    {
+      "name": "Riccardo",
+      "gender": "male",
+      "age": "adult",
+      "look": "Short blond hair and trimmed beard, athletic, black polo and khaki trousers"
+    },
+    {
+      "name": "Irene",
+      "gender": "female",
+      "age": "teen",
+      "look": "Dark brown curls in a ponytail, medium build, green sweatshirt and wide jeans"
+    },
+    {
+      "name": "Samuele",
+      "gender": "male",
+      "age": "teen",
+      "look": "Very short dark hair, lanky, sky blue T-shirt and grey cargo trousers"
+    }
+  ],
+  "units": [
+    {
+      "id": "it.a1.u1",
+      "level": "A1",
+      "order": 1,
+      "titleFr": "Presentarsi e ordinare al bar",
+      "titleFa": "آشنایی و سفارش در کافه",
+      "lessons": [
+        {
+          "id": "it.a1.greeting",
+          "order": 1,
+          "titleFr": "Ciao, mi chiamo Giulia",
+          "situation": "Giulia needs a seat at her first class in Bologna. Marco confirms the seat is free and they exchange names and hometowns.",
+          "speakers": [
+            "Giulia",
+            "Marco"
+          ],
+          "canDo": "Greet a classmate and introduce yourself.",
+          "canDoFa": "به هم‌کلاسی سلام کنم و خودم را معرفی کنم.",
+          "grammarNoteIds": [
+            "verbo-essere",
+            "accento-e-apostrofo"
+          ],
+          "vocabularyField": "Greetings and origins",
+          "reviewOf": []
+        },
+        {
+          "id": "it.a1.cafe",
+          "order": 2,
+          "titleFr": "Un cappuccino, per favore",
+          "situation": "At a bar in Bologna, Chiara has to choose between table and counter service. She orders a cappuccino, a cream cornetto and water at the counter and learns the total from Luca.",
+          "speakers": [
+            "Chiara",
+            "Luca"
+          ],
+          "canDo": "Order at a bar and ask the price.",
+          "canDoFa": "در کافه سفارش بدهم و قیمت را بپرسم.",
+          "grammarNoteIds": [
+            "articoli-indeterminativi",
+            "accento-e-apostrofo"
+          ],
+          "vocabularyField": "Coffee, pastries and prices",
+          "reviewOf": []
+        },
+        {
+          "id": "it.a1.cognome",
+          "order": 3,
+          "titleFr": "Come si scrive il suo cognome?",
+          "situation": "At a language school in Parma, Davide hesitates over the spelling of Sara's surname. She spells Ghirardi and gives him her phone number to complete the registration form.",
+          "speakers": [
+            "Sara",
+            "Davide"
+          ],
+          "canDo": "Spell your surname and give a phone number.",
+          "canDoFa": "نام خانوادگی‌ام را حرف‌به‌حرف بگویم و شمارهٔ تلفنم را بدهم.",
+          "grammarNoteIds": [
+            "alfabeto-e-pronuncia",
+            "numeri-cardinali"
+          ],
+          "vocabularyField": "Names, letters and telephone digits",
+          "reviewOf": [
+            "it.a1.greeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u2",
+      "level": "A1",
+      "order": 2,
+      "titleFr": "In città e al mattino",
+      "titleFa": "مسیریابی در شهر و کارهای صبحگاهی",
+      "lessons": [
+        {
+          "id": "it.a1.directions",
+          "order": 1,
+          "titleFr": "Dov'è la stazione?",
+          "situation": "Sofia asks Matteo how to reach the station on foot in Bologna. He points out the left turn at the traffic lights and tells her it is five minutes away.",
+          "speakers": [
+            "Sofia",
+            "Matteo"
+          ],
+          "canDo": "Ask how to get to the station.",
+          "canDoFa": "بپرسم چطور به ایستگاه قطار بروم.",
+          "grammarNoteIds": [
+            "pronomi-soggetto",
+            "preposizioni-articolate"
+          ],
+          "vocabularyField": "Street directions and walking distances",
+          "reviewOf": [
+            "it.a1.greeting"
+          ]
+        },
+        {
+          "id": "it.a1.morning",
+          "order": 2,
+          "titleFr": "Prima di andare al lavoro",
+          "situation": "Before work in Bologna, Elena and Paolo compare their morning routines to see whether they leave together. Elena gets up half an hour earlier and Paolo takes the bus.",
+          "speakers": [
+            "Elena",
+            "Paolo"
+          ],
+          "canDo": "Describe your morning habits.",
+          "canDoFa": "از عادت‌های صبحگاهی‌ام بگویم.",
+          "grammarNoteIds": [
+            "verbi-riflessivi",
+            "ora-e-data"
+          ],
+          "vocabularyField": "Waking up, breakfast and commuting",
+          "reviewOf": [
+            "it.a1.cafe"
+          ]
+        },
+        {
+          "id": "it.a1.farmacia",
+          "order": 3,
+          "titleFr": "Una farmacia qui vicino",
+          "situation": "Rosa needs a pharmacy near Piazza Maggiore in Bologna. Carlo points out the green cross under the portico across the square.",
+          "speakers": [
+            "Rosa",
+            "Carlo"
+          ],
+          "canDo": "Ask whether a service is nearby and locate it.",
+          "canDoFa": "بپرسم آیا خدماتی در نزدیکی هست و جای آن را پیدا کنم.",
+          "grammarNoteIds": [
+            "ce-e-ci-sono",
+            "domande"
+          ],
+          "vocabularyField": "City services and landmarks",
+          "reviewOf": [
+            "it.a1.directions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u3",
+      "level": "A1",
+      "order": 3,
+      "titleFr": "La famiglia e la scuola",
+      "titleFa": "خانواده و مدرسه",
+      "lessons": [
+        {
+          "id": "it.a1.foto",
+          "order": 1,
+          "titleFr": "Chi è nella foto?",
+          "situation": "At home in Parma, Nina mistakes a young man in an old photo for her father. Carlo identifies his brother and tells her his age in the photo.",
+          "speakers": [
+            "Nina",
+            "Carlo"
+          ],
+          "canDo": "Identify relatives and say how old they are.",
+          "canDoFa": "اعضای خانواده را معرفی کنم و سنشان را بگویم.",
+          "grammarNoteIds": [
+            "possessivi",
+            "verbo-avere",
+            "numeri-cardinali"
+          ],
+          "vocabularyField": "Kinship and ages",
+          "reviewOf": [
+            "it.a1.greeting",
+            "it.a1.cognome"
+          ]
+        },
+        {
+          "id": "it.a1.zaini",
+          "order": 2,
+          "titleFr": "Due zaini blu",
+          "situation": "At a primary school in Modena, Leo and his mother Elena find two blue backpacks on a bench. They check the labels and take the one with Leo's name.",
+          "speakers": [
+            "Leo",
+            "Elena"
+          ],
+          "canDo": "Distinguish school items by name and number.",
+          "canDoFa": "وسایل مدرسه را از روی نام و تعدادشان تشخیص بدهم.",
+          "grammarNoteIds": [
+            "genere-dei-nomi",
+            "plurale-dei-nomi",
+            "articoli-determinativi"
+          ],
+          "vocabularyField": "School supplies and labels",
+          "reviewOf": [
+            "it.a1.cognome",
+            "it.a1.farmacia"
+          ]
+        },
+        {
+          "id": "it.a1.uscita",
+          "order": 3,
+          "titleFr": "Chi viene a prenderti?",
+          "situation": "At the school gate in Parma, Viola expects her aunt at lunchtime. Her father Davide explains that he finishes work at four and will collect her himself.",
+          "speakers": [
+            "Viola",
+            "Davide"
+          ],
+          "canDo": "Say who picks you up and when work ends.",
+          "canDoFa": "بگویم چه کسی دنبالم می‌آید و کار چه ساعتی تمام می‌شود.",
+          "grammarNoteIds": [
+            "presente-dei-verbi-in-ire",
+            "presente-dei-verbi-irregolari"
+          ],
+          "vocabularyField": "School pickup and work hours",
+          "reviewOf": [
+            "it.a1.morning",
+            "it.a1.foto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u4",
+      "level": "A1",
+      "order": 4,
+      "titleFr": "Al mercato e in negozio",
+      "titleFa": "در بازار و فروشگاه",
+      "lessons": [
+        {
+          "id": "it.a1.pesche",
+          "order": 1,
+          "titleFr": "Queste pesche o quelle?",
+          "situation": "At Bologna's Mercato delle Erbe, Filippo wants peaches for a picnic today. Lucia shows him two crates and he chooses the soft yellow peaches.",
+          "speakers": [
+            "Lucia",
+            "Filippo"
+          ],
+          "canDo": "Point out fruit and describe its colour and texture.",
+          "canDoFa": "به میوه‌ها اشاره کنم و رنگ و بافتشان را توضیح بدهم.",
+          "grammarNoteIds": [
+            "dimostrativi",
+            "accordo-degli-aggettivi"
+          ],
+          "vocabularyField": "Fruit, colours and ripeness",
+          "reviewOf": [
+            "it.a1.zaini"
+          ]
+        },
+        {
+          "id": "it.a1.pane",
+          "order": 2,
+          "titleFr": "Mezzo chilo di pane",
+          "situation": "At a bakery in Ferrara, Amina needs bread for four people. Enzo weighs two small loaves of coppia ferrarese and gives her the price for half a kilo.",
+          "speakers": [
+            "Amina",
+            "Enzo"
+          ],
+          "canDo": "Ask for a weight and check the price.",
+          "canDoFa": "مقدار مورد نیاز را به وزن بگویم و قیمت را بپرسم.",
+          "grammarNoteIds": [
+            "numeri-cardinali",
+            "presente-dei-verbi-in-ere"
+          ],
+          "vocabularyField": "Bread, weights and money",
+          "reviewOf": [
+            "it.a1.cafe",
+            "it.a1.pesche"
+          ]
+        },
+        {
+          "id": "it.a1.giacca",
+          "order": 3,
+          "titleFr": "Una taglia in più",
+          "situation": "In a clothes shop in Bologna, Emma finds the sleeves of a jacket too short. Riccardo brings a larger size and she tries it on.",
+          "speakers": [
+            "Emma",
+            "Riccardo"
+          ],
+          "canDo": "Ask to try on a different size.",
+          "canDoFa": "بخواهم لباسی با سایز دیگری را امتحان کنم.",
+          "grammarNoteIds": [
+            "verbi-modali",
+            "accordo-degli-aggettivi"
+          ],
+          "vocabularyField": "Clothing, sizes and fitting rooms",
+          "reviewOf": [
+            "it.a1.pesche"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u5",
+      "level": "A1",
+      "order": 5,
+      "titleFr": "A casa",
+      "titleFa": "در خانه",
+      "lessons": [
+        {
+          "id": "it.a1.stanze",
+          "order": 1,
+          "titleFr": "Una camera tranquilla",
+          "situation": "In a shared flat in Parma, Giulia needs a quiet room to study. Pietro shows her which bedroom faces the inner courtyard and she takes it.",
+          "speakers": [
+            "Giulia",
+            "Pietro"
+          ],
+          "canDo": "Describe the rooms in a flat and choose one.",
+          "canDoFa": "اتاق‌های خانه را توصیف کنم و یکی را انتخاب کنم.",
+          "grammarNoteIds": [
+            "ce-e-ci-sono",
+            "presente-dei-verbi-in-are"
+          ],
+          "vocabularyField": "Rooms and views",
+          "reviewOf": [
+            "it.a1.farmacia",
+            "it.a1.giacca"
+          ]
+        },
+        {
+          "id": "it.a1.chiavi",
+          "order": 2,
+          "titleFr": "Le chiavi di casa",
+          "situation": "At their flat in Modena, Marta cannot find the keys before leaving. Andrea spots them in the bowl beside the door.",
+          "speakers": [
+            "Marta",
+            "Andrea"
+          ],
+          "canDo": "Say where a household object is.",
+          "canDoFa": "بگویم یک وسیلهٔ خانه کجاست.",
+          "grammarNoteIds": [
+            "preposizioni-semplici",
+            "preposizioni-articolate"
+          ],
+          "vocabularyField": "Furniture and positions",
+          "reviewOf": [
+            "it.a1.directions",
+            "it.a1.stanze"
+          ]
+        },
+        {
+          "id": "it.a1.bucato",
+          "order": 3,
+          "titleFr": "Il bucato del sabato",
+          "situation": "In a Bologna apartment building, Sara and Paolo both need the shared washing machine on Saturday. They compare their routines and Paolo takes the afternoon slot.",
+          "speakers": [
+            "Sara",
+            "Paolo"
+          ],
+          "canDo": "Describe how often you do chores and agree on a time.",
+          "canDoFa": "بگویم هر چند وقت یک‌بار کارهای خانه را انجام می‌دهم و سر ساعت به توافق برسم.",
+          "grammarNoteIds": [
+            "avverbi",
+            "presente-dei-verbi-in-are"
+          ],
+          "vocabularyField": "Laundry and frequency",
+          "reviewOf": [
+            "it.a1.morning",
+            "it.a1.stanze"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u6",
+      "level": "A1",
+      "order": 6,
+      "titleFr": "A tavola",
+      "titleFa": "سر سفره",
+      "lessons": [
+        {
+          "id": "it.a1.spesa",
+          "order": 1,
+          "titleFr": "Per il risotto",
+          "situation": "In a grocery shop in Milan, Rosa has rice for risotto but lacks stock and saffron. Luca helps her pick up some stock and a packet of saffron.",
+          "speakers": [
+            "Rosa",
+            "Luca"
+          ],
+          "canDo": "Ask for some ingredients and specify a quantity.",
+          "canDoFa": "مواد لازم برای غذا را با ذکر مقدار بخواهم.",
+          "grammarNoteIds": [
+            "articolo-partitivo",
+            "numeri-cardinali"
+          ],
+          "vocabularyField": "Risotto ingredients and packaging",
+          "reviewOf": [
+            "it.a1.pane",
+            "it.a1.chiavi"
+          ]
+        },
+        {
+          "id": "it.a1.menu",
+          "order": 2,
+          "titleFr": "C’è carne nel ragù?",
+          "situation": "At a trattoria in Bologna, Sofia wants a meatless first course. Giovanni explains what is in the ragù and she chooses tortelloni with butter and sage.",
+          "speakers": [
+            "Sofia",
+            "Giovanni"
+          ],
+          "canDo": "Ask about ingredients and say what you do not eat.",
+          "canDoFa": "دربارهٔ مواد غذا بپرسم و بگویم چه چیزی نمی‌خورم.",
+          "grammarNoteIds": [
+            "negazione",
+            "domande"
+          ],
+          "vocabularyField": "Pasta dishes and dietary preferences",
+          "reviewOf": [
+            "it.a1.spesa",
+            "it.a1.cafe"
+          ]
+        },
+        {
+          "id": "it.a1.gelato",
+          "order": 3,
+          "titleFr": "Due gusti in coppetta",
+          "situation": "At a gelateria in Parma, Nina likes three flavours but her small cup holds two. Matteo offers a taste of the pistachio and she picks it with lemon.",
+          "speakers": [
+            "Nina",
+            "Matteo"
+          ],
+          "canDo": "Say which flavours you like and choose two.",
+          "canDoFa": "بگویم چه طعم‌هایی را دوست دارم و دو تا را انتخاب کنم.",
+          "grammarNoteIds": [
+            "verbo-piacere",
+            "dimostrativi"
+          ],
+          "vocabularyField": "Ice cream flavours and portions",
+          "reviewOf": [
+            "it.a1.pesche",
+            "it.a1.menu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u7",
+      "level": "A1",
+      "order": 7,
+      "titleFr": "Giorni e appuntamenti",
+      "titleFa": "روزها و قرارها",
+      "lessons": [
+        {
+          "id": "it.a1.dentista",
+          "order": 1,
+          "titleFr": "Giovedì alle cinque",
+          "situation": "At a dental practice in Ferrara, Chiara cannot make the morning slot. Pietro finds an opening on Thursday at five and writes down the date.",
+          "speakers": [
+            "Chiara",
+            "Pietro"
+          ],
+          "canDo": "Book an appointment for a specific day and hour.",
+          "canDoFa": "برای روز و ساعت مشخصی وقت بگیرم.",
+          "grammarNoteIds": [
+            "ora-e-data",
+            "verbi-modali"
+          ],
+          "vocabularyField": "Dates, weekdays and appointments",
+          "reviewOf": [
+            "it.a1.morning",
+            "it.a1.giacca"
+          ]
+        },
+        {
+          "id": "it.a1.posta",
+          "order": 2,
+          "titleFr": "A che ora chiude la posta?",
+          "situation": "At a post office in Parma, Francesca wants to collect a registered letter after lunch. Davide checks the Saturday hours and she decides to queue now.",
+          "speakers": [
+            "Francesca",
+            "Davide"
+          ],
+          "canDo": "Ask about opening and closing times.",
+          "canDoFa": "ساعت باز و بسته شدن یک اداره را بپرسم.",
+          "grammarNoteIds": [
+            "presente-dei-verbi-in-ire",
+            "domande"
+          ],
+          "vocabularyField": "Post office hours and services",
+          "reviewOf": [
+            "it.a1.dentista",
+            "it.a1.farmacia"
+          ]
+        },
+        {
+          "id": "it.a1.ritardo",
+          "order": 3,
+          "titleFr": "Dieci minuti di ritardo",
+          "situation": "On the phone in Bologna, Amina tells Marco that her bus is late for their study session. They move the meeting to the library entrance ten minutes later.",
+          "speakers": [
+            "Amina",
+            "Marco"
+          ],
+          "canDo": "Explain a short delay and change a meeting point.",
+          "canDoFa": "دلیل تأخیر کوتاهی را بگویم و محل قرار را عوض کنم.",
+          "grammarNoteIds": [
+            "presente-dei-verbi-irregolari",
+            "preposizioni-semplici"
+          ],
+          "vocabularyField": "Delays and meeting places",
+          "reviewOf": [
+            "it.a1.dentista",
+            "it.a1.directions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u8",
+      "level": "A1",
+      "order": 8,
+      "titleFr": "Il tempo e il fine settimana",
+      "titleFa": "آب‌وهوا و آخر هفته",
+      "lessons": [
+        {
+          "id": "it.a1.pioggia",
+          "order": 1,
+          "titleFr": "Piove sui colli",
+          "situation": "At the foot of the Bologna hills, Giulia and Andrea see rain on the path to San Luca. They choose the sheltered walk under the portico.",
+          "speakers": [
+            "Giulia",
+            "Andrea"
+          ],
+          "canDo": "Describe the weather and choose a route.",
+          "canDoFa": "وضع هوا را توصیف کنم و مسیری انتخاب کنم.",
+          "grammarNoteIds": [
+            "presente-dei-verbi-irregolari",
+            "ce-e-ci-sono"
+          ],
+          "vocabularyField": "Rain, wind and walking routes",
+          "reviewOf": [
+            "it.a1.directions",
+            "it.a1.ritardo"
+          ]
+        },
+        {
+          "id": "it.a1.valigia",
+          "order": 2,
+          "titleFr": "Fa freddo a Torino?",
+          "situation": "At home in Modena, Samuele is packing for Turin and wants to take only a sweatshirt. His mother Marta checks the temperature with him and he adds a coat.",
+          "speakers": [
+            "Marta",
+            "Samuele"
+          ],
+          "canDo": "Match clothes to the temperature.",
+          "canDoFa": "با توجه به دمای هوا لباس مناسب انتخاب کنم.",
+          "grammarNoteIds": [
+            "numeri-cardinali",
+            "accordo-degli-aggettivi"
+          ],
+          "vocabularyField": "Temperatures and outerwear",
+          "reviewOf": [
+            "it.a1.giacca",
+            "it.a1.pioggia"
+          ]
+        },
+        {
+          "id": "it.a1.mare",
+          "order": 3,
+          "titleFr": "Troppo vento per il bagno",
+          "situation": "On the beach in Rimini, Beatrice and Carlo find the sea too rough for a swim. They decide to walk along the promenade instead.",
+          "speakers": [
+            "Beatrice",
+            "Carlo"
+          ],
+          "canDo": "Say what you can do in windy weather.",
+          "canDoFa": "بگویم در هوای بادی چه کارهایی می‌توانم انجام بدهم.",
+          "grammarNoteIds": [
+            "verbi-modali",
+            "negazione"
+          ],
+          "vocabularyField": "Beach conditions and leisure",
+          "reviewOf": [
+            "it.a1.pioggia",
+            "it.a1.gelato"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u9",
+      "level": "A1",
+      "order": 9,
+      "titleFr": "Passioni e tempo libero",
+      "titleFa": "علاقه‌ها و اوقات فراغت",
+      "lessons": [
+        {
+          "id": "it.a1.fumetti",
+          "order": 1,
+          "titleFr": "Un fumetto per te",
+          "situation": "At a comics shop in Lucca, Irene needs a birthday gift for Tommaso's sister. She asks what the girl reads and picks a mystery comic.",
+          "speakers": [
+            "Irene",
+            "Tommaso"
+          ],
+          "canDo": "Ask about reading tastes and suggest a gift.",
+          "canDoFa": "دربارهٔ سلیقهٔ کسی در کتاب‌خوانی بپرسم و هدیه‌ای پیشنهاد کنم.",
+          "grammarNoteIds": [
+            "verbo-piacere",
+            "presente-dei-verbi-in-ere"
+          ],
+          "vocabularyField": "Comics and reading preferences",
+          "reviewOf": [
+            "it.a1.gelato",
+            "it.a1.pesche"
+          ]
+        },
+        {
+          "id": "it.a1.palestra",
+          "order": 2,
+          "titleFr": "Nuoto o pallavolo?",
+          "situation": "At a sports centre in Parma, Emma and Samuele want to train together. Swimming starts before school finishes, so they sign up for evening volleyball.",
+          "speakers": [
+            "Emma",
+            "Samuele"
+          ],
+          "canDo": "Compare weekly schedules and choose a sport.",
+          "canDoFa": "برنامه‌های هفتگی را مقایسه کنم و ورزشی انتخاب کنم.",
+          "grammarNoteIds": [
+            "avverbi",
+            "presente-dei-verbi-in-ire"
+          ],
+          "vocabularyField": "Sports and weekly routines",
+          "reviewOf": [
+            "it.a1.bucato",
+            "it.a1.dentista"
+          ]
+        },
+        {
+          "id": "it.a1.coro",
+          "order": 3,
+          "titleFr": "Prove il venerdì",
+          "situation": "At a parish hall in Ferrara, Rosa wants to join Enzo's choir but works on Fridays. She learns that the choir also rehearses on Sundays and joins that group.",
+          "speakers": [
+            "Rosa",
+            "Enzo"
+          ],
+          "canDo": "Ask when a hobby group meets and say when you are free.",
+          "canDoFa": "زمان دیدار یک گروه را بپرسم و بگویم چه وقت آزاد هستم.",
+          "grammarNoteIds": [
+            "presente-dei-verbi-in-are",
+            "negazione"
+          ],
+          "vocabularyField": "Music and rehearsal times",
+          "reviewOf": [
+            "it.a1.palestra",
+            "it.a1.posta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u10",
+      "level": "A1",
+      "order": 10,
+      "titleFr": "In viaggio",
+      "titleFa": "در راه",
+      "lessons": [
+        {
+          "id": "it.a1.biglietto",
+          "order": 1,
+          "titleFr": "Un biglietto per Ravenna",
+          "situation": "At Bologna Centrale, Sofia needs to return from Ravenna tonight. Riccardo checks the last regional train and sells her a return ticket.",
+          "speakers": [
+            "Sofia",
+            "Riccardo"
+          ],
+          "canDo": "Buy a return ticket and check the last departure.",
+          "canDoFa": "بلیت رفت‌وبرگشت بخرم و ساعت آخرین حرکت را بپرسم.",
+          "grammarNoteIds": [
+            "presente-dei-verbi-in-ere",
+            "ora-e-data"
+          ],
+          "vocabularyField": "Rail tickets and departures",
+          "reviewOf": [
+            "it.a1.pane",
+            "it.a1.ritardo"
+          ]
+        },
+        {
+          "id": "it.a1.binario",
+          "order": 2,
+          "titleFr": "Il treno parte dal binario tre",
+          "situation": "At Ravenna station, Chiara sees two trains to Bologna on the board. Matteo checks her departure time and directs her to platform three.",
+          "speakers": [
+            "Chiara",
+            "Matteo"
+          ],
+          "canDo": "Identify a train by its time and platform.",
+          "canDoFa": "قطارم را از روی ساعت حرکت و شمارهٔ سکو پیدا کنم.",
+          "grammarNoteIds": [
+            "preposizioni-articolate",
+            "numeri-cardinali"
+          ],
+          "vocabularyField": "Station displays and platforms",
+          "reviewOf": [
+            "it.a1.biglietto",
+            "it.a1.directions"
+          ]
+        },
+        {
+          "id": "it.a1.vaporetto",
+          "order": 3,
+          "titleFr": "Quale vaporetto per Rialto?",
+          "situation": "At Piazzale Roma in Venice, Francesca wants to see the Grand Canal on the way to Rialto. Andrea explains the two routes and she boards line 1.",
+          "speakers": [
+            "Francesca",
+            "Andrea"
+          ],
+          "canDo": "Ask which boat to take and where to get off.",
+          "canDoFa": "بپرسم سوار کدام قایق شوم و کجا پیاده شوم.",
+          "grammarNoteIds": [
+            "domande",
+            "presente-dei-verbi-irregolari",
+            "preposizioni-semplici"
+          ],
+          "vocabularyField": "Water buses and stops",
+          "reviewOf": [
+            "it.a1.binario",
+            "it.a1.farmacia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u1",
+      "level": "A2",
+      "order": 1,
+      "titleFr": "Che cosa è successo ieri?",
+      "titleFa": "دیروز چه اتفاقی افتاد؟",
+      "lessons": [
+        {
+          "id": "it.a2.festa",
+          "order": 1,
+          "titleFr": "La festa in cortile",
+          "situation": "In Bologna, Giulia asks Marco why the neighbours' party ended early. He recounts how the guests moved the tables indoors when the rain started.",
+          "speakers": [
+            "Giulia",
+            "Marco"
+          ],
+          "canDo": "Recount a short sequence of completed actions.",
+          "canDoFa": "چند کار انجام‌شده را به ترتیب تعریف کنم.",
+          "grammarNoteIds": [
+            "passato-prossimo-con-avere",
+            "connettivi-di-causa-conseguenza-e-tempo"
+          ],
+          "vocabularyField": "Neighbourhood parties and preparations",
+          "reviewOf": []
+        },
+        {
+          "id": "it.a2.arrivi",
+          "order": 2,
+          "titleFr": "Siete arrivati in tempo?",
+          "situation": "At the school gate in Modena, Elena asks Paolo and Leo whether they reached the puppet show in time. Paolo explains that they arrived late and Leo tells her about the second performance they attended.",
+          "speakers": [
+            "Elena",
+            "Paolo",
+            "Leo"
+          ],
+          "canDo": "Report when people arrived and where they went.",
+          "canDoFa": "بگویم افراد چه وقت رسیدند و کجا رفتند.",
+          "grammarNoteIds": [
+            "passato-prossimo-con-essere",
+            "accordo-del-participio-con-essere"
+          ],
+          "vocabularyField": "Arrivals and performances",
+          "reviewOf": [
+            "it.a2.festa"
+          ]
+        },
+        {
+          "id": "it.a2.ombrello",
+          "order": 3,
+          "titleFr": "Dove hai lasciato l’ombrello?",
+          "situation": "At Luca's bar in Bologna, Chiara retraces her morning to find a missing umbrella. Luca remembers seeing it when he opened the back room and retrieves it.",
+          "speakers": [
+            "Chiara",
+            "Luca"
+          ],
+          "canDo": "Reconstruct a morning to locate a lost item.",
+          "canDoFa": "کارهای صبحم را مرور کنم تا وسیلهٔ گمشده‌ای را پیدا کنم.",
+          "grammarNoteIds": [
+            "participi-passati-irregolari",
+            "passato-prossimo-con-avere"
+          ],
+          "vocabularyField": "Lost property and errands",
+          "reviewOf": [
+            "it.a2.festa",
+            "it.a2.arrivi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u2",
+      "level": "A2",
+      "order": 2,
+      "titleFr": "Ricordi e imprevisti di viaggio",
+      "titleFa": "خاطره‌ها و اتفاق‌های سفر",
+      "lessons": [
+        {
+          "id": "it.a2.vacanze",
+          "order": 1,
+          "titleFr": "Da piccolo andavo al mare",
+          "situation": "Over coffee in Rimini, Rosa and Carlo try to identify the beach in a childhood photo. Carlo recalls the striped cabins beside the pier and Rosa recognises their old bathing club.",
+          "speakers": [
+            "Rosa",
+            "Carlo"
+          ],
+          "canDo": "Describe a place and a childhood habit.",
+          "canDoFa": "جایی را توصیف کنم و از عادت دوران کودکی‌ام بگویم.",
+          "grammarNoteIds": [
+            "imperfetto-indicativo"
+          ],
+          "vocabularyField": "Seaside holidays and childhood",
+          "reviewOf": [
+            "it.a2.arrivi"
+          ]
+        },
+        {
+          "id": "it.a2.coincidenza",
+          "order": 2,
+          "titleFr": "Il treno era pieno",
+          "situation": "At Bologna Centrale, Amina explains to Pietro why she missed the connection to Parma. The first train was crowded and she waited for the next one, so they book a later departure.",
+          "speakers": [
+            "Amina",
+            "Pietro"
+          ],
+          "canDo": "Explain a missed connection using background details and events.",
+          "canDoFa": "با شرح شرایط و اتفاق‌ها توضیح بدهم چرا به قطار بعدی نرسیدم.",
+          "grammarNoteIds": [
+            "passato-prossimo-e-imperfetto",
+            "connettivi-di-causa-conseguenza-e-tempo"
+          ],
+          "vocabularyField": "Connections and delays",
+          "reviewOf": [
+            "it.a2.arrivi",
+            "it.a2.vacanze"
+          ]
+        },
+        {
+          "id": "it.a2.sentiero",
+          "order": 3,
+          "titleFr": "Ci siamo tornati a piedi",
+          "situation": "In Levanto, Beatrice asks Andrea how he and his friends got back to their hotel after a road closure. He explains that they returned on foot along the seafront and she takes the same route.",
+          "speakers": [
+            "Beatrice",
+            "Andrea"
+          ],
+          "canDo": "Describe a return trip without repeating the destination.",
+          "canDoFa": "سفر دوباره به جایی را بدون تکرار نام آن تعریف کنم.",
+          "grammarNoteIds": [
+            "particella-ci",
+            "passato-prossimo-con-essere",
+            "accordo-del-participio-con-essere"
+          ],
+          "vocabularyField": "Seafront walks and detours",
+          "reviewOf": [
+            "it.a2.coincidenza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u3",
+      "level": "A2",
+      "order": 3,
+      "titleFr": "Dal medico e in farmacia",
+      "titleFa": "مطب پزشک و داروخانه",
+      "lessons": [
+        {
+          "id": "it.a2.febbre",
+          "order": 1,
+          "titleFr": "Vorrei parlare con il medico",
+          "situation": "At a family doctor's practice in Modena, Marta has a fever and finds the waiting room full. Giovanni, the receptionist, arranges a phone call with the doctor that afternoon.",
+          "speakers": [
+            "Marta",
+            "Giovanni"
+          ],
+          "canDo": "Describe symptoms and politely request a consultation.",
+          "canDoFa": "علائمم را شرح بدهم و مؤدبانه درخواست مشاوره با پزشک کنم.",
+          "grammarNoteIds": [
+            "condizionale-presente",
+            "pronomi-indiretti"
+          ],
+          "vocabularyField": "Symptoms and primary care",
+          "reviewOf": [
+            "it.a2.ombrello"
+          ]
+        },
+        {
+          "id": "it.a2.ricetta",
+          "order": 2,
+          "titleFr": "La ricetta sul telefono",
+          "situation": "At a pharmacy in Parma, Francesca cannot find her electronic prescription. Davide guides her through the messages on her phone and she finds the code.",
+          "speakers": [
+            "Francesca",
+            "Davide"
+          ],
+          "canDo": "Follow simple instructions to retrieve a prescription.",
+          "canDoFa": "برای پیدا کردن نسخه دستورهای ساده را دنبال کنم.",
+          "grammarNoteIds": [
+            "imperativo-affermativo",
+            "pronomi-diretti"
+          ],
+          "vocabularyField": "Electronic prescriptions and phone menus",
+          "reviewOf": [
+            "it.a2.febbre"
+          ]
+        },
+        {
+          "id": "it.a2.visita",
+          "order": 3,
+          "titleFr": "Non dimenticare la tessera",
+          "situation": "At home in Modena, Leo is rushing to a checkup with Elena. She reminds him to take his health card and to leave his football kit at home.",
+          "speakers": [
+            "Elena",
+            "Leo"
+          ],
+          "canDo": "Give a child positive and negative reminders.",
+          "canDoFa": "به کودک یادآوری کنم چه کاری بکند و از چه کاری پرهیز کند.",
+          "grammarNoteIds": [
+            "imperativo-negativo",
+            "imperativo-con-i-pronomi"
+          ],
+          "vocabularyField": "Health cards and personal belongings",
+          "reviewOf": [
+            "it.a2.ricetta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u4",
+      "level": "A2",
+      "order": 4,
+      "titleFr": "Una giornata di lavoro",
+      "titleFa": "یک روز کاری",
+      "lessons": [
+        {
+          "id": "it.a2.turno",
+          "order": 1,
+          "titleFr": "Sto servendo i clienti",
+          "situation": "At a busy focaccia shop in Genoa, Riccardo needs help with a delivery. Lucia is serving customers, so he unloads the flour first and waits to move the heavy sacks.",
+          "speakers": [
+            "Lucia",
+            "Riccardo"
+          ],
+          "canDo": "Explain what you are doing right now and ask someone to wait.",
+          "canDoFa": "بگویم همین حالا چه کار می‌کنم و از کسی بخواهم صبر کند.",
+          "grammarNoteIds": [
+            "stare-con-il-gerundio",
+            "pronomi-indiretti"
+          ],
+          "vocabularyField": "Shop duties and deliveries",
+          "reviewOf": [
+            "it.a2.febbre"
+          ]
+        },
+        {
+          "id": "it.a2.fatture",
+          "order": 2,
+          "titleFr": "Le hai già mandate?",
+          "situation": "In a Bologna office, Sara sees two invoices in the outgoing folder and worries about sending them twice. Paolo confirms he sent both this morning and moves them to the archive.",
+          "speakers": [
+            "Sara",
+            "Paolo"
+          ],
+          "canDo": "Check which documents have already been sent.",
+          "canDoFa": "بررسی کنم کدام مدارک قبلاً فرستاده شده‌اند.",
+          "grammarNoteIds": [
+            "accordo-del-participio-con-pronomi-diretti",
+            "pronomi-diretti"
+          ],
+          "vocabularyField": "Invoices and filing",
+          "reviewOf": [
+            "it.a2.ombrello",
+            "it.a2.turno"
+          ]
+        },
+        {
+          "id": "it.a2.collega",
+          "order": 3,
+          "titleFr": "Il collega con cui lavoro",
+          "situation": "At a trade fair in Milan, Amina needs the technician who works with Matteo on the lighting. Matteo describes the colleague and points her to the right stand.",
+          "speakers": [
+            "Amina",
+            "Matteo"
+          ],
+          "canDo": "Identify a colleague by their role and working relationships.",
+          "canDoFa": "همکاری را از روی وظیفه و رابطهٔ کاری‌اش معرفی کنم.",
+          "grammarNoteIds": [
+            "relative-con-che",
+            "relative-con-cui"
+          ],
+          "vocabularyField": "Trade fairs and professional roles",
+          "reviewOf": [
+            "it.a2.turno",
+            "it.a2.fatture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u5",
+      "level": "A2",
+      "order": 5,
+      "titleFr": "Una casa in affitto",
+      "titleFa": "خانهٔ اجاره‌ای",
+      "lessons": [
+        {
+          "id": "it.a2.annunci",
+          "order": 1,
+          "titleFr": "Due annunci a confronto",
+          "situation": "At a university café in Parma, Giulia and Pietro compare two rental ads. The cheaper room is farther from campus, so Giulia chooses the one near the library.",
+          "speakers": [
+            "Giulia",
+            "Pietro"
+          ],
+          "canDo": "Compare rent, distance and convenience.",
+          "canDoFa": "اجاره، فاصله و راحتی رفت‌وآمد را مقایسه کنم.",
+          "grammarNoteIds": [
+            "comparativi",
+            "connettivi-di-aggiunta-e-contrasto"
+          ],
+          "vocabularyField": "Rent and neighbourhoods",
+          "reviewOf": [
+            "it.a2.sentiero",
+            "it.a2.collega"
+          ]
+        },
+        {
+          "id": "it.a2.spese",
+          "order": 2,
+          "titleFr": "Quali spese sono comprese?",
+          "situation": "In a flat in Turin, Beatrice finds two different monthly totals on the rental sheet. Giovanni explains which charges the rent covers and she asks for a written breakdown.",
+          "speakers": [
+            "Beatrice",
+            "Giovanni"
+          ],
+          "canDo": "Ask which costs are included in the rent.",
+          "canDoFa": "بپرسم چه هزینه‌هایی در مبلغ اجاره حساب شده‌اند.",
+          "grammarNoteIds": [
+            "relative-con-che",
+            "condizionale-presente"
+          ],
+          "vocabularyField": "Rent, heating and building charges",
+          "reviewOf": [
+            "it.a2.annunci"
+          ]
+        },
+        {
+          "id": "it.a2.trasloco",
+          "order": 3,
+          "titleFr": "Quanti scatoloni ci servono?",
+          "situation": "At a removals shop in Modena, Marta and Andrea count the boxes they already have. They still need six for the kitchen and buy them there.",
+          "speakers": [
+            "Marta",
+            "Andrea"
+          ],
+          "canDo": "State how many items you still need without repeating the noun.",
+          "canDoFa": "بدون تکرار اسم بگویم چند تا از آن وسیله هنوز لازم دارم.",
+          "grammarNoteIds": [
+            "particella-ne",
+            "pronomi-diretti"
+          ],
+          "vocabularyField": "Moving boxes and quantities",
+          "reviewOf": [
+            "it.a2.annunci",
+            "it.a2.spese"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u6",
+      "level": "A2",
+      "order": 6,
+      "titleFr": "Inviti e programmi",
+      "titleFa": "دعوت‌ها و برنامه‌ها",
+      "lessons": [
+        {
+          "id": "it.a2.sagra",
+          "order": 1,
+          "titleFr": "Verrai alla sagra?",
+          "situation": "In a school courtyard in Ferrara, Irene invites Tommaso to the pumpkin festival. He has a match on Saturday but promises to come on Sunday for the cappellacci.",
+          "speakers": [
+            "Irene",
+            "Tommaso"
+          ],
+          "canDo": "Invite someone and say when you will come.",
+          "canDoFa": "کسی را دعوت کنم و بگویم چه وقت خواهم آمد.",
+          "grammarNoteIds": [
+            "futuro-semplice",
+            "connettivi-di-aggiunta-e-contrasto"
+          ],
+          "vocabularyField": "Village festivals and weekend plans",
+          "reviewOf": [
+            "it.a2.coincidenza"
+          ]
+        },
+        {
+          "id": "it.a2.cena",
+          "order": 2,
+          "titleFr": "Glielo dici tu?",
+          "situation": "At a community centre in Ferrara, Francesca asks Rosa and Enzo whether anyone has told the choir director about the dinner. Enzo offers to pass on the invitation and the new address.",
+          "speakers": [
+            "Rosa",
+            "Enzo",
+            "Francesca"
+          ],
+          "canDo": "Agree on who will pass a message to someone.",
+          "canDoFa": "هماهنگ کنم چه کسی پیامی را به دیگری می‌رساند.",
+          "grammarNoteIds": [
+            "pronomi-combinati",
+            "pronomi-indiretti"
+          ],
+          "vocabularyField": "Dinner invitations and messages",
+          "reviewOf": [
+            "it.a2.sagra",
+            "it.a2.turno"
+          ]
+        },
+        {
+          "id": "it.a2.picnic",
+          "order": 3,
+          "titleFr": "Dove faremo il picnic?",
+          "situation": "In Parma's Parco Ducale, Emma and Samuele check the forecast for their class picnic. They expect rain and agree to reserve a covered space at the youth centre.",
+          "speakers": [
+            "Emma",
+            "Samuele"
+          ],
+          "canDo": "Make a prediction and propose an alternative plan.",
+          "canDoFa": "پیش‌بینی کنم و برنامهٔ جایگزینی پیشنهاد بدهم.",
+          "grammarNoteIds": [
+            "futuro-semplice",
+            "condizionale-presente"
+          ],
+          "vocabularyField": "Forecasts and outdoor gatherings",
+          "reviewOf": [
+            "it.a2.sagra",
+            "it.a2.annunci"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u7",
+      "level": "A2",
+      "order": 7,
+      "titleFr": "Sportelli e servizi",
+      "titleFa": "باجه‌ها و خدمات",
+      "lessons": [
+        {
+          "id": "it.a2.anagrafe",
+          "order": 1,
+          "titleFr": "Mi darebbe un modulo?",
+          "situation": "At the anagrafe in Bologna, Sara needs to change her address but has picked up the wrong form. Davide gives her the residence form and shows her where to sign.",
+          "speakers": [
+            "Sara",
+            "Davide"
+          ],
+          "canDo": "Ask a clerk for the right form and clarify where to sign.",
+          "canDoFa": "از متصدی فرم درست را بخواهم و بپرسم کجا باید امضا کنم.",
+          "grammarNoteIds": [
+            "condizionale-presente",
+            "imperativo-affermativo"
+          ],
+          "vocabularyField": "Municipal forms and residence",
+          "reviewOf": [
+            "it.a2.ricetta",
+            "it.a2.spese"
+          ]
+        },
+        {
+          "id": "it.a2.pacco",
+          "order": 2,
+          "titleFr": "Me lo può spedire oggi?",
+          "situation": "At a post office in Parma, Francesca needs to send a parcel before the weekend. Luca checks the collection time and offers a tracked service she can use today.",
+          "speakers": [
+            "Francesca",
+            "Luca"
+          ],
+          "canDo": "Ask a clerk to send an item and confirm the service.",
+          "canDoFa": "از متصدی بخواهم بسته‌ای را بفرستد و نوع خدمات را تأیید کنم.",
+          "grammarNoteIds": [
+            "pronomi-combinati",
+            "condizionale-presente"
+          ],
+          "vocabularyField": "Parcels, tracking and collection",
+          "reviewOf": [
+            "it.a2.anagrafe",
+            "it.a2.cena"
+          ]
+        },
+        {
+          "id": "it.a2.biblioteca",
+          "order": 3,
+          "titleFr": "La biblioteca in cui studio",
+          "situation": "In Parma, Nina and Carlo find the local library closed for repairs. Carlo shows her a branch with a children's room and they go there to borrow books.",
+          "speakers": [
+            "Nina",
+            "Carlo"
+          ],
+          "canDo": "Describe a place by what you do there and suggest another branch.",
+          "canDoFa": "جایی را با کاری که آنجا انجام می‌دهم توصیف کنم و شعبهٔ دیگری پیشنهاد بدهم.",
+          "grammarNoteIds": [
+            "relative-con-cui",
+            "particella-ci"
+          ],
+          "vocabularyField": "Library branches and borrowing",
+          "reviewOf": [
+            "it.a2.sentiero",
+            "it.a2.collega"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u8",
+      "level": "A2",
+      "order": 8,
+      "titleFr": "Scegliere tra più proposte",
+      "titleFa": "انتخاب از میان چند گزینه",
+      "lessons": [
+        {
+          "id": "it.a2.bici",
+          "order": 1,
+          "titleFr": "La bici più leggera",
+          "situation": "At a bicycle shop in Ferrara, Viola struggles to lift a bike over the doorstep. Riccardo shows her the lightest of three models and she chooses it.",
+          "speakers": [
+            "Viola",
+            "Riccardo"
+          ],
+          "canDo": "Compare several products and identify a superlative feature.",
+          "canDoFa": "چند کالا را مقایسه کنم و بگویم مثلاً کدام از همه سبک‌تر است.",
+          "grammarNoteIds": [
+            "superlativi",
+            "comparativi"
+          ],
+          "vocabularyField": "Bicycles, weight and size",
+          "reviewOf": [
+            "it.a2.annunci"
+          ]
+        },
+        {
+          "id": "it.a2.albergo",
+          "order": 2,
+          "titleFr": "Comodo quanto l’altro",
+          "situation": "At a café in Verona, Sofia and Matteo compare two hotels for an opera weekend. Both are equally close to the Arena, but only one has a lift, so they book it.",
+          "speakers": [
+            "Sofia",
+            "Matteo"
+          ],
+          "canDo": "Express equality and contrast two offers.",
+          "canDoFa": "برابری دو گزینه را بیان کنم و تفاوتشان را توضیح بدهم.",
+          "grammarNoteIds": [
+            "comparativi",
+            "connettivi-di-aggiunta-e-contrasto"
+          ],
+          "vocabularyField": "Hotel facilities and location",
+          "reviewOf": [
+            "it.a2.annunci",
+            "it.a2.bici"
+          ]
+        },
+        {
+          "id": "it.a2.pizza",
+          "order": 3,
+          "titleFr": "La pizzeria che preferisci",
+          "situation": "In Naples, Chiara and Marco have time for one pizza before their train. Marco suggests his favourite pizzeria, but its queue is very long, so they share a pizza a portafoglio nearby.",
+          "speakers": [
+            "Chiara",
+            "Marco"
+          ],
+          "canDo": "Describe a favourite place and explain a change of choice.",
+          "canDoFa": "جای مورد علاقه‌ام را توصیف کنم و دلیل تغییر انتخابم را بگویم.",
+          "grammarNoteIds": [
+            "superlativi",
+            "relative-con-che",
+            "connettivi-di-causa-conseguenza-e-tempo"
+          ],
+          "vocabularyField": "Street food and queues",
+          "reviewOf": [
+            "it.a2.albergo",
+            "it.a2.coincidenza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u9",
+      "level": "A2",
+      "order": 9,
+      "titleFr": "Piccoli problemi da risolvere",
+      "titleFa": "حل مشکلات روزمره",
+      "lessons": [
+        {
+          "id": "it.a2.rubinetto",
+          "order": 1,
+          "titleFr": "Perde da stamattina",
+          "situation": "In a rented flat in Turin, Beatrice calls Andrea about a leaking tap. He is finishing another repair and talks her through shutting off the water until he arrives.",
+          "speakers": [
+            "Beatrice",
+            "Andrea"
+          ],
+          "canDo": "Report a fault and follow instructions over the phone.",
+          "canDoFa": "خرابی را گزارش کنم و تلفنی دستورها را دنبال کنم.",
+          "grammarNoteIds": [
+            "stare-con-il-gerundio",
+            "imperativo-con-i-pronomi"
+          ],
+          "vocabularyField": "Plumbing and repairs",
+          "reviewOf": [
+            "it.a2.turno",
+            "it.a2.visita"
+          ]
+        },
+        {
+          "id": "it.a2.scontrino",
+          "order": 2,
+          "titleFr": "Lo scontrino l’ho perso",
+          "situation": "At a stationery shop in Parma, Emma wants to exchange two faulty pens but has lost the receipt. Davide finds the purchase on her loyalty card and replaces both pens.",
+          "speakers": [
+            "Emma",
+            "Davide"
+          ],
+          "canDo": "Explain a problem with a purchase and ask for an exchange.",
+          "canDoFa": "مشکل خریدم را توضیح بدهم و درخواست تعویض کنم.",
+          "grammarNoteIds": [
+            "participi-passati-irregolari",
+            "accordo-del-participio-con-pronomi-diretti"
+          ],
+          "vocabularyField": "Receipts, faults and exchanges",
+          "reviewOf": [
+            "it.a2.fatture",
+            "it.a2.bici"
+          ]
+        },
+        {
+          "id": "it.a2.zaino",
+          "order": 3,
+          "titleFr": "Non lasciarlo sul sedile",
+          "situation": "On a tram in Milan, Filippo has left his backpack on a seat that a passenger needs. Elena asks him to move it and he puts it between his feet.",
+          "speakers": [
+            "Elena",
+            "Filippo"
+          ],
+          "canDo": "Tell someone where to put an object and where to avoid leaving it.",
+          "canDoFa": "به کسی بگویم وسیله‌ای را کجا بگذارد و کجا نگذارد.",
+          "grammarNoteIds": [
+            "imperativo-negativo",
+            "imperativo-con-i-pronomi"
+          ],
+          "vocabularyField": "Public transport and luggage",
+          "reviewOf": [
+            "it.a2.visita",
+            "it.a2.rubinetto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.a2.u10",
+      "level": "A2",
+      "order": 10,
+      "titleFr": "Un fine settimana fuori porta",
+      "titleFa": "آخر هفته بیرون از شهر",
+      "lessons": [
+        {
+          "id": "it.a2.agriturismo",
+          "order": 1,
+          "titleFr": "Ce ne sono ancora due",
+          "situation": "At a farmhouse near Siena, Amina asks Giovanni how many rooms are still free for her group. Only two remain, so Sara asks for an extra bed and Amina reserves both rooms.",
+          "speakers": [
+            "Amina",
+            "Giovanni",
+            "Sara"
+          ],
+          "canDo": "Check availability and reserve a quantity of rooms.",
+          "canDoFa": "تعداد اتاق‌های خالی را بپرسم و چند اتاق رزرو کنم.",
+          "grammarNoteIds": [
+            "particella-ne",
+            "pronomi-combinati"
+          ],
+          "vocabularyField": "Farm stays and reservations",
+          "reviewOf": [
+            "it.a2.trasloco",
+            "it.a2.pacco"
+          ]
+        },
+        {
+          "id": "it.a2.cantina",
+          "order": 2,
+          "titleFr": "La cantina di cui parlavi",
+          "situation": "In Montepulciano, Lucia asks Pietro about the cellar he mentioned on their last trip. He recalls that it used to open only on Sundays and finds a Saturday tour on the new schedule.",
+          "speakers": [
+            "Lucia",
+            "Pietro"
+          ],
+          "canDo": "Recall earlier arrangements and identify a place mentioned before.",
+          "canDoFa": "برنامهٔ قبلی را به یاد بیاورم و جایی را که قبلاً درباره‌اش حرف زده‌ایم مشخص کنم.",
+          "grammarNoteIds": [
+            "relative-con-cui",
+            "imperfetto-indicativo"
+          ],
+          "vocabularyField": "Cellar tours and opening days",
+          "reviewOf": [
+            "it.a2.vacanze",
+            "it.a2.biblioteca"
+          ]
+        },
+        {
+          "id": "it.a2.ritorno",
+          "order": 3,
+          "titleFr": "Come torneremo a casa?",
+          "situation": "At Siena station, Giulia and Marco learn that their evening train has been cancelled. They compare the bus and an overnight stay and decide to take the morning train.",
+          "speakers": [
+            "Giulia",
+            "Marco"
+          ],
+          "canDo": "Explain a travel disruption and agree on a new plan.",
+          "canDoFa": "اختلال در سفر را توضیح بدهم و بر سر برنامهٔ تازه به توافق برسم.",
+          "grammarNoteIds": [
+            "futuro-semplice",
+            "connettivi-di-causa-conseguenza-e-tempo",
+            "condizionale-presente"
+          ],
+          "vocabularyField": "Cancellations and return journeys",
+          "reviewOf": [
+            "it.a2.picnic",
+            "it.a2.albergo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u1",
+      "level": "B1",
+      "order": 1,
+      "titleFr": "Le notizie del quartiere",
+      "titleFa": "خبرهای محله",
+      "lessons": [
+        {
+          "id": "it.b1.giornale",
+          "order": 1,
+          "titleFr": "Che cosa dice il giornale?",
+          "situation": "At a bar in Bologna, Giulia reads a headline about the closure of a bridge. Marco checks the article and explains that the council says pedestrians can still cross.",
+          "speakers": [
+            "Giulia",
+            "Marco"
+          ],
+          "canDo": "Report what a news source says and clarify a headline.",
+          "canDoFa": "گفته‌های یک منبع خبری را نقل کنم و ابهام تیتر را برطرف کنم.",
+          "grammarNoteIds": [
+            "discorso-indiretto-al-presente",
+            "connettivi-per-organizzare-il-discorso"
+          ],
+          "vocabularyField": "Headlines and access restrictions",
+          "reviewOf": []
+        },
+        {
+          "id": "it.b1.ponte",
+          "order": 2,
+          "titleFr": "Il ponte è stato riaperto",
+          "situation": "At a local radio studio in Bologna, Sara and Davide have conflicting reports on the bridge reopening. They check the council bulletin and announce which lane the engineers have cleared.",
+          "speakers": [
+            "Sara",
+            "Davide"
+          ],
+          "canDo": "Report a public works update and identify who carried out the work.",
+          "canDoFa": "تازه‌ترین خبر یک پروژهٔ شهری را بگویم و مجری کار را مشخص کنم.",
+          "grammarNoteIds": [
+            "passivo-con-essere",
+            "discorso-indiretto-al-presente"
+          ],
+          "vocabularyField": "Roadworks and official notices",
+          "reviewOf": [
+            "it.b1.giornale"
+          ]
+        },
+        {
+          "id": "it.b1.avviso",
+          "order": 3,
+          "titleFr": "L’avviso era arrivato tardi",
+          "situation": "At a residents' meeting in Parma, Francesca asks why several neighbours missed a street cleaning notice. Carlo explains that the cleaners had already left by the time the notice arrived, so they ask for earlier warnings.",
+          "speakers": [
+            "Francesca",
+            "Carlo"
+          ],
+          "canDo": "Explain which event had already happened before another.",
+          "canDoFa": "توضیح بدهم کدام رویداد پیش از رویدادی دیگر اتفاق افتاده بود.",
+          "grammarNoteIds": [
+            "trapassato-prossimo",
+            "connettivi-per-organizzare-il-discorso"
+          ],
+          "vocabularyField": "Building notices and timelines",
+          "reviewOf": [
+            "it.b1.giornale",
+            "it.b1.ponte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u2",
+      "level": "B1",
+      "order": 2,
+      "titleFr": "Vivere in città",
+      "titleFa": "زندگی در شهر",
+      "lessons": [
+        {
+          "id": "it.b1.piazza",
+          "order": 1,
+          "titleFr": "Una piazza per tutti",
+          "situation": "At a public consultation in Parma, Amina and Pietro disagree about removing parking from a square. Lucia explains how her shop gets deliveries and they agree to keep a loading bay and reserve the rest for pedestrians.",
+          "speakers": [
+            "Amina",
+            "Pietro",
+            "Lucia"
+          ],
+          "canDo": "Give an opinion about a proposal and qualify your agreement.",
+          "canDoFa": "نظرم را دربارهٔ پیشنهادی بگویم و توضیح بدهم با کدام بخش موافقم.",
+          "grammarNoteIds": [
+            "congiuntivo-presente-regolare",
+            "congiuntivo-di-opinione-e-dubbio"
+          ],
+          "vocabularyField": "Pedestrian areas and parking",
+          "reviewOf": [
+            "it.b1.giornale"
+          ]
+        },
+        {
+          "id": "it.b1.mercato",
+          "order": 2,
+          "titleFr": "Come si fa la spesa qui?",
+          "situation": "At a neighbourhood meeting in Ferrara, Rosa and Enzo discuss how people shop when the morning market closes. They propose an afternoon stall for residents who work late.",
+          "speakers": [
+            "Rosa",
+            "Enzo"
+          ],
+          "canDo": "Describe local habits and propose a change for residents.",
+          "canDoFa": "عادت‌های مردم محل را شرح بدهم و تغییری برای ساکنان پیشنهاد کنم.",
+          "grammarNoteIds": [
+            "si-impersonale",
+            "indefiniti"
+          ],
+          "vocabularyField": "Market hours and local habits",
+          "reviewOf": [
+            "it.b1.piazza"
+          ]
+        },
+        {
+          "id": "it.b1.pista",
+          "order": 3,
+          "titleFr": "Una pista ciclabile sicura",
+          "situation": "Outside their school in Parma, Emma and Samuele disagree about whether the new cycle lane is safe. They mark a blind corner on a map and send it to the council.",
+          "speakers": [
+            "Emma",
+            "Samuele"
+          ],
+          "canDo": "Express doubt and support an assessment with an observation.",
+          "canDoFa": "تردیدم را بیان کنم و با اشاره به مشاهداتم نظر بدهم.",
+          "grammarNoteIds": [
+            "congiuntivo-presente-irregolare",
+            "congiuntivo-di-opinione-e-dubbio"
+          ],
+          "vocabularyField": "Cycling safety and street design",
+          "reviewOf": [
+            "it.b1.piazza",
+            "it.b1.ponte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u3",
+      "level": "B1",
+      "order": 3,
+      "titleFr": "Studio e formazione",
+      "titleFa": "تحصیل و آموزش",
+      "lessons": [
+        {
+          "id": "it.b1.esame",
+          "order": 1,
+          "titleFr": "Prima di iscrivermi all’esame",
+          "situation": "At the University of Parma, Giulia is unsure whether to register for an exam before completing the lab. Pietro checks the course page with her and she books the required lab session first.",
+          "speakers": [
+            "Giulia",
+            "Pietro"
+          ],
+          "canDo": "Explain the order and purpose of steps in a study plan.",
+          "canDoFa": "ترتیب و هدف مراحل یک برنامهٔ درسی را توضیح بدهم.",
+          "grammarNoteIds": [
+            "infinito-con-preposizioni",
+            "connettivi-per-organizzare-il-discorso"
+          ],
+          "vocabularyField": "Exam registration and coursework",
+          "reviewOf": [
+            "it.b1.giornale",
+            "it.b1.avviso"
+          ]
+        },
+        {
+          "id": "it.b1.appunti",
+          "order": 2,
+          "titleFr": "Studiando insieme",
+          "situation": "At a library in Ferrara, Irene and Tommaso keep missing details in their history notes. By quizzing each other they find the gaps and divide up the chapters.",
+          "speakers": [
+            "Irene",
+            "Tommaso"
+          ],
+          "canDo": "Explain how a study method helps solve a problem.",
+          "canDoFa": "توضیح بدهم یک روش مطالعه چطور به حل مشکلی کمک می‌کند.",
+          "grammarNoteIds": [
+            "gerundio-semplice",
+            "indefiniti"
+          ],
+          "vocabularyField": "Revision methods and notes",
+          "reviewOf": [
+            "it.b1.esame"
+          ]
+        },
+        {
+          "id": "it.b1.borsa",
+          "order": 3,
+          "titleFr": "Chi può chiedere la borsa?",
+          "situation": "At a student services desk in Bologna, Amina finds two scholarship calls with different eligibility rules. Paolo shows her which one covers first-year students and she starts that application.",
+          "speakers": [
+            "Amina",
+            "Paolo"
+          ],
+          "canDo": "Identify eligible applicants and refer precisely to a notice.",
+          "canDoFa": "مشخص کنم چه کسانی واجد شرایط‌اند و دقیق به اطلاعیه‌ای ارجاع بدهم.",
+          "grammarNoteIds": [
+            "relativi-il-quale-e-chi",
+            "si-passivante"
+          ],
+          "vocabularyField": "Scholarships and eligibility",
+          "reviewOf": [
+            "it.b1.esame",
+            "it.b1.mercato"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u4",
+      "level": "B1",
+      "order": 4,
+      "titleFr": "Il colloquio di lavoro",
+      "titleFa": "مصاحبهٔ شغلی",
+      "lessons": [
+        {
+          "id": "it.b1.esperienza",
+          "order": 1,
+          "titleFr": "Come se l’è cavata?",
+          "situation": "At a hotel interview in Verona, Riccardo asks Chiara how she handled a booking error in her previous job. She explains how she found another room and kept the guests informed.",
+          "speakers": [
+            "Chiara",
+            "Riccardo"
+          ],
+          "canDo": "Describe how you handled a difficult situation at work.",
+          "canDoFa": "شرح بدهم در محل کار چطور از پس موقعیتی دشوار برآمدم.",
+          "grammarNoteIds": [
+            "verbi-pronominali",
+            "trapassato-prossimo"
+          ],
+          "vocabularyField": "Hospitality experience and problem solving",
+          "reviewOf": [
+            "it.b1.avviso",
+            "it.b1.appunti"
+          ]
+        },
+        {
+          "id": "it.b1.orari",
+          "order": 2,
+          "titleFr": "Se il turno finisce tardi",
+          "situation": "At an interview in Bologna, Sara worries about catching the last bus after a late shift. Giovanni offers a trial rota and they agree on what to do if the shift runs over.",
+          "speakers": [
+            "Sara",
+            "Giovanni"
+          ],
+          "canDo": "Discuss a realistic contingency and a possible adjustment.",
+          "canDoFa": "دربارهٔ اتفاقی محتمل و تغییر احتمالی برنامه صحبت کنم.",
+          "grammarNoteIds": [
+            "periodo-ipotetico-realta-e-possibilita",
+            "infinito-con-preposizioni"
+          ],
+          "vocabularyField": "Shift patterns and commuting",
+          "reviewOf": [
+            "it.b1.esperienza",
+            "it.b1.esame"
+          ]
+        },
+        {
+          "id": "it.b1.referenze",
+          "order": 3,
+          "titleFr": "Me le mandi entro venerdì",
+          "situation": "At a design studio in Modena, Marta needs references before she can offer Riccardo a job. She asks him formally to send them by Friday and he confirms the address.",
+          "speakers": [
+            "Marta",
+            "Riccardo"
+          ],
+          "canDo": "Make a formal request for documents and confirm a deadline.",
+          "canDoFa": "رسمی درخواست مدارک کنم و مهلت تحویل را تأیید کنم.",
+          "grammarNoteIds": [
+            "imperativo-formale-e-pronomi-combinati",
+            "relativi-il-quale-e-chi"
+          ],
+          "vocabularyField": "References and recruitment deadlines",
+          "reviewOf": [
+            "it.b1.borsa",
+            "it.b1.orari"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u5",
+      "level": "B1",
+      "order": 5,
+      "titleFr": "Ambiente e consumi",
+      "titleFa": "محیط زیست و مصرف",
+      "lessons": [
+        {
+          "id": "it.b1.rifiuti",
+          "order": 1,
+          "titleFr": "Dove si buttano le vaschette?",
+          "situation": "At a recycling station in Bologna, Lucia finds conflicting symbols on a takeaway tray. Matteo checks the local sorting guide with her and they find the right bin for each part.",
+          "speakers": [
+            "Lucia",
+            "Matteo"
+          ],
+          "canDo": "Explain how different materials are sorted locally.",
+          "canDoFa": "توضیح بدهم در محل زندگی‌ام مواد مختلف را چطور تفکیک می‌کنند.",
+          "grammarNoteIds": [
+            "si-passivante",
+            "si-impersonale"
+          ],
+          "vocabularyField": "Packaging and waste sorting",
+          "reviewOf": [
+            "it.b1.mercato",
+            "it.b1.borsa"
+          ]
+        },
+        {
+          "id": "it.b1.acqua",
+          "order": 2,
+          "titleFr": "Perché l’acqua non evapori",
+          "situation": "At a community garden in Ferrara, Rosa and Carlo find the beds drying out despite daily watering. They agree to cover the soil with straw so that less water evaporates.",
+          "speakers": [
+            "Rosa",
+            "Carlo"
+          ],
+          "canDo": "Propose a practical change and explain its intended benefit.",
+          "canDoFa": "تغییری عملی پیشنهاد کنم و فایدهٔ مورد نظرش را توضیح بدهم.",
+          "grammarNoteIds": [
+            "congiunzioni-con-congiuntivo",
+            "congiuntivo-presente-regolare"
+          ],
+          "vocabularyField": "Community gardens and water conservation",
+          "reviewOf": [
+            "it.b1.rifiuti",
+            "it.b1.appunti"
+          ]
+        },
+        {
+          "id": "it.b1.riparare",
+          "order": 3,
+          "titleFr": "Vale la pena ripararla?",
+          "situation": "At a repair café in Turin, Beatrice is ready to throw away a lamp with a broken switch. Davide explains why he cares about repairing it and she agrees to try a new switch.",
+          "speakers": [
+            "Beatrice",
+            "Davide"
+          ],
+          "canDo": "Discuss whether a repair is worthwhile and explain why it matters to you.",
+          "canDoFa": "دربارهٔ ارزش تعمیر وسیله‌ای حرف بزنم و بگویم چرا برایم مهم است.",
+          "grammarNoteIds": [
+            "usi-avanzati-di-ci-e-ne",
+            "congiuntivo-di-opinione-e-dubbio"
+          ],
+          "vocabularyField": "Repair, reuse and household appliances",
+          "reviewOf": [
+            "it.b1.piazza",
+            "it.b1.rifiuti"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u6",
+      "level": "B1",
+      "order": 6,
+      "titleFr": "Reclami e soluzioni",
+      "titleFa": "شکایت و راه‌حل",
+      "lessons": [
+        {
+          "id": "it.b1.bolletta",
+          "order": 1,
+          "titleFr": "Credo che ci sia un errore",
+          "situation": "At an energy service desk in Parma, Francesca suspects that her bill uses the wrong meter reading. Luca checks the photograph she brought and opens a correction request.",
+          "speakers": [
+            "Francesca",
+            "Luca"
+          ],
+          "canDo": "Question a bill politely and support your claim with evidence.",
+          "canDoFa": "مؤدبانه به صورتحساب اعتراض کنم و برای ادعایم مدرک ارائه بدهم.",
+          "grammarNoteIds": [
+            "congiuntivo-di-opinione-e-dubbio",
+            "congiuntivo-presente-irregolare",
+            "imperativo-formale-e-pronomi-combinati"
+          ],
+          "vocabularyField": "Utility bills and meter readings",
+          "reviewOf": [
+            "it.b1.referenze",
+            "it.b1.pista"
+          ]
+        },
+        {
+          "id": "it.b1.consegna",
+          "order": 2,
+          "titleFr": "Dubito che sia arrivato",
+          "situation": "At a delivery depot in Modena, Elena doubts that her parcel reached her building despite the tracking update. Riccardo checks the delivery record and finds it at the next entrance.",
+          "speakers": [
+            "Elena",
+            "Riccardo"
+          ],
+          "canDo": "Express doubt about a completed delivery and request a check.",
+          "canDoFa": "دربارهٔ تحویل بسته ابراز تردید کنم و درخواست بررسی بدهم.",
+          "grammarNoteIds": [
+            "congiuntivo-passato",
+            "congiuntivo-di-opinione-e-dubbio"
+          ],
+          "vocabularyField": "Tracking records and delivery disputes",
+          "reviewOf": [
+            "it.b1.bolletta",
+            "it.b1.avviso"
+          ]
+        },
+        {
+          "id": "it.b1.rimborso",
+          "order": 3,
+          "titleFr": "Avrei preferito un rimborso",
+          "situation": "At a theatre box office in Verona, Sofia receives a voucher for a cancelled show but would have preferred a refund. Giovanni explains the options and she exchanges the voucher for a seat next month.",
+          "speakers": [
+            "Sofia",
+            "Giovanni"
+          ],
+          "canDo": "Express disappointment about a past decision and negotiate a solution.",
+          "canDoFa": "از تصمیمی در گذشته ابراز نارضایتی کنم و برای رسیدن به راه‌حل گفت‌وگو کنم.",
+          "grammarNoteIds": [
+            "condizionale-passato",
+            "connettivi-per-organizzare-il-discorso"
+          ],
+          "vocabularyField": "Cancellations, vouchers and refunds",
+          "reviewOf": [
+            "it.b1.consegna",
+            "it.b1.bolletta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u7",
+      "level": "B1",
+      "order": 7,
+      "titleFr": "Rapporti e malintesi",
+      "titleFa": "رابطه‌ها و سوءتفاهم‌ها",
+      "lessons": [
+        {
+          "id": "it.b1.prove",
+          "order": 1,
+          "titleFr": "Pensavo che non si sentisse",
+          "situation": "In their Modena flat, Marta wants to discuss late rehearsals with Andrea, who thought the sound was confined to his room. They agree on headphones after dinner.",
+          "speakers": [
+            "Marta",
+            "Andrea"
+          ],
+          "canDo": "Describe a past expectation and ask for a change at home.",
+          "canDoFa": "انتظار قبلی‌ام را شرح بدهم و در خانه درخواست تغییری کنم.",
+          "grammarNoteIds": [
+            "congiuntivo-imperfetto",
+            "congiuntivo-di-volonta-ed-emozione"
+          ],
+          "vocabularyField": "Shared housing and noise",
+          "reviewOf": [
+            "it.b1.riparare",
+            "it.b1.rimborso"
+          ]
+        },
+        {
+          "id": "it.b1.segreto",
+          "order": 2,
+          "titleFr": "Mi dispiace che tu l’abbia saputo così",
+          "situation": "Outside school in Ferrara, Tommaso is hurt that he heard about Irene's move from a group chat. Irene explains her regret and they agree to meet before she leaves.",
+          "speakers": [
+            "Irene",
+            "Tommaso"
+          ],
+          "canDo": "Respond to a friend's feelings about something that has happened.",
+          "canDoFa": "به احساس دوستی دربارهٔ اتفاقی که افتاده واکنش نشان بدهم.",
+          "grammarNoteIds": [
+            "congiuntivo-di-volonta-ed-emozione",
+            "congiuntivo-passato"
+          ],
+          "vocabularyField": "Friendship, trust and apologies",
+          "reviewOf": [
+            "it.b1.consegna",
+            "it.b1.prove"
+          ]
+        },
+        {
+          "id": "it.b1.pranzo",
+          "order": 3,
+          "titleFr": "Un pranzetto in famiglia",
+          "situation": "At home in Parma, Nina hears Carlo call their Sunday meal a pranzetto and thinks he means a snack. He explains the affectionate wording and they plan a full lunch for her cousins.",
+          "speakers": [
+            "Nina",
+            "Carlo"
+          ],
+          "canDo": "Recognise affectionate word forms and clarify an invitation.",
+          "canDoFa": "صورت‌های محبت‌آمیز واژه‌ها را تشخیص بدهم و دربارهٔ دعوت رفع ابهام کنم.",
+          "grammarNoteIds": [
+            "nomi-alterati",
+            "discorso-indiretto-al-presente"
+          ],
+          "vocabularyField": "Family meals and affectionate expressions",
+          "reviewOf": [
+            "it.b1.segreto",
+            "it.b1.giornale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u8",
+      "level": "B1",
+      "order": 8,
+      "titleFr": "Media e informazione",
+      "titleFa": "رسانه‌ها و اطلاع‌رسانی",
+      "lessons": [
+        {
+          "id": "it.b1.video",
+          "order": 1,
+          "titleFr": "Prima di condividere il video",
+          "situation": "In a school media club in Parma, Emma notices that a clip about a flooded underpass lacks a date. Samuele finds the original post from last year and they decide to add context before sharing it.",
+          "speakers": [
+            "Emma",
+            "Samuele"
+          ],
+          "canDo": "Check the date and source of a video before sharing it.",
+          "canDoFa": "پیش از بازنشر ویدئو تاریخ و منبعش را بررسی کنم.",
+          "grammarNoteIds": [
+            "infinito-con-preposizioni",
+            "trapassato-prossimo"
+          ],
+          "vocabularyField": "Social media and source checking",
+          "reviewOf": [
+            "it.b1.avviso",
+            "it.b1.segreto"
+          ]
+        },
+        {
+          "id": "it.b1.radio",
+          "order": 2,
+          "titleFr": "Che cosa sarà successo?",
+          "situation": "At a Bologna radio station, Sara and Davide lose contact with a reporter during a live broadcast. They consider whether his battery has died and play a recorded interview while they check.",
+          "speakers": [
+            "Sara",
+            "Davide"
+          ],
+          "canDo": "Offer a tentative explanation for a past event.",
+          "canDoFa": "برای رویدادی در گذشته توضیحی احتمالی مطرح کنم.",
+          "grammarNoteIds": [
+            "futuro-anteriore",
+            "congiuntivo-di-opinione-e-dubbio"
+          ],
+          "vocabularyField": "Live radio and technical interruptions",
+          "reviewOf": [
+            "it.b1.ponte",
+            "it.b1.video"
+          ]
+        },
+        {
+          "id": "it.b1.podcast",
+          "order": 3,
+          "titleFr": "Chi ascolta fino alla fine?",
+          "situation": "At a library recording room in Bologna, Amina and Marco notice that listeners drop out before the interviews in their podcast. They decide to shorten the introduction and put a listener question first.",
+          "speakers": [
+            "Amina",
+            "Marco"
+          ],
+          "canDo": "Summarise audience feedback and justify an editorial choice.",
+          "canDoFa": "بازخورد شنوندگان را خلاصه کنم و دلیل تصمیمی دربارهٔ محتوا را بگویم.",
+          "grammarNoteIds": [
+            "relativi-il-quale-e-chi",
+            "connettivi-per-organizzare-il-discorso",
+            "discorso-indiretto-al-presente"
+          ],
+          "vocabularyField": "Podcasts and audience feedback",
+          "reviewOf": [
+            "it.b1.radio",
+            "it.b1.borsa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u9",
+      "level": "B1",
+      "order": 9,
+      "titleFr": "Tradizioni e spettacoli",
+      "titleFa": "سنت‌ها و نمایش‌ها",
+      "lessons": [
+        {
+          "id": "it.b1.palio",
+          "order": 1,
+          "titleFr": "Come si corre il Palio?",
+          "situation": "In Siena's Piazza del Campo, Beatrice thinks each rider represents a town. Pietro explains how the contrade are represented and they identify the neighbourhood flag above their street.",
+          "speakers": [
+            "Beatrice",
+            "Pietro"
+          ],
+          "canDo": "Explain how a local tradition works and correct a misunderstanding.",
+          "canDoFa": "چگونگی برگزاری سنتی محلی را توضیح بدهم و سوءتفاهمی را برطرف کنم.",
+          "grammarNoteIds": [
+            "si-impersonale",
+            "passivo-con-essere"
+          ],
+          "vocabularyField": "The Palio and neighbourhood identities",
+          "reviewOf": [
+            "it.b1.rifiuti",
+            "it.b1.ponte"
+          ]
+        },
+        {
+          "id": "it.b1.opera",
+          "order": 2,
+          "titleFr": "Benché capisca l’italiano…",
+          "situation": "At the Arena di Verona, Chiara worries that Matteo will struggle to follow the opera's plot. Although he understands Italian, he finds sung dialogue difficult and they read the synopsis together.",
+          "speakers": [
+            "Chiara",
+            "Matteo"
+          ],
+          "canDo": "Acknowledge a difficulty despite a favourable condition.",
+          "canDoFa": "با وجود شرایط مساعد، دشواری‌ای را بیان کنم.",
+          "grammarNoteIds": [
+            "congiunzioni-con-congiuntivo",
+            "congiuntivo-presente-irregolare"
+          ],
+          "vocabularyField": "Opera, plot and sung dialogue",
+          "reviewOf": [
+            "it.b1.acqua",
+            "it.b1.palio"
+          ]
+        },
+        {
+          "id": "it.b1.bottega",
+          "order": 3,
+          "titleFr": "Una bottega o una botteguccia?",
+          "situation": "In a ceramics workshop in Faenza, Lucia shows Enzo a draft exhibition label that makes his family shop sound shabby. They replace the dismissive term with the name of the craft.",
+          "speakers": [
+            "Lucia",
+            "Enzo"
+          ],
+          "canDo": "Explain how a word ending can change the tone of a description.",
+          "canDoFa": "توضیح بدهم پسوند یک واژه چطور لحن توصیف را تغییر می‌دهد.",
+          "grammarNoteIds": [
+            "nomi-alterati",
+            "congiuntivo-di-opinione-e-dubbio"
+          ],
+          "vocabularyField": "Ceramics, workshops and evaluative language",
+          "reviewOf": [
+            "it.b1.pranzo",
+            "it.b1.podcast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it.b1.u10",
+      "level": "B1",
+      "order": 10,
+      "titleFr": "Progetti per il futuro",
+      "titleFa": "برنامه‌های آینده",
+      "lessons": [
+        {
+          "id": "it.b1.tirocinio",
+          "order": 1,
+          "titleFr": "Se trovassi un tirocinio a Milano",
+          "situation": "At a university careers fair in Parma, Giulia considers a possible internship in Milan but worries about rent. Marco helps her weigh commuting against sharing a room and she applies for the placement.",
+          "speakers": [
+            "Giulia",
+            "Marco"
+          ],
+          "canDo": "Discuss a hypothetical opportunity and weigh its consequences.",
+          "canDoFa": "دربارهٔ فرصتی فرضی حرف بزنم و پیامدهایش را بسنجم.",
+          "grammarNoteIds": [
+            "periodo-ipotetico-realta-e-possibilita",
+            "congiuntivo-imperfetto"
+          ],
+          "vocabularyField": "Internships and relocation",
+          "reviewOf": [
+            "it.b1.orari",
+            "it.b1.prove"
+          ]
+        },
+        {
+          "id": "it.b1.mostra",
+          "order": 2,
+          "titleFr": "Quando avremo finito l’allestimento",
+          "situation": "At a gallery in Modena, Francesca and Andrea need to schedule a preview while Marta is still installing the exhibition. Marta gives them a completion date and they agree to invite the press once the last photographs have been hung.",
+          "speakers": [
+            "Francesca",
+            "Andrea",
+            "Marta"
+          ],
+          "canDo": "Plan an event that depends on the completion of another task.",
+          "canDoFa": "برای رویدادی برنامه‌ریزی کنم که به پایان کار دیگری بستگی دارد.",
+          "grammarNoteIds": [
+            "futuro-anteriore",
+            "congiunzioni-con-congiuntivo"
+          ],
+          "vocabularyField": "Exhibition setup and press previews",
+          "reviewOf": [
+            "it.b1.radio",
+            "it.b1.acqua"
+          ]
+        },
+        {
+          "id": "it.b1.progetto",
+          "order": 3,
+          "titleFr": "Ce la faremo entro settembre?",
+          "situation": "At a community centre in Bologna, Amina, Pietro and Giulia want to start a language exchange by September but lack enough volunteers. They agree to begin with one weekly group and share the coordination work.",
+          "speakers": [
+            "Amina",
+            "Pietro",
+            "Giulia"
+          ],
+          "canDo": "Assess whether a group can meet a goal and agree on responsibilities.",
+          "canDoFa": "بررسی کنم آیا گروه به هدفش می‌رسد و بر سر تقسیم مسئولیت‌ها توافق کنم.",
+          "grammarNoteIds": [
+            "verbi-pronominali",
+            "usi-avanzati-di-ci-e-ne",
+            "connettivi-per-organizzare-il-discorso"
+          ],
+          "vocabularyField": "Volunteering and project milestones",
+          "reviewOf": [
+            "it.b1.tirocinio",
+            "it.b1.podcast"
+          ]
+        }
+      ]
+    }
+  ]
+}

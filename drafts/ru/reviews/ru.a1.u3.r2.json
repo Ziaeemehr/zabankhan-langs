@@ -1,0 +1,146 @@
+{
+ "unit": "ru.a1.u3",
+ "round": 2,
+ "findings": [
+  {
+   "id": "ru.a1.u3",
+   "severity": "major",
+   "problem": "The requested image marker differs from the expanded paths required by the standalone checker.",
+   "fix": "Used the requested marker on t5 in each lesson. The authoring script expands these markers before validation.",
+   "open": true
+  },
+  {
+   "id": "ru.a1.photo",
+   "severity": "major",
+   "problem": "The objective and study goal both asked about a relationship to a friend, while the curriculum specifies a relationship to the speaker.",
+   "fix": "Aligned the objective and first study goal with the curriculum.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.photo.q2",
+   "severity": "minor",
+   "problem": "Lena asks about a possibility. The prompts treated her guess as a settled belief.",
+   "fix": "Asked who the boy might be in both languages.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.photo.q3",
+   "severity": "minor",
+   "problem": "The question could refer to anyone in the photograph.",
+   "fix": "Specified the boy in both prompts.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.photo.q4",
+   "severity": "minor",
+   "problem": "The feedback inferred that Lena’s father owned no glasses from the fact that he did not yet wear them.",
+   "fix": "Limited the explanation to what Boris says.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.photo",
+   "severity": "minor",
+   "problem": "Lena asks about the glasses, but the audio does not establish that she is searching the photo.",
+   "fix": "Asked what Lena asks about and used the prepositional case in all three answers.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.u3.review.application",
+   "severity": "major",
+   "problem": "The prompt predicted Lena’s next words, which are a question about glasses.",
+   "fix": "Asked how Lena could introduce the boy using the correct possessive.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.twins",
+   "severity": "minor",
+   "problem": "The objective and study goal focused on describing clothes alone.",
+   "fix": "Made the people in the photo the subject of the description, as in the curriculum.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.twins.t2",
+   "severity": "minor",
+   "problem": "The Persian wording for the names on the cards was awkward.",
+   "fix": "Made the written names explicit in spoken Persian.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.twins.t5",
+   "severity": "minor",
+   "problem": "The Persian comparison could refer to the twins themselves.",
+   "fix": "Made the hats the subject of the comparison.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.twins.t8",
+   "severity": "minor",
+   "problem": "Counting the names sounded stilted when Sonya had just finished labelling the picture.",
+   "fix": "Used a natural reading of the caption and updated the question stimulus and translation.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.twins.q4",
+   "severity": "minor",
+   "problem": "The formal Persian prompt used a shortened singular verb with plural names.",
+   "fix": "Used the full plural verb.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.twins.q3",
+   "severity": "minor",
+   "problem": "The distractor explanations left the colour contrast or the meaning of the Russian adjective implicit.",
+   "fix": "Explained the hat and jacket contrast and translated the colour word.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.pets.q1",
+   "severity": "major",
+   "problem": "Only a cat implied that the grandmother has no other pets, which the exchange does not establish.",
+   "fix": "Restricted all three answers to the cat and dog discussed.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.pets.q2",
+   "severity": "minor",
+   "problem": "The Persian possessive could imply that the card already belonged to the grandmother.",
+   "fix": "Made her the intended recipient.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.pets.q4",
+   "severity": "major",
+   "problem": "The greeting establishes the occasion but does not establish that the birthday is today.",
+   "fix": "Removed the assumption about the date in both prompts.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.pets.q5",
+   "severity": "minor",
+   "problem": "The Russian word in the Persian objective lacked quotation marks.",
+   "fix": "Marked the Russian word as a quoted form.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.photo",
+   "severity": "minor",
+   "problem": "The Persian production task specified a boy, but the Russian prompt left the subject of the photo unspecified.",
+   "fix": "Specified a photo of a boy in the Russian prompt.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.twins",
+   "severity": "minor",
+   "problem": "The listening question asked how Petya recognized the twins. He points them out before commenting on their hats.",
+   "fix": "Asked for the colour heard in the selected turns, with three colour options.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.pets.q5",
+   "severity": "major",
+   "problem": "In casual speech the nominative distractor could be read as a separate contrast with an implied pause before the final negative.",
+   "fix": "Used an instrumental distractor and explained why the genitive is required.",
+   "open": false
+  }
+ ]
+}

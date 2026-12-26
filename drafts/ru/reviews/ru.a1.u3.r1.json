@@ -1,0 +1,97 @@
+{
+  "unit": "ru.a1.u3",
+  "round": 1,
+  "findings": [
+    {
+      "id": "ru.a1.photo.t5",
+      "severity": "major",
+      "problem": "The requested image value conflicts with the full WebP path required by the checker at t5 in photo, twins and pets.",
+      "fix": "Used the requested string 2 at t5 in all three lessons. The checker still requires a different format.",
+      "open": true
+    },
+    {
+      "id": "ru.a1.photo",
+      "severity": "major",
+      "problem": "The first study goal only asked for identification, and the production prompt used an indirect question with ли.",
+      "fix": "Made the family relationship explicit and used a direct question for the role play.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.photo.q4",
+      "severity": "minor",
+      "problem": "The feedback for taking off the glasses only mentioned a habit.",
+      "fix": "Explained why the father had no glasses to take off.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.photo.q5",
+      "severity": "minor",
+      "problem": "The Persian term for neuter was misspelled.",
+      "fix": "Used خنثی, as in the published pack.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.u3.review.application",
+      "severity": "major",
+      "problem": "The prompt allowed a broad range of statements. The feedback used an ambiguous Persian pronoun and assumed the reader knew Boris was the grandfather.",
+      "fix": "Asked for the relationship and grounded both explanations in the quoted exchange.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.twins",
+      "severity": "minor",
+      "problem": "The Persian dialogue added a claim of recognition, used awkward phrasing for matching hats and omitted the count of names.",
+      "fix": "Adjusted t4–t6 and t8 to match the children’s speech and the details of the photo.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.twins.t4",
+      "severity": "minor",
+      "problem": "The usage note gave a singular Persian expression for a pattern also used with plural nouns.",
+      "fix": "Illustrated the expression with the twins and their plural Persian translation.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.twins.q1",
+      "severity": "minor",
+      "problem": "The Persian label for the name cards sounded unnatural.",
+      "fix": "Described the cards in the same terms as the vocabulary entry.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.twins.q4",
+      "severity": "minor",
+      "problem": "The feedback used a singular name for two people and did not clearly explain why the speakers’ names were wrong.",
+      "fix": "Used the plural and named both girls in the feedback.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.pets",
+      "severity": "minor",
+      "problem": "The Persian added a claim about making the card and made the compliment sound like a remark about whether Barsik was alive.",
+      "fix": "Kept the drawing on the card and rendered the compliment as praise for the likeness.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.pets.q5",
+      "severity": "major",
+      "problem": "The tip and feedback implied that the noun must follow нет, although the gap puts it before нет.",
+      "fix": "Explained both positions and illustrated the dialogue order.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.pets.q2",
+      "severity": "major",
+      "problem": "The correct option and feedback described drawing a card, while Misha says he is drawing a cat on it.",
+      "fix": "Specified the cat and the card in both languages.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.pets.q4",
+      "severity": "minor",
+      "problem": "The Persian question used an awkward construction for the occasion.",
+      "fix": "Asked what Grandma is celebrating.",
+      "open": false
+    }
+  ]
+}

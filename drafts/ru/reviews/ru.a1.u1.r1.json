@@ -1,0 +1,90 @@
+{
+ "unit": "ru.a1.u1",
+ "round": 1,
+ "findings": [
+  {
+   "id": "ru.a1.greeting",
+   "severity": "minor",
+   "problem": "The objective omitted the place of origin and the study task left out the new classmate.",
+   "fix": "Included the place of origin in the objective and specified a polite greeting to a new classmate in the study task.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.greeting.q3",
+   "severity": "minor",
+   "problem": "The Moscow feedback refers to a question outside the excerpt and does not explain where Andrei is from.",
+   "fix": "Used Andrei’s own answer about Samara.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.greeting.q5",
+   "severity": "minor",
+   "problem": "The last two keyed answers in the lesson both occupied the first position.",
+   "fix": "Moved the correct gap option to b and moved its distractor feedback with the wrong option.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.cafe.q5",
+   "severity": "minor",
+   "problem": "The last two keyed answers in the lesson both occupied the second position.",
+   "fix": "Moved the correct gap option to c and kept the feedback with the corresponding distractors.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.cafe",
+   "severity": "minor",
+   "problem": "The price question lacked question marks in both vocabulary fields. The Persian explanation of the eat-in question read as a statement.",
+   "fix": "Restored the question marks and used the polite Persian question from the dialogue.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.cafe",
+   "severity": "minor",
+   "problem": "The Russian task and checklist asked for a pie and a price, while the Persian prompt and sample specified a slice and the total. The bare checklist phrase Скажите пожалуйста was ambiguous.",
+   "fix": "Specified a slice and the amount due. Quoted the word пожалуйста where the checklist asks learners to say it.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.cafe.q3",
+   "severity": "minor",
+   "problem": "The excerpt identifies the location only as here. It does not mention the café or the pie, and the Persian prompt used an ambiguous word for pie.",
+   "fix": "Asked where Katya will eat and used her exact answer, Здесь.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.cafe.q4",
+   "severity": "minor",
+   "problem": "The dialogue states the amount due without showing a payment.",
+   "fix": "Asked for the cost of the order in both languages.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.cafe.q5",
+   "severity": "minor",
+   "problem": "The Persian explanation of the dative distractor used an awkward expression for the ending and introduced a fragment.",
+   "fix": "Used the full adjective forms with their matching nouns.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.name",
+   "severity": "minor",
+   "problem": "The usage note assigned the phrase to someone asking another person to spell a name. Olga uses it to offer to spell her own name.",
+   "fix": "Explained the phrase from Olga’s perspective.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.name",
+   "severity": "minor",
+   "problem": "The Russian objective and production task left the alphabet unspecified, although the curriculum and Persian prompt require Cyrillic.",
+   "fix": "Specified the Russian alphabet in the objective, study goal and production prompt.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.name.q5",
+   "severity": "minor",
+   "problem": "The distractor explanations presented the gender forms without limiting them to the nominative.",
+   "fix": "Specified the nominative in both explanations and gave the complete correct phrase.",
+   "open": false
+  }
+ ]
+}

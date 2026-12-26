@@ -1,0 +1,97 @@
+{
+  "unit": "ru.a1.u2",
+  "round": 1,
+  "findings": [
+    {
+      "id": "ru.a1.directions",
+      "severity": "minor",
+      "problem": "The study goals were generic and the examples omitted the question word куда. The checklist ran the quoted word into the instruction.",
+      "fix": "Named the metro, illustrated куда with a turn and marked the opening word as direct speech.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.directions.q1",
+      "severity": "minor",
+      "problem": "The question assumed Maria intended to walk to the place she asked about.",
+      "fix": "Asked what she asks about and adjusted the options to match.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.directions.q4",
+      "severity": "minor",
+      "problem": "The excerpt gave the walking time without identifying the destination.",
+      "fix": "Included the opening turn to identify the metro.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.morning",
+      "severity": "minor",
+      "problem": "The Persian explanation of the seventh hour was awkward and unclear.",
+      "fix": "Explained the half hour by counting from six to seven.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.morning.q3",
+      "severity": "minor",
+      "problem": "The Persian feedback used an unexplained transliteration of каша and described the banana as Anna’s whole breakfast.",
+      "fix": "Contrasted the foods Anna and Ivan eat.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.morning.q4",
+      "severity": "minor",
+      "problem": "The feedback claimed Ivan never takes the metro.",
+      "fix": "Reported his stated way of getting to work.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.exit",
+      "severity": "minor",
+      "problem": "The objective omitted the distinction between signs. Two glosses shifted register and the usage note implied uniform signage across Moscow.",
+      "fix": "Specified the two signs, matched the spoken Persian and explained the labels when present.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.exit.q1",
+      "severity": "minor",
+      "problem": "The excerpt did not identify a first door or establish what Katya believed.",
+      "fix": "Asked what the sign says here and described Katya’s question.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.exit.q2",
+      "severity": "minor",
+      "problem": "The Persian feedback ran the inscription and its translation together.",
+      "fix": "Separated the inscription from its gloss.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.exit.q3",
+      "severity": "major",
+      "problem": "The excerpt omitted the sign and the distractor relied on an unseen gesture.",
+      "fix": "Included the turn naming the sign and tied the feedback to Nikita’s words.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.exit.q5",
+      "severity": "minor",
+      "problem": "The Persian gloss was abrupt and the explanation of два lacked a case restriction.",
+      "fix": "Used the conversational gloss and limited the gender rule to this construction.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.u2.review.application",
+      "severity": "minor",
+      "problem": "The route excerpt did not name the destination.",
+      "fix": "Added Maria’s opening question about the metro.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.u2.assessment.application",
+      "severity": "minor",
+      "problem": "The excerpt skipped Anna’s answer to А ты? and the evidence supported only the time.",
+      "fix": "Included Anna’s reply and quoted evidence for both facts.",
+      "open": false
+    }
+  ]
+}

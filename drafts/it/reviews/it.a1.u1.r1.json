@@ -1,0 +1,118 @@
+{
+ "unit": "it.a1.u1",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.greeting",
+   "severity": "minor",
+   "problem": "The Persian tip repeats «است» and gives a context-free translation of è.",
+   "fix": "Tied the translation to the examples and removed the repeated verb.",
+   "open": false
+  },
+  {
+   "id": "it.a1.greeting.q2",
+   "severity": "minor",
+   "problem": "One explanation uses an awkward Persian construction and the other refers to hearing a written sentence.",
+   "fix": "Used idiomatic Persian and referred to reading the name.",
+   "open": false
+  },
+  {
+   "id": "it.a1.greeting.q5",
+   "severity": "major",
+   "problem": "With no preceding question, Sì, e la prima can be read as an elliptical reply.",
+   "fix": "Used siamo as the distractor so only è agrees with the singular subject. Updated the key and feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.greeting",
+   "severity": "minor",
+   "problem": "The Persian production prompt repeats the instruction to speak in adjacent clauses.",
+   "fix": "Combined the two requests in one sentence.",
+   "open": false
+  },
+  {
+   "id": "t2",
+   "severity": "minor",
+   "problem": "The Persian question uses a stiff combination of میل دارید and برای خوردن.",
+   "fix": "Used a more conversational polite verb.",
+   "open": false
+  },
+  {
+   "id": "t3",
+   "severity": "minor",
+   "problem": "The Persian wording can suggest cream served alongside the pastry.",
+   "fix": "Specified a cream-filled pastry in the dialogue, vocabulary and feedback.",
+   "open": false
+  },
+  {
+   "id": "t4",
+   "severity": "major",
+   "problem": "The Persian locative puts the customer behind the counter, in the staff area.",
+   "fix": "Used کنار پیشخوان for counter service in both turns and the vocabulary.",
+   "open": false
+  },
+  {
+   "id": "t5",
+   "severity": "minor",
+   "problem": "The Persian line omits the spoken afterthought that introduces the extra order.",
+   "fix": "Added راستی before the request for water.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe.q3",
+   "severity": "major",
+   "problem": "The objective refers to eating an order and the feedback describes staying behind the counter.",
+   "fix": "Matched the objective to the pastry question and explained where Chiara eats.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe.q5",
+   "severity": "minor",
+   "problem": "The objective is vague and the Persian feedback uses an awkward pronoun for a pastry.",
+   "fix": "Named the article task and used the pastry name in the explanation.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe.q6",
+   "severity": "major",
+   "problem": "The order exercise repeats the pastry gap and allows a marked reading with alla before un cornetto.",
+   "fix": "Used the three-word price question with a single natural order.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cafe",
+   "severity": "minor",
+   "problem": "The article tip omits the indefinite label. The apostrophe tip combines two elisions in a cumbersome singular construction.",
+   "fix": "Identified the indefinite article and explained the elisions in two short sentences.",
+   "open": false
+  },
+  {
+   "id": "it.a1.u1.assessment.application",
+   "severity": "minor",
+   "problem": "The Persian summary omits the filling in the complete order.",
+   "fix": "Included the cream filling in the summary.",
+   "open": false
+  },
+  {
+   "id": "t5",
+   "severity": "minor",
+   "problem": "The Persian pronunciation guide gives acca a long initial vowel.",
+   "fix": "Used a short initial vowel for the Italian letter name.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cognome.q2",
+   "severity": "major",
+   "problem": "The objective uses the English letter name for h in an Italian spelling exercise.",
+   "fix": "Used the letter itself, matching the prompt and the Italian name acca in the lesson.",
+   "open": false
+  },
+  {
+   "id": "it.a1.cognome.q4",
+   "severity": "minor",
+   "problem": "The feedback for 029 describes only the last two digits and can sound as if the number starts with nine.",
+   "fix": "Anchored the sequence to the final zero.",
+   "open": false
+  }
+ ]
+}

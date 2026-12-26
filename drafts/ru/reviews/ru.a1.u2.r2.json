@@ -1,0 +1,55 @@
+{
+  "unit": "ru.a1.u2",
+  "round": 2,
+  "findings": [
+    {
+      "id": "ru.a1.directions.resourceTags",
+      "severity": "minor",
+      "problem": "The resource tags places and directions were outside the supplied common topic list.",
+      "fix": "Replaced them with the allowed topics travel and transport.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.directions.q1",
+      "severity": "minor",
+      "problem": "The Persian prompt used an awkward phrasing for asking what place Maria is asking about.",
+      "fix": "Changed it to natural Persian: ماریا دربارهٔ چه جایی سؤال می‌کند؟",
+      "open": false
+    },
+    {
+      "id": "ru.a1.morning.resourceTags",
+      "severity": "minor",
+      "problem": "The resource tags daily-routine and morning were outside the supplied common topic list.",
+      "fix": "Replaced them with the allowed topics time, food and transport.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.exit.resourceTags",
+      "severity": "minor",
+      "problem": "The resource tag directions was outside the supplied common topic list.",
+      "fix": "Replaced it with the allowed topic travel.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.directions.q6",
+      "severity": "minor",
+      "problem": "The reorder tokens allow another natural Russian word order: Поверните у светофора налево.",
+      "fix": "No unambiguous token ordering was found without changing the source dialogue line or using unnatural Russian.",
+      "open": true
+    },
+    {
+      "id": "ru.a1.morning.q6",
+      "severity": "minor",
+      "problem": "The reorder tokens allow another natural Russian word order: На автобусе я езжу.",
+      "fix": "No unambiguous token ordering was found without changing the source dialogue line or using unnatural Russian.",
+      "open": true
+    },
+    {
+      "id": "ru.a1.exit.q6",
+      "severity": "minor",
+      "problem": "The reorder tokens allow another natural Russian word order: Где выход?",
+      "fix": "No unambiguous token ordering was found without changing the source dialogue line or using unnatural Russian.",
+      "open": true
+    }
+  ]
+}

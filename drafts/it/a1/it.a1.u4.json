@@ -1,0 +1,1116 @@
+{
+ "unit": {
+  "id": "it.a1.u4",
+  "level": "A1",
+  "titleFr": "Al mercato e in negozio",
+  "titleFa": "در بازار و فروشگاه",
+  "order": 4,
+  "cover": "shopping",
+  "file": "a1/it.a1.u4.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u4.review.application",
+    "exercise": {
+     "id": "it.a1.u4.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "تشخیص رنگ و بافت هلوهای انتخابی"
+     },
+     "stimulus": "Lucia: Queste pesche sono bianche e sode. Quelle sono gialle.\nFilippo: Posso toccare quelle gialle?\nLucia: Certo, piano però! Sono molto morbide.\nFilippo: Che profumo! Prendo quelle gialle.",
+     "prompt": {
+      "fr": "Quali pesche sceglie Filippo?",
+      "fa": "فیلیپو کدام هلوها را انتخاب می‌کند؟"
+     },
+     "options": {
+      "a": "Le pesche gialle e morbide",
+      "b": "Le pesche bianche e sode",
+      "c": "Le pesche gialle e sode"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Lucia: Queste pesche sono bianche e sode. Quelle sono gialle.\nFilippo: Posso toccare quelle gialle?\nLucia: Certo, piano però! Sono molto morbide.\nFilippo: Che profumo! Prendo quelle gialle.",
+     "feedback": {
+      "fa": "فیلیپو هلوهای زرد را انتخاب می‌کند و لوچیا می‌گوید این هلوها خیلی نرم‌اند."
+     },
+     "distractorFeedback": {
+      "b": "فیلیپو در پایان می‌گوید «Prendo quelle gialle».",
+      "c": "لوچیا دربارهٔ هلوهای زرد می‌گوید «Sono molto morbide»."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u4.assessment.application",
+    "exercise": {
+     "id": "it.a1.u4.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "تطبیق تعداد نان‌ها با وزن و قیمت کل"
+     },
+     "stimulus": "Amina: Buongiorno! Vorrei mezzo chilo di pane.\nEnzo: Allora peso due coppie piccole.\nEnzo: Aggiungo un panino. Guardi la bilancia. Sono cinquecento grammi!\nAmina: Ah, perfetto! Quanto spendo per mezzo chilo?\nEnzo: Due euro e cinquanta, signora.",
+     "prompt": {
+      "fr": "Quanto paga Amina per le due coppie e il panino?",
+      "fa": "آمینا برای دو نان کوپّیا و آن نان کوچک روی هم چقدر می‌پردازد؟"
+     },
+     "options": {
+      "a": "Cinque euro",
+      "b": "Due euro e cinquanta",
+      "c": "Due euro"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Amina: Buongiorno! Vorrei mezzo chilo di pane.\nEnzo: Allora peso due coppie piccole.\nEnzo: Aggiungo un panino. Guardi la bilancia. Sono cinquecento grammi!\nAmina: Ah, perfetto! Quanto spendo per mezzo chilo?\nEnzo: Due euro e cinquanta, signora.",
+     "feedback": {
+      "fa": "دو نان کوپّیا و نان کوچک روی هم نیم کیلو وزن دارند. قیمت نیم کیلو دو یورو و پنجاه سنت است."
+     },
+     "distractorFeedback": {
+      "a": "انزو قیمت نیم کیلو را می‌گوید. هر سه نان روی هم نیم کیلو وزن دارند.",
+      "c": "«Due euro» یعنی دو یورو. قیمت نیم کیلو دو یورو و پنجاه سنت است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.pesche",
+   "targetLanguage": "it",
+   "titleFr": "Queste pesche o quelle?",
+   "objectiveFr": "Indica la frutta e descrivi il colore e la consistenza.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Filippo",
+     "french": "Ciao, Lucia! Hai le pesche?",
+     "persian": "سلام، لوچیا! هلو داری؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Lucia",
+     "french": "Certo! Guarda, ho due cassette.",
+     "persian": "البته! نگاه کن، دو تا جعبه دارم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Filippo",
+     "french": "Mi servono per il picnic di oggi.",
+     "persian": "برای پیک‌نیک امروز لازم دارم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Lucia",
+     "french": "Queste pesche sono bianche e sode. Quelle sono gialle.",
+     "persian": "این هلوها سفید و سفت‌اند. آن‌ها زردند."
+    },
+    {
+     "id": "t5",
+     "speaker": "Filippo",
+     "french": "Posso toccare quelle gialle?",
+     "persian": "می‌توانم به آن زردها دست بزنم؟",
+     "image": "images/it/a1/it.a1.pesche-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Lucia",
+     "french": "Certo, piano però! Sono molto morbide.",
+     "persian": "البته، ولی آرام! خیلی نرم‌اند."
+    },
+    {
+     "id": "t7",
+     "speaker": "Filippo",
+     "french": "Che profumo! Prendo quelle gialle.",
+     "persian": "چه بوی خوبی! همان زردها را می‌گیرم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Lucia",
+     "french": "Te ne metto tre nel sacchetto?",
+     "persian": "سه تا برایت توی کیسه بگذارم؟"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "le pesche",
+     "persian": "هلوها"
+    },
+    {
+     "french": "il picnic",
+     "persian": "پیک‌نیک"
+    },
+    {
+     "french": "bianche e sode",
+     "persian": "سفید و سفت"
+    },
+    {
+     "french": "quelle gialle",
+     "persian": "آن زردها"
+    },
+    {
+     "french": "molto morbide",
+     "persian": "خیلی نرم"
+    }
+   ],
+   "usageNoteFa": "در بازار، اگر می‌خواهید میوه را لمس کنید، می‌توانید اول از فروشنده بپرسید «Posso toccare quelle gialle?».",
+   "questions": [
+    {
+     "id": "it.a1.pesche.q1",
+     "exercise": {
+      "id": "it.a1.pesche.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص میوه‌ای که فیلیپو می‌خواهد"
+      },
+      "stimulus": "Filippo: Ciao, Lucia! Hai le pesche?",
+      "prompt": {
+       "fr": "Che frutta cerca Filippo?",
+       "fa": "فیلیپو دنبال چه میوه‌ای است؟"
+      },
+      "options": {
+       "a": "Le mele",
+       "b": "Le pere",
+       "c": "Le pesche"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Filippo: Ciao, Lucia! Hai le pesche?",
+      "feedback": {
+       "fa": "فیلیپو از لوچیا هلو می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "سیب به ایتالیایی «le mele» است. فیلیپو می‌گوید «le pesche».",
+       "b": "فیلیپو سراغ هلو را می‌گیرد. گلابی به ایتالیایی «le pere» است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pesche.q2",
+     "exercise": {
+      "id": "it.a1.pesche.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن زمان پیک‌نیک"
+      },
+      "stimulus": "Filippo: Mi servono per il picnic di oggi.",
+      "prompt": {
+       "fr": "Quando è il picnic?",
+       "fa": "پیک‌نیک چه زمانی است؟"
+      },
+      "options": {
+       "a": "Oggi",
+       "b": "Domani",
+       "c": "Domenica prossima"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Filippo: Mi servono per il picnic di oggi.",
+      "feedback": {
+       "fa": "فیلیپو می‌گوید پیک‌نیک امروز است."
+      },
+      "distractorFeedback": {
+       "b": "«oggi» یعنی امروز. فردا می‌شود «domani».",
+       "c": "فیلیپو می‌گوید پیک‌نیک امروز است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pesche.q3",
+     "exercise": {
+      "id": "it.a1.pesche.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص رنگ هلوهای سفت"
+      },
+      "stimulus": "Lucia: Queste pesche sono bianche e sode. Quelle sono gialle.",
+      "prompt": {
+       "fr": "Di che colore sono le pesche sode?",
+       "fa": "هلوهای سفت چه رنگی‌اند؟"
+      },
+      "options": {
+       "a": "Gialle",
+       "b": "Bianche",
+       "c": "Rosse"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Lucia: Queste pesche sono bianche e sode. Quelle sono gialle.",
+      "feedback": {
+       "fa": "لوچیا می‌گوید این هلوها سفید و سفت‌اند."
+      },
+      "distractorFeedback": {
+       "a": "لوچیا برای هلوهای سفت از «bianche» استفاده می‌کند.",
+       "c": "«bianche» یعنی سفید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pesche.q4",
+     "exercise": {
+      "id": "it.a1.pesche.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن تعداد هلوهای پیشنهادی لوچیا"
+      },
+      "stimulus": "Filippo: Che profumo! Prendo quelle gialle.\nLucia: Te ne metto tre nel sacchetto?",
+      "prompt": {
+       "fr": "Quante pesche vuole mettere Lucia nel sacchetto?",
+       "fa": "لوچیا می‌خواهد چند هلو توی کیسه بگذارد؟"
+      },
+      "options": {
+       "a": "Due",
+       "b": "Quattro",
+       "c": "Tre"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Filippo: Che profumo! Prendo quelle gialle.\nLucia: Te ne metto tre nel sacchetto?",
+      "feedback": {
+       "fa": "لوچیا پیشنهاد می‌کند سه هلو توی کیسه بگذارد."
+      },
+      "distractorFeedback": {
+       "a": "لوچیا می‌گوید «tre». این واژه یعنی سه.",
+       "b": "چهار می‌شود «quattro». لوچیا می‌گوید «tre»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pesche.q5",
+     "exercise": {
+      "id": "it.a1.pesche.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب واژهٔ اشاره برای اسم مؤنث جمع"
+      },
+      "stimulus": "___ pesche sono bianche e sode. Quelle sono gialle.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "Questo",
+       "b": "Queste",
+       "c": "Questa"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "pesche sono",
+      "feedback": {
+       "fa": "«pesche» مؤنث جمع است و با «queste» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«questo» برای اسم مذکر مفرد است.",
+       "c": "«questa» برای اسم مؤنث مفرد است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.pesche.q6",
+     "reorder": {
+      "id": "it.a1.pesche.q6",
+      "sentence": "Hai le pesche?",
+      "tokens": [
+       "pesche?",
+       "Hai",
+       "le"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.pesche.webp",
+   "grammarNoteIds": [
+    "dimostrativi",
+    "accordo-degli-aggettivi"
+   ],
+   "unitId": "it.a1.u4",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای اسم‌های مؤنث جمع، اگر به چیزهای نزدیک اشاره کنیم، از «queste» و اگر به چیزهای دورتر اشاره کنیم، از «quelle» استفاده می‌کنیم.",
+     "examplesFr": [
+      "Queste pesche sono bianche e sode.",
+      "Quelle sono gialle."
+     ],
+     "noteId": "dimostrativi"
+    },
+    {
+     "tipFa": "صفت‌های «gialla» و «morbida» همراه با اسم مؤنث جمع «pesche» به صورت «gialle» و «morbide» می‌آیند.",
+     "examplesFr": [
+      "Le pesche sono gialle.",
+      "Sono molto morbide."
+     ],
+     "noteId": "accordo-degli-aggettivi"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "food"
+   ],
+   "study": {
+    "canDoFr": [
+     "So indicare la frutta.",
+     "So dire di che colore è e se è soda o morbida."
+    ],
+    "goals": [
+     "point_out_fruit",
+     "describe_fruit_colour_and_texture"
+    ],
+    "reviewOf": [
+     "it.a1.zaini"
+    ],
+    "production": {
+     "promptFr": "Indica le pesche sul banco. Di’ di che colore sono e se sono sode o morbide.",
+     "promptFa": "به هلوهای روی پیشخوان اشاره کنید. بگویید چه رنگی‌اند و سفت‌اند یا نرم.",
+     "sampleAnswer": "Queste pesche sono gialle e morbide.",
+     "checklistFr": [
+      "Indica le pesche.",
+      "Di’ il colore.",
+      "Di’ se sono sode o morbide."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Come sono le pesche gialle?",
+     "options": {
+      "a": "Molto sode",
+      "b": "Molto morbide",
+      "c": "Un po’ dure"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Lucia": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Brown hair in a low ponytail, curvy, white blouse and denim apron"
+    },
+    "Filippo": {
+     "gender": "male",
+     "age": "child",
+     "look": "Short black curls, small and round-faced, blue sweatshirt and corduroy trousers"
+    }
+   }
+  },
+  {
+   "id": "it.a1.pane",
+   "targetLanguage": "it",
+   "titleFr": "Mezzo chilo di pane",
+   "objectiveFr": "Chiedi una quantità di pane e controlla il prezzo.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Amina",
+     "french": "Buongiorno! Vorrei mezzo chilo di pane.",
+     "persian": "سلام! نیم کیلو نان می‌خواهم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Enzo",
+     "french": "Buongiorno! Le piace la coppia ferrarese?",
+     "persian": "سلام! نان کوپّیا فرّارِزه را دوست دارید؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Amina",
+     "french": "Sì, molto! Siamo in quattro.",
+     "persian": "بله، خیلی! چهار نفریم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Enzo",
+     "french": "Allora peso due coppie piccole.",
+     "persian": "پس دو تا نان کوپّیای کوچک وزن می‌کنم."
+    },
+    {
+     "id": "t5",
+     "speaker": "Amina",
+     "french": "Due? Mi sembrano poche.",
+     "persian": "دو تا؟ به نظرم کم می‌آید."
+    },
+    {
+     "id": "t6",
+     "speaker": "Enzo",
+     "french": "Aggiungo un panino. Guardi la bilancia. Sono cinquecento grammi!",
+     "persian": "یک نان کوچک هم اضافه می‌کنم. به ترازو نگاه کنید. پانصد گرم است!",
+     "image": "images/it/a1/it.a1.pane-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Amina",
+     "french": "Ah, perfetto! Quanto spendo per mezzo chilo?",
+     "persian": "آها، عالی است! نیم کیلو چقدر می‌شود؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Enzo",
+     "french": "Due euro e cinquanta, signora.",
+     "persian": "دو یورو و پنجاه سنت، خانم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "mezzo chilo di pane",
+     "persian": "نیم کیلو نان"
+    },
+    {
+     "french": "la coppia ferrarese",
+     "persian": "نان کوپّیا فرّارِزه"
+    },
+    {
+     "french": "siamo in quattro",
+     "persian": "چهار نفریم"
+    },
+    {
+     "french": "la bilancia",
+     "persian": "ترازو"
+    },
+    {
+     "french": "quanto spendo",
+     "persian": "چقدر باید بپردازم؟"
+    }
+   ],
+   "usageNoteFa": "در نانوایی می‌توانید با «Vorrei» خواسته‌تان را مؤدبانه بیان کنید. «Coppia ferrarese» نام نوعی نان سنتی شهر فرّاراست.",
+   "questions": [
+    {
+     "id": "it.a1.pane.q1",
+     "exercise": {
+      "id": "it.a1.pane.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن وزن نان درخواستی"
+      },
+      "stimulus": "Amina: Buongiorno! Vorrei mezzo chilo di pane.",
+      "prompt": {
+       "fr": "Quanto pane vuole Amina?",
+       "fa": "آمینا چقدر نان می‌خواهد؟"
+      },
+      "options": {
+       "a": "Un chilo",
+       "b": "Mezzo chilo",
+       "c": "Due chili"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Amina: Buongiorno! Vorrei mezzo chilo di pane.",
+      "feedback": {
+       "fa": "آمینا نیم کیلو نان می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "«mezzo chilo» یعنی نیم کیلو.",
+       "c": "آمینا از نیم کیلو نان حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pane.q2",
+     "exercise": {
+      "id": "it.a1.pane.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص تعداد افراد گروه"
+      },
+      "stimulus": "Amina: Sì, molto! Siamo in quattro.\nEnzo: Allora peso due coppie piccole.",
+      "prompt": {
+       "fr": "Per quante persone è il pane?",
+       "fa": "نان برای چند نفر است؟"
+      },
+      "options": {
+       "a": "Quattro",
+       "b": "Due",
+       "c": "Cinque"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Amina: Sì, molto! Siamo in quattro.\nEnzo: Allora peso due coppie piccole.",
+      "feedback": {
+       "fa": "آمینا می‌گوید چهار نفرند."
+      },
+      "distractorFeedback": {
+       "b": "انزو دو نان کوپّیا را وزن می‌کند. آمینا می‌گوید چهار نفرند.",
+       "c": "«Siamo in quattro» یعنی چهار نفریم."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pane.q3",
+     "exercise": {
+      "id": "it.a1.pane.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن نظر آمینا دربارهٔ تعداد نان‌ها"
+      },
+      "stimulus": "Enzo: Allora peso due coppie piccole.\nAmina: Due? Mi sembrano poche.",
+      "prompt": {
+       "fr": "Che cosa pensa Amina delle due coppie?",
+       "fa": "آمینا دربارهٔ دو نان کوپّیا چه فکری می‌کند؟"
+      },
+      "options": {
+       "a": "Sono troppe.",
+       "b": "Sono troppo grandi.",
+       "c": "Sono poche."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Enzo: Allora peso due coppie piccole.\nAmina: Due? Mi sembrano poche.",
+      "feedback": {
+       "fa": "آمینا فکر می‌کند دو نان کم است."
+      },
+      "distractorFeedback": {
+       "a": "«Mi sembrano poche» یعنی به نظرم کم می‌آید.",
+       "b": "آمینا دربارهٔ تعداد نان‌ها نظر می‌دهد و می‌گوید کم‌اند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pane.q4",
+     "exercise": {
+      "id": "it.a1.pane.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "خواندن وزن به گرم"
+      },
+      "stimulus": "Enzo: Aggiungo un panino. Guardi la bilancia. Sono cinquecento grammi!",
+      "prompt": {
+       "fr": "Quanto pesa tutto il pane sulla bilancia?",
+       "fa": "کل نان روی ترازو چند گرم است؟"
+      },
+      "options": {
+       "a": "Duecento grammi",
+       "b": "Cinquecento grammi",
+       "c": "Quattrocento grammi"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Enzo: Aggiungo un panino. Guardi la bilancia. Sono cinquecento grammi!",
+      "feedback": {
+       "fa": "ترازو پانصد گرم را نشان می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "دویست می‌شود «duecento». انزو می‌گوید «cinquecento».",
+       "c": "«cinquecento» یعنی پانصد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pane.q5",
+     "exercise": {
+      "id": "it.a1.pane.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل برای یک اسم مفرد"
+      },
+      "stimulus": "Buongiorno! Le ___ la coppia ferrarese?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "piacciono",
+       "b": "piaci",
+       "c": "piace"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "la coppia ferrarese",
+      "feedback": {
+       "fa": "«la coppia ferrarese» مفرد است. برای پرسیدن اینکه آمینا این نان را دوست دارد یا نه، انزو می‌گوید «Le piace»."
+      },
+      "distractorFeedback": {
+       "a": "«piacciono» برای چند چیز به کار می‌رود. اینجا نام یک نوع نان آمده است.",
+       "b": "«piaci» برای دوم شخص مفرد است. اینجا فعل با «la coppia ferrarese» هماهنگ می‌شود."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.pane.q6",
+     "reorder": {
+      "id": "it.a1.pane.q6",
+      "sentence": "Guardi la bilancia.",
+      "tokens": [
+       "bilancia.",
+       "Guardi",
+       "la"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.pane.webp",
+   "grammarNoteIds": [
+    "numeri-cardinali",
+    "presente-dei-verbi-in-ere"
+   ],
+   "unitId": "it.a1.u4",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن تعداد افراد گروه می‌توانید از «siamo in» و بعد از آن یک عدد استفاده کنید. برای گفتن وزن، عدد را پیش از واحد وزن بیاورید.",
+     "examplesFr": [
+      "Siamo in quattro.",
+      "Sono cinquecento grammi!"
+     ],
+     "noteId": "numeri-cardinali"
+    },
+    {
+     "tipFa": "در جملهٔ «Le piace la coppia ferrarese?» فعل «piacere» با چیزی که شخص دوست دارد هماهنگ می‌شود. برای یک چیز از «piace» و برای چند چیز از «piacciono» استفاده می‌کنیم.",
+     "examplesFr": [
+      "Le piace la coppia ferrarese?",
+      "Le piacciono le pesche?"
+     ],
+     "noteId": "presente-dei-verbi-in-ere"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "shopping",
+    "prices"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere una quantità di pane in grammi o in chili.",
+     "So chiedere il prezzo."
+    ],
+    "goals": [
+     "ask_for_bread_by_weight",
+     "check_the_price"
+    ],
+    "reviewOf": [
+     "it.a1.cafe",
+     "it.a1.pesche"
+    ],
+    "production": {
+     "promptFr": "In panetteria, chiedi mezzo chilo di pane e il prezzo.",
+     "promptFa": "در نانوایی نیم کیلو نان بخواهید و قیمتش را بپرسید.",
+     "sampleAnswer": "Buongiorno, vorrei mezzo chilo di pane. Quanto costa?",
+     "checklistFr": [
+      "Chiedi il pane.",
+      "Indica il peso.",
+      "Chiedi il prezzo."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Quanto costa mezzo chilo di pane?",
+     "options": {
+      "a": "Due euro",
+      "b": "Tre euro e cinquanta",
+      "c": "Due euro e cinquanta"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Amina": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short tight black curls, tall and athletic, orange jacket and dark trousers"
+    },
+    "Enzo": {
+     "gender": "male",
+     "age": "senior",
+     "look": "Bald crown with white fringe, stocky, navy cardigan and tan trousers"
+    }
+   }
+  },
+  {
+   "id": "it.a1.giacca",
+   "targetLanguage": "it",
+   "titleFr": "Una taglia in più",
+   "objectiveFr": "Chiedi di provare una giacca in un’altra taglia.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Emma",
+     "french": "Mi piace questa giacca, ma le maniche sono troppo corte.",
+     "persian": "این کت را دوست دارم، ولی آستین‌هایش زیادی کوتاه‌اند."
+    },
+    {
+     "id": "t2",
+     "speaker": "Riccardo",
+     "french": "Questa è una quaranta. Le porto una quarantadue?",
+     "persian": "این سایز چهل است. برایتان سایز چهل‌ودو بیاورم؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Emma",
+     "french": "Sì, grazie. Posso provare la quarantadue?",
+     "persian": "بله، ممنون. می‌توانم سایز چهل‌ودو را امتحان کنم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Riccardo",
+     "french": "Ecco la giacca. Il camerino è lì.",
+     "persian": "بفرمایید، این هم کت. اتاق پرو آنجاست."
+    },
+    {
+     "id": "t5",
+     "speaker": "Emma",
+     "french": "Ecco, adesso le maniche vanno bene!",
+     "persian": "خب، حالا آستین‌ها اندازه‌اند!",
+     "image": "images/it/a1/it.a1.giacca-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Riccardo",
+     "french": "E sulle spalle? È comoda?",
+     "persian": "روی شانه‌ها چطور؟ راحت است؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Emma",
+     "french": "Sì, posso muovere le braccia.",
+     "persian": "بله، می‌توانم بازوهایم را حرکت بدهم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Riccardo",
+     "french": "Bene, questa taglia le sta proprio bene!",
+     "persian": "خوب است، این سایز واقعاً به شما می‌آید!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "la giacca",
+     "persian": "کت"
+    },
+    {
+     "french": "le maniche",
+     "persian": "آستین‌ها"
+    },
+    {
+     "french": "troppo corte",
+     "persian": "زیادی کوتاه"
+    },
+    {
+     "french": "posso provare",
+     "persian": "می‌توانم امتحان کنم"
+    },
+    {
+     "french": "il camerino",
+     "persian": "اتاق پرو"
+    }
+   ],
+   "usageNoteFa": "در فروشگاه لباس می‌توانید برای گفتن سایز فقط عدد را با حرف تعریف بیاورید. مثلاً «la quarantadue» یعنی سایز چهل‌ودو.",
+   "questions": [
+    {
+     "id": "it.a1.giacca.q1",
+     "exercise": {
+      "id": "it.a1.giacca.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص مشکل کت اول"
+      },
+      "stimulus": "Emma: Mi piace questa giacca, ma le maniche sono troppo corte.",
+      "prompt": {
+       "fr": "Qual è il problema con la giacca?",
+       "fa": "کت چه مشکلی دارد؟"
+      },
+      "options": {
+       "a": "Le maniche sono troppo lunghe.",
+       "b": "La giacca è troppo larga.",
+       "c": "Le maniche sono troppo corte."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Emma: Mi piace questa giacca, ma le maniche sono troppo corte.",
+      "feedback": {
+       "fa": "آستین‌های کت برای اِما زیادی کوتاه‌اند."
+      },
+      "distractorFeedback": {
+       "a": "«corte» یعنی کوتاه.",
+       "b": "اِما دربارهٔ قد آستین‌ها حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.giacca.q2",
+     "exercise": {
+      "id": "it.a1.giacca.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص سایز کت اول"
+      },
+      "stimulus": "Riccardo: Questa è una quaranta. Le porto una quarantadue?",
+      "prompt": {
+       "fr": "Che taglia ha la prima giacca?",
+       "fa": "سایز کت اول چند است؟"
+      },
+      "options": {
+       "a": "La quarantadue",
+       "b": "La quaranta",
+       "c": "La trentotto"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Riccardo: Questa è una quaranta. Le porto una quarantadue?",
+      "feedback": {
+       "fa": "ریکاردو می‌گوید کت اول سایز چهل است."
+      },
+      "distractorFeedback": {
+       "a": "ریکاردو پیشنهاد می‌دهد سایز چهل‌ودو را بیاورد.",
+       "c": "«trentotto» یعنی سی‌وهشت. ریکاردو می‌گوید «quaranta»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.giacca.q3",
+     "exercise": {
+      "id": "it.a1.giacca.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن اینکه فروشنده کجا را نشان می‌دهد"
+      },
+      "stimulus": "Emma: Sì, grazie. Posso provare la quarantadue?\nRiccardo: Ecco la giacca. Il camerino è lì.",
+      "prompt": {
+       "fr": "Che cosa indica Riccardo a Emma?",
+       "fa": "ریکاردو چه جایی را به اِما نشان می‌دهد؟"
+      },
+      "options": {
+       "a": "Il camerino",
+       "b": "La cassa",
+       "c": "L’uscita"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Emma: Sì, grazie. Posso provare la quarantadue?\nRiccardo: Ecco la giacca. Il camerino è lì.",
+      "feedback": {
+       "fa": "ریکاردو اتاق پرو را به اِما نشان می‌دهد."
+      },
+      "distractorFeedback": {
+       "b": "«la cassa» یعنی صندوق. ریکاردو می‌گوید «Il camerino è lì».",
+       "c": "«l’uscita» یعنی خروجی. ریکاردو اتاق پرو را نشان می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.giacca.q4",
+     "exercise": {
+      "id": "it.a1.giacca.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن نظر اِما دربارهٔ اندازهٔ کت دوم"
+      },
+      "stimulus": "Emma: Ecco, adesso le maniche vanno bene!\nRiccardo: E sulle spalle? È comoda?\nEmma: Sì, posso muovere le braccia.",
+      "prompt": {
+       "fr": "Come va la seconda giacca?",
+       "fa": "کت دوم برای اِما چطور است؟"
+      },
+      "options": {
+       "a": "Le maniche sono ancora corte.",
+       "b": "Emma non può muovere le braccia.",
+       "c": "Le maniche vanno bene ed Emma può muovere le braccia."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Emma: Ecco, adesso le maniche vanno bene!\nRiccardo: E sulle spalle? È comoda?\nEmma: Sì, posso muovere le braccia.",
+      "feedback": {
+       "fa": "آستین‌ها اندازه‌اند و اِما می‌تواند بازوهایش را راحت حرکت بدهد."
+      },
+      "distractorFeedback": {
+       "a": "اِما می‌گوید حالا آستین‌ها اندازه‌اند.",
+       "b": "اِما می‌گوید «posso muovere le braccia»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.giacca.q5",
+     "exercise": {
+      "id": "it.a1.giacca.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "هماهنگ کردن صفت با اسم مؤنث جمع"
+      },
+      "stimulus": "Mi piace questa giacca, ma le maniche sono troppo ___.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "corto",
+       "b": "corta",
+       "c": "corte"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "le maniche sono troppo",
+      "feedback": {
+       "fa": "«maniche» مؤنث جمع است و صفت آن «corte» می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "«corto» شکل مذکر مفرد است.",
+       "b": "«corta» شکل مؤنث مفرد است. اینجا از دو آستین حرف می‌زنیم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.giacca.q6",
+     "reorder": {
+      "id": "it.a1.giacca.q6",
+      "sentence": "Posso provare la quarantadue?",
+      "tokens": [
+       "la",
+       "Posso",
+       "quarantadue?",
+       "provare"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.giacca.webp",
+   "grammarNoteIds": [
+    "verbi-modali",
+    "accordo-degli-aggettivi"
+   ],
+   "unitId": "it.a1.u4",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "بعد از «posso» برای بیان کاری که می‌توانید انجام دهید، فعل را به شکل مصدر می‌آورید.",
+     "examplesFr": [
+      "Posso provare la quarantadue?",
+      "Posso muovere le braccia."
+     ],
+     "noteId": "verbi-modali"
+    },
+    {
+     "tipFa": "«maniche» مؤنث جمع است، پس صفت «corta» به صورت «corte» می‌آید. «troppo» در اینجا به معنی «بیش از حد» است و تغییر نمی‌کند.",
+     "examplesFr": [
+      "Le maniche sono troppo corte.",
+      "La manica è troppo corta."
+     ],
+     "noteId": "accordo-degli-aggettivi"
+    }
+   ],
+   "resourceTags": [
+    "shopping"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere di provare una giacca in un’altra taglia."
+    ],
+    "goals": [
+     "ask_to_try_a_different_size"
+    ],
+    "reviewOf": [
+     "it.a1.pesche"
+    ],
+    "production": {
+     "promptFr": "La giacca ha le maniche troppo corte. Chiedi di provare una taglia più grande.",
+     "promptFa": "آستین‌های کت زیادی کوتاه‌اند. از فروشنده بپرسید آیا می‌توانید یک سایز بزرگ‌تر را امتحان کنید.",
+     "sampleAnswer": "Le maniche sono troppo corte. Posso provare una taglia più grande?",
+     "checklistFr": [
+      "Di’ qual è il problema.",
+      "Chiedi di provare una taglia più grande."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t2",
+      "t3"
+     ],
+     "promptFr": "Quale taglia vuole provare Emma?",
+     "options": {
+      "a": "La quaranta",
+      "b": "La quarantadue",
+      "c": "La quarantaquattro"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Emma": {
+     "gender": "female",
+     "age": "teen",
+     "look": "Straight black hair with a blue clip, tall and wiry, lilac sweatshirt and jeans"
+    },
+    "Riccardo": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short blond hair and trimmed beard, athletic, black polo and khaki trousers"
+    }
+   }
+  }
+ ]
+}

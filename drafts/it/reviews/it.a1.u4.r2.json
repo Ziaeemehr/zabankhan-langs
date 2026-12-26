@@ -1,0 +1,27 @@
+{
+ "unit": "it.a1.u4",
+ "round": 2,
+ "findings": [
+  {
+   "id": "it.a1.assessment.application",
+   "severity": "major",
+   "problem": "The distractorFeedback for option c (Due euro) explained the correct answer (Due euro e cinquanta) instead of why Due euro is wrong.",
+   "fix": "Rewrote the c feedback to say Due euro means two euros and that half a kilo costs two euros and fifty cents.",
+   "open": false
+  },
+  {
+   "id": "it.a1.giacca.q2",
+   "severity": "minor",
+   "problem": "The distractorFeedback for option c (La trentotto) only explained quaranta and never addressed trentotto.",
+   "fix": "Rewrote the c feedback to explain trentotto as thirty-eight and to state that Riccardo says quaranta.",
+   "open": false
+  },
+  {
+   "id": "it.a1.giacca.q3",
+   "severity": "major",
+   "problem": "The distractorFeedback for option c (L’uscita) described il camerino, the correct answer, so it did not explain why the exit is wrong.",
+   "fix": "Rewrote the c feedback to say l’uscita means exit and that Riccardo points to the fitting room.",
+   "open": false
+  }
+ ]
+}

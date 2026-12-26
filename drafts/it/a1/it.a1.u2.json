@@ -1,0 +1,1113 @@
+{
+ "unit": {
+  "id": "it.a1.u2",
+  "level": "A1",
+  "titleFr": "In città e al mattino",
+  "titleFa": "مسیریابی در شهر و کارهای صبحگاهی",
+  "order": 2,
+  "cover": "directions",
+  "file": "a1/it.a1.u2.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u2.review.application",
+    "exercise": {
+     "id": "it.a1.u2.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "فهمیدن ترتیب راهنمایی‌های مسیر"
+     },
+     "stimulus": "Matteo: Vada dritto fino al semaforo.\nSofia: E al semaforo?\nMatteo: Giri a sinistra.",
+     "prompt": {
+      "fr": "Qual è la strada per la stazione?",
+      "fa": "برای رسیدن به ایستگاه باید از کدام مسیر رفت؟"
+     },
+     "options": {
+      "a": "Dritto fino al semaforo, poi a destra.",
+      "b": "Dritto fino alla piazza, poi a sinistra.",
+      "c": "Dritto fino al semaforo, poi a sinistra."
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Matteo: Vada dritto fino al semaforo.\nSofia: E al semaforo?\nMatteo: Giri a sinistra.",
+     "feedback": {
+      "fa": "تا چراغ راهنمایی مستقیم بروید و بعد به چپ بپیچید."
+     },
+     "distractorFeedback": {
+      "a": "ماتئو می‌گوید بعد از چراغ راهنمایی به چپ بپیچید.",
+      "b": "ماتئو می‌گوید تا چراغ راهنمایی مستقیم بروید، نه تا میدان."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u2.assessment.application",
+    "exercise": {
+     "id": "it.a1.u2.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "درک ساعت بلند شدن و وسیلهٔ رفت‌وآمد پائولو"
+     },
+     "stimulus": "Elena: A che ora ti alzi di solito?\nPaolo: Mi alzo alle sette. E tu?\nElena: Come vai al lavoro?\nPaolo: Vado in autobus.",
+     "prompt": {
+      "fr": "A che ora si alza Paolo e come va al lavoro?",
+      "fa": "پائولو چه ساعتی از رختخواب بلند می‌شود و چطور به محل کار می‌رود؟"
+     },
+     "options": {
+      "a": "Alle sei e mezza, in autobus.",
+      "b": "Alle sette, in autobus.",
+      "c": "Alle sette, in metro."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Elena: A che ora ti alzi di solito?\nPaolo: Mi alzo alle sette. E tu?\nElena: Come vai al lavoro?\nPaolo: Vado in autobus.",
+     "feedback": {
+      "fa": "پائولو ساعت هفت از رختخواب بلند می‌شود و با اتوبوس به محل کار می‌رود."
+     },
+     "distractorFeedback": {
+      "a": "پائولو می‌گوید ساعت هفت از رختخواب بلند می‌شود.",
+      "c": "پائولو می‌گوید با اتوبوس به محل کار می‌رود."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.directions",
+   "targetLanguage": "it",
+   "titleFr": "Dov'è la stazione?",
+   "objectiveFr": "Chiedi come arrivare alla stazione.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Sofia",
+     "french": "Mi scusi, dov'è la stazione?",
+     "persian": "ببخشید، ایستگاه قطار کجاست؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Matteo",
+     "french": "Vada dritto fino al semaforo.",
+     "persian": "تا چراغ راهنمایی مستقیم بروید."
+    },
+    {
+     "id": "t3",
+     "speaker": "Sofia",
+     "french": "E al semaforo?",
+     "persian": "کنار چراغ راهنمایی چه کار کنم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Matteo",
+     "french": "Giri a sinistra.",
+     "persian": "به چپ بپیچید.",
+     "image": "images/it/a1/it.a1.directions-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Sofia",
+     "french": "La stazione è lontana?",
+     "persian": "ایستگاه دور است؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Matteo",
+     "french": "No, è a cinque minuti a piedi.",
+     "persian": "نه، پیاده پنج دقیقه راه است."
+    },
+    {
+     "id": "t7",
+     "speaker": "Sofia",
+     "french": "Grazie mille!",
+     "persian": "خیلی ممنون!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Matteo",
+     "french": "Di niente.",
+     "persian": "خواهش می‌کنم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "Mi scusi",
+     "persian": "ببخشید"
+    },
+    {
+     "french": "la stazione",
+     "persian": "ایستگاه قطار"
+    },
+    {
+     "french": "dritto",
+     "persian": "مستقیم"
+    },
+    {
+     "french": "al semaforo",
+     "persian": "در چراغ راهنمایی / تا چراغ راهنمایی"
+    },
+    {
+     "french": "a sinistra",
+     "persian": "به چپ، سمت چپ"
+    }
+   ],
+   "usageNoteFa": "برای پرسیدن آدرس از کسی که نمی‌شناسید، می‌توانید با «Mi scusi» شروع کنید. این عبارت مؤدبانه توجه طرف مقابل را جلب می‌کند.",
+   "questions": [
+    {
+     "id": "it.a1.directions.q1",
+     "exercise": {
+      "id": "it.a1.directions.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص مقصد سوفیا"
+      },
+      "stimulus": "Sofia: Mi scusi, dov'è la stazione?",
+      "prompt": {
+       "fr": "Dove vuole andare Sofia?",
+       "fa": "سوفیا می‌خواهد کجا برود؟"
+      },
+      "options": {
+       "a": "Al mercato",
+       "b": "Alla farmacia",
+       "c": "Alla stazione"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "dov'è la stazione?",
+      "feedback": {
+       "fa": "سوفیا دنبال ایستگاه قطار می‌گردد."
+      },
+      "distractorFeedback": {
+       "a": "سوفیا نشانی ایستگاه قطار را می‌پرسد.",
+       "b": "جایی که سوفیا دنبالش می‌گردد «la stazione» است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.directions.q2",
+     "exercise": {
+      "id": "it.a1.directions.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص نشانهٔ مسیر"
+      },
+      "stimulus": "Matteo: Vada dritto fino al semaforo.",
+      "prompt": {
+       "fr": "Fino a dove deve andare dritto Sofia?",
+       "fa": "سوفیا باید تا کجا مستقیم برود؟"
+      },
+      "options": {
+       "a": "Fino al semaforo",
+       "b": "Fino al ponte",
+       "c": "Fino alla piazza"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "fino al semaforo",
+      "feedback": {
+       "fa": "سوفیا تا چراغ راهنمایی مستقیم می‌رود."
+      },
+      "distractorFeedback": {
+       "b": "ماتئو می‌گوید تا چراغ راهنمایی مستقیم برود.",
+       "c": "ماتئو می‌گوید مستقیم تا چراغ راهنمایی برود."
+      }
+     }
+    },
+    {
+     "id": "it.a1.directions.q3",
+     "exercise": {
+      "id": "it.a1.directions.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص جهت پیچیدن"
+      },
+      "stimulus": "Sofia: E al semaforo?\nMatteo: Giri a sinistra.",
+      "prompt": {
+       "fr": "Da che parte gira Sofia al semaforo?",
+       "fa": "سوفیا کنار چراغ راهنمایی به کدام سمت می‌پیچد؟"
+      },
+      "options": {
+       "a": "A destra",
+       "b": "A sinistra"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Giri a sinistra.",
+      "feedback": {
+       "fa": "ماتئو می‌گوید به چپ بپیچد."
+      },
+      "distractorFeedback": {
+       "a": "«a sinistra» یعنی به سمت چپ؛ ماتئو می‌گوید به چپ بپیچد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.directions.q4",
+     "exercise": {
+      "id": "it.a1.directions.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "درک فاصله تا ایستگاه"
+      },
+      "stimulus": "Sofia: La stazione è lontana?\nMatteo: No, è a cinque minuti a piedi.",
+      "prompt": {
+       "fr": "La stazione è lontana?",
+       "fa": "ایستگاه دور است؟"
+      },
+      "options": {
+       "a": "Sì, è lontana.",
+       "b": "No, è vicina."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "No, è a cinque minuti a piedi.",
+      "feedback": {
+       "fa": "ایستگاه نزدیک است. پیاده پنج دقیقه راه است."
+      },
+      "distractorFeedback": {
+       "a": "ماتئو به پرسش سوفیا جواب منفی می‌دهد و می‌گوید پیاده پنج دقیقه راه است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.directions.q5",
+     "exercise": {
+      "id": "it.a1.directions.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب حرف اضافهٔ درست پیش از «semaforo»"
+      },
+      "stimulus": "Vada dritto fino ___ semaforo.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "a",
+       "b": "al"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "fino ___ semaforo",
+      "feedback": {
+       "fa": "در «al semaforo»، حرف اضافهٔ «a» با حرف تعریف «il» ترکیب می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "«semaforo» با حرف تعریف «il» می‌آید. ترکیب «a» و «il» می‌شود «al»."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.directions.q6",
+     "reorder": {
+      "id": "it.a1.directions.q6",
+      "sentence": "Giri a sinistra.",
+      "tokens": [
+       "sinistra.",
+       "Giri",
+       "a"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.directions.webp",
+   "grammarNoteIds": [
+    "pronomi-soggetto",
+    "preposizioni-articolate"
+   ],
+   "unitId": "it.a1.u2",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای خطاب مؤدبانه به یک نفر از صورت «Lei» استفاده می‌کنیم. در «Mi scusi» و «Giri a sinistra» شکل فعل مؤدبانه است و خودِ «Lei» در جمله نمی‌آید.",
+     "examplesFr": [
+      "Mi scusi, dov'è la stazione?",
+      "Giri a sinistra."
+     ],
+     "noteId": "pronomi-soggetto"
+    },
+    {
+     "tipFa": "وقتی «a» پیش از «il» می‌آید، این دو به هم می‌پیوندند و «al» می‌شوند. «al semaforo» یعنی «کنار چراغ راهنمایی».",
+     "examplesFr": [
+      "fino al semaforo",
+      "al semaforo"
+     ],
+     "noteId": "preposizioni-articolate"
+    }
+   ],
+   "resourceTags": [
+    "travel",
+    "transport"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere come arrivare alla stazione.",
+     "So capire indicazioni semplici."
+    ],
+    "goals": [
+     "ask_where_a_place_is",
+     "follow_directions"
+    ],
+    "reviewOf": [
+     "it.a1.greeting"
+    ],
+    "production": {
+     "promptFr": "Chiedi a una persona come arrivare alla stazione e se è lontana.",
+     "promptFa": "از کسی بپرسید چطور به ایستگاه قطار بروید و آیا ایستگاه دور است.",
+     "sampleAnswer": "Mi scusi, come posso arrivare alla stazione? È lontana?",
+     "checklistFr": [
+      "Comincia con Mi scusi.",
+      "Chiedi come arrivare alla stazione.",
+      "Chiedi se è lontana."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Quanti minuti ci vogliono a piedi?",
+     "options": {
+      "a": "Due",
+      "b": "Dieci",
+      "c": "Cinque"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Sofia": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Wavy chestnut hair to the shoulders, medium build, red jacket and jeans"
+    },
+    "Matteo": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Sandy hair brushed back, lanky, blue denim shirt and black trousers"
+    }
+   }
+  },
+  {
+   "id": "it.a1.morning",
+   "targetLanguage": "it",
+   "titleFr": "Prima di andare al lavoro",
+   "objectiveFr": "Parla delle tue abitudini al mattino.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Elena",
+     "french": "A che ora ti alzi di solito?",
+     "persian": "معمولاً چه ساعتی از رختخواب بلند می‌شوی؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Paolo",
+     "french": "Mi alzo alle sette. E tu?",
+     "persian": "ساعت هفت از رختخواب بلند می‌شوم. تو چطور؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Elena",
+     "french": "Io mi alzo alle sei e mezza.",
+     "persian": "من ساعت شش‌ونیم از رختخواب بلند می‌شوم.",
+     "image": "images/it/a1/it.a1.morning-2.webp"
+    },
+    {
+     "id": "t4",
+     "speaker": "Paolo",
+     "french": "Che cosa mangi a colazione?",
+     "persian": "برای صبحانه چه می‌خوری؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Elena",
+     "french": "Mangio uno yogurt. E tu?",
+     "persian": "ماست می‌خورم. تو چطور؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Paolo",
+     "french": "Io mangio pane tostato.",
+     "persian": "من نان برشته می‌خورم."
+    },
+    {
+     "id": "t7",
+     "speaker": "Elena",
+     "french": "Come vai al lavoro?",
+     "persian": "چطور به محل کار می‌روی؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Paolo",
+     "french": "Vado in autobus.",
+     "persian": "با اتوبوس می‌روم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "di solito",
+     "persian": "معمولاً"
+    },
+    {
+     "french": "mi alzo",
+     "persian": "از رختخواب بلند می‌شوم"
+    },
+    {
+     "french": "alle sei e mezza",
+     "persian": "ساعت شش‌ونیم"
+    },
+    {
+     "french": "a colazione",
+     "persian": "برای صبحانه"
+    },
+    {
+     "french": "in autobus",
+     "persian": "با اتوبوس"
+    }
+   ],
+   "usageNoteFa": "برای گفتن اینکه با چه وسیله‌ای به محل کار می‌روید، می‌توانید از عبارت‌هایی مثل «in autobus» یا «in metro» استفاده کنید.",
+   "questions": [
+    {
+     "id": "it.a1.morning.q1",
+     "exercise": {
+      "id": "it.a1.morning.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص ساعت بلند شدن پائولو"
+      },
+      "stimulus": "Elena: A che ora ti alzi di solito?\nPaolo: Mi alzo alle sette. E tu?",
+      "prompt": {
+       "fr": "A che ora si alza Paolo?",
+       "fa": "پائولو چه ساعتی از رختخواب بلند می‌شود؟"
+      },
+      "options": {
+       "a": "Alle sette",
+       "b": "Alle otto",
+       "c": "Alle sei"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Mi alzo alle sette.",
+      "feedback": {
+       "fa": "پائولو ساعت هفت از رختخواب بلند می‌شود."
+      },
+      "distractorFeedback": {
+       "b": "پائولو می‌گوید ساعت هفت.",
+       "c": "«alle sette» یعنی ساعت هفت."
+      }
+     }
+    },
+    {
+     "id": "it.a1.morning.q2",
+     "exercise": {
+      "id": "it.a1.morning.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص ساعت بلند شدن النا"
+      },
+      "stimulus": "Paolo: Mi alzo alle sette. E tu?\nElena: Io mi alzo alle sei e mezza.",
+      "prompt": {
+       "fr": "A che ora si alza Elena?",
+       "fa": "النا چه ساعتی از رختخواب بلند می‌شود؟"
+      },
+      "options": {
+       "a": "Alle sette",
+       "b": "Alle sei",
+       "c": "Alle sei e mezza"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Io mi alzo alle sei e mezza.",
+      "feedback": {
+       "fa": "النا ساعت شش‌ونیم از رختخواب بلند می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "ساعت هفت زمانی است که پائولو از رختخواب بلند می‌شود.",
+       "b": "النا می‌گوید «alle sei e mezza»، یعنی ساعت شش‌ونیم."
+      }
+     }
+    },
+    {
+     "id": "it.a1.morning.q3",
+     "exercise": {
+      "id": "it.a1.morning.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص صبحانهٔ النا"
+      },
+      "stimulus": "Paolo: Che cosa mangi a colazione?\nElena: Mangio uno yogurt. E tu?",
+      "prompt": {
+       "fr": "Che cosa mangia Elena a colazione?",
+       "fa": "النا برای صبحانه چه می‌خورد؟"
+      },
+      "options": {
+       "a": "Pane tostato",
+       "b": "Uno yogurt",
+       "c": "Una mela"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Mangio uno yogurt.",
+      "feedback": {
+       "fa": "النا برای صبحانه ماست می‌خورد."
+      },
+      "distractorFeedback": {
+       "a": "پائولو نان برشته می‌خورد. النا ماست می‌خورد.",
+       "c": "در گفت‌وگو گفته می‌شود النا ماست می‌خورد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.morning.q4",
+     "exercise": {
+      "id": "it.a1.morning.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص وسیلهٔ رفت‌وآمد پائولو"
+      },
+      "stimulus": "Elena: Come vai al lavoro?\nPaolo: Vado in autobus.",
+      "prompt": {
+       "fr": "Come va Paolo al lavoro?",
+       "fa": "پائولو چطور به محل کار می‌رود؟"
+      },
+      "options": {
+       "a": "In autobus",
+       "b": "A piedi",
+       "c": "In metro"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Vado in autobus.",
+      "feedback": {
+       "fa": "پائولو با اتوبوس به محل کار می‌رود."
+      },
+      "distractorFeedback": {
+       "b": "پائولو می‌گوید با اتوبوس می‌رود.",
+       "c": "وسیله‌ای که پائولو نام می‌برد اتوبوس است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.morning.q5",
+     "exercise": {
+      "id": "it.a1.morning.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل «alzarsi» برای «io»"
+      },
+      "stimulus": "Io mi ___ alle sei e mezza.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "alzi",
+       "b": "alzo",
+       "c": "alza"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Io mi ___ alle sei e mezza.",
+      "feedback": {
+       "fa": "النا دربارهٔ خودش حرف می‌زند و می‌گوید «mi alzo»."
+      },
+      "distractorFeedback": {
+       "a": "با «tu» می‌گوییم «ti alzi». اینجا النا دربارهٔ خودش حرف می‌زند.",
+       "c": "«si alza» برای سوم‌شخص مفرد است. با «io» می‌گوییم «mi alzo»."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.morning.q6",
+     "reorder": {
+      "id": "it.a1.morning.q6",
+      "sentence": "Vado in autobus.",
+      "tokens": [
+       "autobus.",
+       "Vado",
+       "in"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.morning.webp",
+   "grammarNoteIds": [
+    "verbi-riflessivi",
+    "ora-e-data"
+   ],
+   "unitId": "it.a1.u2",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه خودتان از رختخواب بلند می‌شوید، می‌گویید «mi alzo». وقتی از طرف مقابل می‌پرسید، می‌گویید «ti alzi».",
+     "examplesFr": [
+      "Mi alzo alle sette.",
+      "A che ora ti alzi di solito?"
+     ],
+     "noteId": "verbi-riflessivi"
+    },
+    {
+     "tipFa": "برای گفتن ساعت انجام کاری، برای ساعت یک از «all’una» و برای ساعت‌های دیگر از «alle» استفاده می‌کنیم. «e mezza» یعنی «و نیم».",
+     "examplesFr": [
+      "alle sette",
+      "alle sei e mezza"
+     ],
+     "noteId": "ora-e-data"
+    }
+   ],
+   "resourceTags": [
+    "time",
+    "food",
+    "work"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire a che ora mi alzo.",
+     "So dire che cosa mangio a colazione e come vado al lavoro."
+    ],
+    "goals": [
+     "talk_about_daily_routine",
+     "say_when_i_do_routine_activities"
+    ],
+    "reviewOf": [
+     "it.a1.cafe"
+    ],
+    "production": {
+     "promptFr": "Parla con un amico. Di' a che ora ti alzi, che cosa mangi a colazione e come vai al lavoro. Chiedi se uscite insieme.",
+     "promptFa": "با یکی از دوستانتان صحبت کنید. بگویید چه ساعتی از رختخواب بلند می‌شوید، برای صبحانه چه می‌خورید و چطور به محل کار می‌روید. از او بپرسید آیا با هم از خانه بیرون می‌روید.",
+     "sampleAnswer": "Mi alzo alle otto. A colazione mangio pane e formaggio. Vado al lavoro in metro. Usciamo insieme?",
+     "checklistFr": [
+      "Di' a che ora ti alzi.",
+      "Parla della tua colazione.",
+      "Di' come vai al lavoro.",
+      "Chiedi se uscite insieme."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Che cosa mangia Paolo a colazione?",
+     "options": {
+      "a": "Uno yogurt",
+      "b": "Pane tostato",
+      "c": "Una mela"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Elena": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Black hair in a high bun, athletic, teal sweater and dark jeans"
+    },
+    "Paolo": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short dark hair with a receding hairline, heavyset, grey blazer and blue shirt"
+    }
+   }
+  },
+  {
+   "id": "it.a1.farmacia",
+   "targetLanguage": "it",
+   "titleFr": "Una farmacia qui vicino",
+   "objectiveFr": "Chiedi se c'è una farmacia qui vicino e dove si trova.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Rosa",
+     "french": "Mi scusi, c'è una farmacia qui vicino?",
+     "persian": "ببخشید، این نزدیکی داروخانه‌ای هست؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Carlo",
+     "french": "Sì, proprio qui in Piazza Maggiore.",
+     "persian": "بله، همین‌جا در میدان ماجوره است."
+    },
+    {
+     "id": "t3",
+     "speaker": "Rosa",
+     "french": "Ah, io vedo solo il bar.",
+     "persian": "آهان، من فقط کافه را می‌بینم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Carlo",
+     "french": "Vede la croce verde sotto il portico?",
+     "persian": "آن صلیب سبز را زیر رواق می‌بینید؟",
+     "image": "images/it/a1/it.a1.farmacia-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Rosa",
+     "french": "Quella là, dall'altra parte della piazza?",
+     "persian": "همان‌جا، آن طرف میدان؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Carlo",
+     "french": "Sì, la farmacia è proprio lì.",
+     "persian": "بله، داروخانه درست همان‌جاست."
+    },
+    {
+     "id": "t7",
+     "speaker": "Rosa",
+     "french": "Ah, ora la vedo! Grazie mille!",
+     "persian": "آهان، حالا می‌بینمش! خیلی ممنون!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Carlo",
+     "french": "Prego, buona giornata!",
+     "persian": "خواهش می‌کنم، روز خوبی داشته باشید!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "una farmacia",
+     "persian": "یک داروخانه"
+    },
+    {
+     "french": "qui vicino",
+     "persian": "همین نزدیکی"
+    },
+    {
+     "french": "la croce verde",
+     "persian": "صلیب سبز"
+    },
+    {
+     "french": "sotto il portico",
+     "persian": "زیر رواق"
+    },
+    {
+     "french": "dall'altra parte della piazza",
+     "persian": "آن طرف میدان"
+    }
+   ],
+   "usageNoteFa": "در ایتالیا معمولاً می‌توانید داروخانه را از روی صلیب سبز بالای ورودی آن پیدا کنید.",
+   "questions": [
+    {
+     "id": "it.a1.farmacia.q1",
+     "exercise": {
+      "id": "it.a1.farmacia.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص جایی که روزا دنبالش می‌گردد"
+      },
+      "stimulus": "Rosa: Mi scusi, c'è una farmacia qui vicino?",
+      "prompt": {
+       "fr": "Che cosa cerca Rosa?",
+       "fa": "روزا دنبال چه جایی می‌گردد؟"
+      },
+      "options": {
+       "a": "Un bar",
+       "b": "Una farmacia",
+       "c": "Una banca"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "una farmacia",
+      "feedback": {
+       "fa": "روزا می‌پرسد این نزدیکی داروخانه‌ای هست یا نه."
+      },
+      "distractorFeedback": {
+       "a": "روزا می‌پرسد آیا این نزدیکی داروخانه‌ای هست. «bar» یعنی کافه.",
+       "c": "«farmacia» یعنی داروخانه. بانک می‌شود «banca»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.farmacia.q2",
+     "exercise": {
+      "id": "it.a1.farmacia.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص نام میدان"
+      },
+      "stimulus": "Rosa: Mi scusi, c'è una farmacia qui vicino?\nCarlo: Sì, proprio qui in Piazza Maggiore.",
+      "prompt": {
+       "fr": "Dov'è la farmacia?",
+       "fa": "داروخانه کجاست؟"
+      },
+      "options": {
+       "a": "In Piazza Maggiore",
+       "b": "In Piazza Verdi",
+       "c": "In Piazza San Francesco"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "in Piazza Maggiore",
+      "feedback": {
+       "fa": "کارلو می‌گوید داروخانه همین‌جا در میدان ماجوره است."
+      },
+      "distractorFeedback": {
+       "b": "کارلو می‌گوید داروخانه در میدان ماجوره است.",
+       "c": "در جواب کارلو نام میدان «Piazza Maggiore» است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.farmacia.q3",
+     "exercise": {
+      "id": "it.a1.farmacia.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص نشانهٔ داروخانه"
+      },
+      "stimulus": "Rosa: Ah, io vedo solo il bar.\nCarlo: Vede la croce verde sotto il portico?",
+      "prompt": {
+       "fr": "Che cosa indica Carlo?",
+       "fa": "کارلو چه چیزی را نشان می‌دهد؟"
+      },
+      "options": {
+       "a": "Il bar",
+       "b": "Una porta verde",
+       "c": "La croce verde"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "la croce verde",
+      "feedback": {
+       "fa": "کارلو صلیب سبز زیر رواق را نشان می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "روزا می‌گوید فقط کافه را می‌بیند. کارلو به صلیب سبز اشاره می‌کند.",
+       "b": "«croce» یعنی صلیب. کارلو از صلیب سبز حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.farmacia.q4",
+     "exercise": {
+      "id": "it.a1.farmacia.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص جای نشانه نسبت به میدان"
+      },
+      "stimulus": "Carlo: Vede la croce verde sotto il portico?\nRosa: Quella là, dall'altra parte della piazza?\nCarlo: Sì, la farmacia è proprio lì.",
+      "prompt": {
+       "fr": "Dov'è la croce verde?",
+       "fa": "صلیب سبز کجاست؟"
+      },
+      "options": {
+       "a": "In mezzo alla piazza",
+       "b": "Dall'altra parte della piazza",
+       "c": "Da questa parte della piazza"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "dall'altra parte della piazza",
+      "feedback": {
+       "fa": "روزا به آن طرف میدان اشاره می‌کند و کارلو حرفش را تأیید می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "«in mezzo» یعنی وسط. روزا می‌گوید آن طرف میدان.",
+       "c": "«da questa parte» یعنی این طرف. روزا می‌گوید «dall'altra parte»، یعنی آن طرف."
+      }
+     }
+    },
+    {
+     "id": "it.a1.farmacia.q5",
+     "exercise": {
+      "id": "it.a1.farmacia.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب فعل مناسب برای پرسیدن اینکه آیا داروخانه‌ای در نزدیکی هست"
+      },
+      "stimulus": "Mi scusi, ___ una farmacia qui vicino?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "c'è",
+       "b": "ci sono",
+       "c": "ci siamo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "una farmacia",
+      "feedback": {
+       "fa": "«una farmacia» مفرد است، پس می‌گوییم «c’è una farmacia»."
+      },
+      "distractorFeedback": {
+       "b": "«ci sono» برای جمع است، مثل «ci sono due farmacie».",
+       "c": "«ci siamo» به ما اشاره دارد. برای یک داروخانه از «c’è» استفاده می‌کنیم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.farmacia.q6",
+     "reorder": {
+      "id": "it.a1.farmacia.q6",
+      "sentence": "Prego, buona giornata!",
+      "tokens": [
+       "giornata!",
+       "Prego,",
+       "buona"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.farmacia.webp",
+   "grammarNoteIds": [
+    "ce-e-ci-sono",
+    "domande"
+   ],
+   "unitId": "it.a1.u2",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه چیزی در جایی هست، برای مفرد از «c’è» و برای جمع از «ci sono» استفاده می‌کنیم.",
+     "examplesFr": [
+      "C'è una farmacia qui vicino.",
+      "Ci sono due farmacie in piazza."
+     ],
+     "noteId": "ce-e-ci-sono"
+    },
+    {
+     "tipFa": "برای پرسیدن سؤالی که جوابش بله یا نه است، می‌توانید ترتیب واژه‌ها را حفظ کنید و در پایان جمله صدایتان را بالا ببرید.",
+     "examplesFr": [
+      "C'è una farmacia qui vicino.",
+      "C'è una farmacia qui vicino?"
+     ],
+     "noteId": "domande"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "travel"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere se c'è una farmacia qui vicino.",
+     "So capire dove si trova la farmacia."
+    ],
+    "goals": [
+     "ask_about_nearby_services",
+     "locate_a_place_by_landmarks"
+    ],
+    "reviewOf": [
+     "it.a1.directions"
+    ],
+    "production": {
+     "promptFr": "Chiedi a una persona se c'è una banca qui vicino. Chiedi se è sotto il portico.",
+     "promptFa": "از کسی بپرسید این نزدیکی بانکی هست یا نه. بعد بپرسید آیا بانک زیر رواق است.",
+     "sampleAnswer": "Mi scusi, c'è una banca qui vicino? È sotto il portico?",
+     "checklistFr": [
+      "Comincia con Mi scusi.",
+      "Chiedi se c'è una banca qui vicino.",
+      "Chiedi se è sotto il portico."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3"
+     ],
+     "promptFr": "Che cosa vede Rosa?",
+     "options": {
+      "a": "La farmacia",
+      "b": "La croce verde",
+      "c": "Il bar"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Rosa": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver curls cut short, round build, purple cardigan and plaid skirt"
+    },
+    "Carlo": {
+     "gender": "male",
+     "age": "senior",
+     "look": "White hair at the temples and grey moustache, tall and lean, brown vest and checked shirt"
+    }
+   }
+  }
+ ]
+}

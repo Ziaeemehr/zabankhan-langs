@@ -1,0 +1,20 @@
+{
+ "unit": "ru.a1.u1",
+ "round": 2,
+ "findings": [
+  {
+   "id": "ru.a1.cafe.t6",
+   "severity": "major",
+   "problem": "The waiter only says «Вот, пожалуйста», while the curriculum says he brings the apple pie and water. The scene does not confirm that the order was delivered.",
+   "fix": "Changed the handoff to «Вот ваш пирог и вода» and updated the Persian translation to name both items.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.name.t3",
+   "severity": "minor",
+   "problem": "«Сейчас напишу» refers to an unstated object and occurs before the question asking how the name is spelled, making the exchange illogical.",
+   "fix": "Removed the premature writing claim and retained the question «Как пишется ваше имя?»; updated the question stimulus and gap stimulus that quoted the line.",
+   "open": false
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "unit": "it.a1.u4",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.pesche.t8",
+   "severity": "minor",
+   "problem": "Lucia decides on three peaches without asking how many Filippo wants.",
+   "fix": "Made the quantity a suggestion and updated the question, evidence and feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pesche.q4",
+   "severity": "minor",
+   "problem": "The Persian distractor feedback attributes the translation of tre to Lucia.",
+   "fix": "Separated the spoken word from its meaning.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pesche",
+   "severity": "minor",
+   "problem": "The Persian demonstrative tip assigns grammatical gender to objects.",
+   "fix": "Tied the forms to feminine plural nouns and explained the distance contrast.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pane.t6",
+   "severity": "major",
+   "problem": "Two small coppie cannot plausibly total 500 grams when 250 grams is the upper end of the range for one loaf.",
+   "fix": "Kept the two small loaves and added a bread roll to reach 500 grams. Updated the translation, weight question, evidence and number example.",
+   "open": false
+  },
+  {
+   "id": "it.a1.u4.assessment.application",
+   "severity": "major",
+   "problem": "The assessment treats the two coppie alone as the full half kilo.",
+   "fix": "Asked for the combined price including the roll and revised the Persian feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pane.q2",
+   "severity": "minor",
+   "problem": "The Persian feedback for two uses an awkward literal construction.",
+   "fix": "Explained what Enzo counts in idiomatic Persian.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pane",
+   "severity": "minor",
+   "problem": "The Persian spelling of the bread name omits the doubled consonant in coppia and leaves the stressed vowel in ferrarese unclear.",
+   "fix": "Standardized the spelling of the bread name in the dialogue, vocabulary and questions.",
+   "open": false
+  },
+  {
+   "id": "it.a1.giacca",
+   "severity": "minor",
+   "problem": "The jacket vocabulary entry uses a demonstrative where the requested noun chunk needs an article.",
+   "fix": "Used la giacca from t4 and adjusted its Persian gloss.",
+   "open": false
+  },
+  {
+   "id": "it.a1.giacca",
+   "severity": "minor",
+   "problem": "The Persian production prompt uses an awkward imperative for requesting a larger size.",
+   "fix": "Rephrased the request as a question to the seller.",
+   "open": false
+  },
+  {
+   "id": "it.a1.giacca",
+   "severity": "minor",
+   "problem": "Clothing is outside the supplied common topics and the Italian pack tags.",
+   "fix": "Kept shopping as the lesson topic.",
+   "open": false
+  }
+ ]
+}

@@ -1,0 +1,1144 @@
+{
+ "unit": {
+  "id": "it.a1.u3",
+  "level": "A1",
+  "titleFr": "La famiglia e la scuola",
+  "titleFa": "خانواده و مدرسه",
+  "order": 3,
+  "cover": "family",
+  "file": "a1/it.a1.u3.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u3.review.application",
+    "exercise": {
+     "id": "it.a1.u3.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "تشخیص نسبت خانوادگی و سن فرد در عکس"
+     },
+     "stimulus": "Nina: Quello lì è il mio papà?\nCarlo: No, è mio fratello Bruno.\nNina: Ma ha gli occhi di papà!\nCarlo: Sì, e qui ha solo vent’anni.",
+     "prompt": {
+      "fr": "Chi è il ragazzo nella foto e quanti anni ha?",
+      "fa": "جوان توی عکس کیست و چند سال دارد؟"
+     },
+     "options": {
+      "a": "Il papà di Nina, vent’anni",
+      "b": "Il fratello di Carlo, vent’anni",
+      "c": "Il fratello di Carlo, trent’anni"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "è mio fratello Bruno.\nNina: Ma ha gli occhi di papà!\nCarlo: Sì, e qui ha solo vent’anni.",
+     "feedback": {
+      "fa": "کارلو می‌گوید جوان توی عکس برادرش برونوست. برونو آن موقع فقط بیست سال داشته است."
+     },
+     "distractorFeedback": {
+      "a": "نینا فکر می‌کند جوان توی عکس بابایش است، اما کارلو او را برادر خودش معرفی می‌کند.",
+      "c": "نسبت خانوادگی درست است. «vent’anni» یعنی بیست سال."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u3.assessment.application",
+    "exercise": {
+     "id": "it.a1.u3.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "تشخیص کسی که به دنبال ویولا می‌آید و ساعت پایان کار او"
+     },
+     "stimulus": "Viola: Papà, a mezzogiorno viene la zia, vero?\nDavide: Oggi resti a scuola per il pranzo.\nViola: E dopo chi viene a prendermi?\nDavide: Oggi vengo io a prenderti!\nViola: Ma tu lavori fino a tardi!\nDavide: Io oggi finisco di lavorare alle quattro.",
+     "prompt": {
+      "fr": "Chi viene a prendere Viola oggi e a che ora finisce di lavorare?",
+      "fa": "امروز چه کسی می‌آید دنبال ویولا و کارش چه ساعتی تمام می‌شود؟"
+     },
+     "options": {
+      "a": "La zia, a mezzogiorno",
+      "b": "Il papà, a mezzogiorno",
+      "c": "Il papà, alle quattro"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Davide: Oggi vengo io a prenderti!\nViola: Ma tu lavori fino a tardi!\nDavide: Io oggi finisco di lavorare alle quattro.",
+     "feedback": {
+      "fa": "پدر ویولا خودش می‌آید دنبالش و کارش ساعت چهار تمام می‌شود."
+     },
+     "distractorFeedback": {
+      "a": "ویولا اول فکر می‌کند عمه‌اش ظهر می‌آید. پدرش می‌گوید خودش می‌آید و ساعت چهار کارش تمام می‌شود.",
+      "b": "پدر ویولا خودش می‌آید. «alle quattro» یعنی ساعت چهار."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.foto",
+   "targetLanguage": "it",
+   "titleFr": "Chi è nella foto?",
+   "objectiveFr": "Presenta un familiare e di’ quanti anni ha.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Nina",
+     "french": "Nonno, guarda questa foto!",
+     "persian": "بابابزرگ، این عکس رو ببین!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Carlo",
+     "french": "Ah, la casa di Parma!",
+     "persian": "آهان، خونهٔ پارما!"
+    },
+    {
+     "id": "t3",
+     "speaker": "Nina",
+     "french": "Quello lì è il mio papà?",
+     "persian": "اون پسره بابای منه؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Carlo",
+     "french": "No, è mio fratello Bruno.",
+     "persian": "نه، اون برادرم برونوئه.",
+     "image": "images/it/a1/it.a1.foto-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Nina",
+     "french": "Ma ha gli occhi di papà!",
+     "persian": "ولی چشماش مثل چشمای باباست!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Carlo",
+     "french": "Sì, e qui ha solo vent’anni.",
+     "persian": "آره، تازه اینجا فقط بیست سالشه."
+    },
+    {
+     "id": "t7",
+     "speaker": "Nina",
+     "french": "E tu, nonno, dove sei?",
+     "persian": "پس تو کجایی، بابابزرگ؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Carlo",
+     "french": "Sono dietro la macchina fotografica!",
+     "persian": "من پشت دوربینم!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "guarda questa foto",
+     "persian": "این عکس را ببین"
+    },
+    {
+     "french": "il mio papà",
+     "persian": "بابای من"
+    },
+    {
+     "french": "gli occhi di papà",
+     "persian": "چشم‌های بابا"
+    },
+    {
+     "french": "ha solo vent’anni",
+     "persian": "فقط بیست سال دارد"
+    },
+    {
+     "french": "la macchina fotografica",
+     "persian": "دوربین عکاسی"
+    }
+   ],
+   "usageNoteFa": "در خانواده، بچه‌ها معمولاً پدربزرگشان را «Nonno» صدا می‌زنند و با او خودمانی حرف می‌زنند.",
+   "questions": [
+    {
+     "id": "it.a1.foto.q1",
+     "exercise": {
+      "id": "it.a1.foto.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص حدس نینا دربارهٔ عکس"
+      },
+      "stimulus": "Nina: Quello lì è il mio papà?",
+      "prompt": {
+       "fr": "Secondo Nina, chi è il ragazzo nella foto?",
+       "fa": "نینا فکر می‌کند چه کسی را در عکس می‌بیند؟"
+      },
+      "options": {
+       "a": "Il nonno",
+       "b": "Il fratello",
+       "c": "Il papà"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "il mio papà",
+      "feedback": {
+       "fa": "نینا فکر می‌کند جوان توی عکس بابایش است."
+      },
+      "distractorFeedback": {
+       "a": "نینا می‌پرسد آیا جوان توی عکس بابایش است.",
+       "b": "نینا می‌گوید «il mio papà»، یعنی بابای من."
+      }
+     }
+    },
+    {
+     "id": "it.a1.foto.q2",
+     "exercise": {
+      "id": "it.a1.foto.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص نسبت برونو با کارلو"
+      },
+      "stimulus": "Nina: Quello lì è il mio papà?\nCarlo: No, è mio fratello Bruno.",
+      "prompt": {
+       "fr": "Chi è Bruno per Carlo?",
+       "fa": "برونو چه نسبتی با کارلو دارد؟"
+      },
+      "options": {
+       "a": "È suo fratello.",
+       "b": "È suo figlio.",
+       "c": "È suo padre."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "è mio fratello Bruno",
+      "feedback": {
+       "fa": "کارلو می‌گوید برونو برادرش است."
+      },
+      "distractorFeedback": {
+       "b": "پسر می‌شود «figlio». کارلو می‌گوید «fratello».",
+       "c": "کارلو برونو را برادر خودش معرفی می‌کند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.foto.q3",
+     "exercise": {
+      "id": "it.a1.foto.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "هماهنگ کردن صفت ملکی با نام عضو خانواده"
+      },
+      "stimulus": "No, è ___ fratello Bruno.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "mia",
+       "b": "mio",
+       "c": "miei"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "fratello Bruno",
+      "feedback": {
+       "fa": "«fratello» مذکر و مفرد است، پس «mio» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«mia» برای اسم مؤنث مفرد است، مثل «mia sorella».",
+       "c": "«miei» با اسم مذکر جمع می‌آید، مثل «i miei fratelli»."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.foto.q4",
+     "exercise": {
+      "id": "it.a1.foto.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن سن برونو در عکس"
+      },
+      "stimulus": "Nina: Ma ha gli occhi di papà!\nCarlo: Sì, e qui ha solo vent’anni.",
+      "prompt": {
+       "fr": "Quanti anni ha Bruno nella foto?",
+       "fa": "برونو در این عکس چند سال دارد؟"
+      },
+      "options": {
+       "a": "Diciotto",
+       "b": "Trenta",
+       "c": "Venti"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "vent’anni",
+      "feedback": {
+       "fa": "«vent’anni» یعنی بیست سال."
+      },
+      "distractorFeedback": {
+       "a": "هجده می‌شود «diciotto». کارلو می‌گوید «vent’anni».",
+       "b": "سی می‌شود «trenta». برونو در این عکس بیست سال دارد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.foto.q5",
+     "exercise": {
+      "id": "it.a1.foto.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل برای گفتن سن"
+      },
+      "stimulus": "Sì, e qui ___ solo vent’anni.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "ha",
+       "b": "avere",
+       "c": "avuto"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "solo vent’anni",
+      "feedback": {
+       "fa": "برای گفتن سن برونو از «ha» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "b": "«avere» مصدر است. اینجا به شکل سوم شخص مفرد فعل در زمان حال نیاز داریم.",
+       "c": "«avuto» به‌تنهایی فعل زمان حال نیست. برای گفتن سن برونو در عکس می‌گوییم «ha»."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.foto.q6",
+     "reorder": {
+      "id": "it.a1.foto.q6",
+      "sentence": "Sono dietro la macchina fotografica!",
+      "tokens": [
+       "macchina",
+       "Sono",
+       "fotografica!",
+       "la",
+       "dietro"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.foto.webp",
+   "grammarNoteIds": [
+    "possessivi",
+    "verbo-avere",
+    "numeri-cardinali"
+   ],
+   "unitId": "it.a1.u3",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "با نام بیشتر اعضای خانواده در حالت مفرد، پیش از صفت ملکی حرف تعریف نمی‌آید. در گفتار صمیمی «il mio papà» هم رایج است.",
+     "examplesFr": [
+      "È mio fratello.",
+      "È il mio papà?"
+     ],
+     "noteId": "possessivi"
+    },
+    {
+     "tipFa": "برای گفتن سن از فعل «avere» استفاده می‌کنیم. برای سوم شخص مفرد می‌گوییم «ha».",
+     "examplesFr": [
+      "Bruno ha vent’anni.",
+      "Nina ha otto anni."
+     ],
+     "noteId": "verbo-avere"
+    },
+    {
+     "tipFa": "عدد «venti» یعنی بیست. در ترکیب «vent’anni» حرف آخر آن حذف می‌شود.",
+     "examplesFr": [
+      "venti libri",
+      "vent’anni"
+     ],
+     "noteId": "numeri-cardinali"
+    }
+   ],
+   "resourceTags": [
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire chi è una persona della mia famiglia.",
+     "So dire quanti anni ha."
+    ],
+    "goals": [
+     "identify_family_members",
+     "say_how_old_a_relative_is"
+    ],
+    "reviewOf": [
+     "it.a1.greeting",
+     "it.a1.cognome"
+    ],
+    "production": {
+     "promptFr": "Mostra una foto di famiglia. Di’ chi è la persona nella foto, come si chiama e quanti anni ha.",
+     "promptFa": "یک عکس خانوادگی نشان بدهید. بگویید شخص توی عکس چه نسبتی با شما دارد، اسمش چیست و چند سال دارد.",
+     "sampleAnswer": "Questo è mio fratello Luca. Ha vent’anni.",
+     "checklistFr": [
+      "Di’ chi è.",
+      "Di’ il suo nome.",
+      "Di’ la sua età."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Dov’è Carlo?",
+     "options": {
+      "a": "Accanto a Bruno",
+      "b": "Dietro la macchina fotografica",
+      "c": "Davanti alla casa"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Nina": {
+     "gender": "female",
+     "age": "child",
+     "look": "Two dark braids, small and sturdy, yellow overalls and striped T-shirt"
+    },
+    "Carlo": {
+     "gender": "male",
+     "age": "senior",
+     "look": "White hair at the temples and grey moustache, tall and lean, brown vest and checked shirt"
+    }
+   }
+  },
+  {
+   "id": "it.a1.zaini",
+   "targetLanguage": "it",
+   "titleFr": "Due zaini blu",
+   "objectiveFr": "Conta gli zaini e riconosci il tuo dal nome.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Leo",
+     "french": "Mamma, sulla panchina ci sono due zaini blu!",
+     "persian": "مامان، روی نیمکت دو تا کوله‌پشتی آبی هست!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Elena",
+     "french": "Già, e sono tutti e due uguali!",
+     "persian": "آره، تازه هر دوشون عین همن!"
+    },
+    {
+     "id": "t3",
+     "speaker": "Leo",
+     "french": "Come faccio a trovare il mio?",
+     "persian": "چطوری مال خودمو پیدا کنم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Elena",
+     "french": "Guarda le etichette con i nomi.",
+     "persian": "به برچسب‌هایی که اسم‌ها روشونه نگاه کن.",
+     "image": "images/it/a1/it.a1.zaini-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Leo",
+     "french": "Su questo c’è scritto Marta.",
+     "persian": "روی این یکی نوشته مارتا."
+    },
+    {
+     "id": "t6",
+     "speaker": "Elena",
+     "french": "E qui c’è scritto Leo!",
+     "persian": "و اینجا نوشته لئو!"
+    },
+    {
+     "id": "t7",
+     "speaker": "Leo",
+     "french": "Prendo il mio zaino!",
+     "persian": "کوله‌پشتی خودمو برمی‌دارم!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Elena",
+     "french": "Andiamo, la maestra ci aspetta!",
+     "persian": "بریم، خانم معلم منتظرمونه!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "la panchina",
+     "persian": "نیمکت"
+    },
+    {
+     "french": "il mio zaino",
+     "persian": "کوله‌پشتی من"
+    },
+    {
+     "french": "le etichette",
+     "persian": "برچسب‌ها"
+    },
+    {
+     "french": "i nomi",
+     "persian": "اسم‌ها"
+    },
+    {
+     "french": "c’è scritto",
+     "persian": "نوشته شده"
+    }
+   ],
+   "usageNoteFa": "برای خواندن نوشتهٔ روی برچسب می‌توانید از «c’è scritto» استفاده کنید. مثلاً «C’è scritto Marta» یعنی «نوشته مارتا».",
+   "questions": [
+    {
+     "id": "it.a1.zaini.q1",
+     "exercise": {
+      "id": "it.a1.zaini.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "شمردن کوله‌پشتی‌های روی نیمکت"
+      },
+      "stimulus": "Leo: Mamma, sulla panchina ci sono due zaini blu!",
+      "prompt": {
+       "fr": "Quanti zaini ci sono sulla panchina?",
+       "fa": "روی نیمکت چند کوله‌پشتی هست؟"
+      },
+      "options": {
+       "a": "Uno",
+       "b": "Due",
+       "c": "Tre"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "due zaini blu",
+      "feedback": {
+       "fa": "لئو می‌گوید روی نیمکت دو کوله‌پشتی آبی هست."
+      },
+      "distractorFeedback": {
+       "a": "«due» یعنی دو. برای یک کوله‌پشتی می‌گوییم «uno zaino».",
+       "c": "لئو می‌گوید «due»، یعنی دو."
+      }
+     }
+    },
+    {
+     "id": "it.a1.zaini.q2",
+     "exercise": {
+      "id": "it.a1.zaini.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص راه پیدا کردن کوله‌پشتی"
+      },
+      "stimulus": "Leo: Come faccio a trovare il mio?\nElena: Guarda le etichette con i nomi.",
+      "prompt": {
+       "fr": "Che cosa deve guardare Leo?",
+       "fa": "لئو باید به چه چیزی نگاه کند؟"
+      },
+      "options": {
+       "a": "Le tasche",
+       "b": "I colori",
+       "c": "Le etichette"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Guarda le etichette",
+      "feedback": {
+       "fa": "النا از لئو می‌خواهد به برچسب‌ها نگاه کند."
+      },
+      "distractorFeedback": {
+       "a": "«tasche» یعنی جیب‌ها. النا از برچسب‌ها حرف می‌زند.",
+       "b": "النا از لئو می‌خواهد به برچسب‌هایی نگاه کند که اسم‌ها روی آن‌ها نوشته شده‌اند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.zaini.q3",
+     "exercise": {
+      "id": "it.a1.zaini.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب صورت جمع اسم بعد از عدد"
+      },
+      "stimulus": "Mamma, sulla panchina ci sono due ___ blu!",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "zaini",
+       "b": "zaino",
+       "c": "zaina"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "due ___ blu",
+      "feedback": {
+       "fa": "بعد از «due» صورت جمع «zaini» می‌آید."
+      },
+      "distractorFeedback": {
+       "b": "«zaino» مفرد است. لئو از دو کوله‌پشتی حرف می‌زند.",
+       "c": "جمع «zaino» به «i» ختم می‌شود. شکل درست «zaini» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.zaini.q4",
+     "exercise": {
+      "id": "it.a1.zaini.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص کوله‌پشتی لئو از روی اسم"
+      },
+      "stimulus": "Leo: Su questo c’è scritto Marta.\nElena: E qui c’è scritto Leo!\nLeo: Prendo il mio zaino!",
+      "prompt": {
+       "fr": "Qual è lo zaino di Leo?",
+       "fa": "کدام کوله‌پشتی مال لئوست؟"
+      },
+      "options": {
+       "a": "Quello con il nome Marta",
+       "b": "Quello con il nome Leo",
+       "c": "Quello con il nome Elena"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "E qui c’è scritto Leo!\nLeo: Prendo il mio zaino!",
+      "feedback": {
+       "fa": "لئو با دیدن اسم خودش کوله‌پشتی‌اش را پیدا می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "روی یک کوله‌پشتی اسم مارتا نوشته شده، اما لئو کوله‌پشتی‌ای را برمی‌دارد که اسم خودش روی آن است.",
+       "c": "روی کوله‌پشتی دوم اسم لئو نوشته شده است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.zaini.q5",
+     "exercise": {
+      "id": "it.a1.zaini.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب حرف تعریف برای اسم مؤنث جمع"
+      },
+      "stimulus": "Guarda ___ etichette con i nomi.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "il",
+       "b": "la",
+       "c": "le"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "etichette con i nomi",
+      "feedback": {
+       "fa": "«etichette» مؤنث و جمع است. حرف تعریفش «le» است."
+      },
+      "distractorFeedback": {
+       "a": "«il» برای اسم مذکر مفرد است، مثل «il nome».",
+       "b": "«la» برای اسم مؤنث مفرد است. اینجا «etichette» جمع است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.zaini.q6",
+     "reorder": {
+      "id": "it.a1.zaini.q6",
+      "sentence": "Prendo il mio zaino!",
+      "tokens": [
+       "mio",
+       "zaino!",
+       "Prendo",
+       "il"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.zaini.webp",
+   "grammarNoteIds": [
+    "genere-dei-nomi",
+    "plurale-dei-nomi",
+    "articoli-determinativi"
+   ],
+   "unitId": "it.a1.u3",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "«zaino» مذکر و «etichetta» مؤنث است. حرف تعریف هر اسم را همراه خودش یاد بگیرید.",
+     "examplesFr": [
+      "lo zaino",
+      "l’etichetta"
+     ],
+     "noteId": "genere-dei-nomi"
+    },
+    {
+     "tipFa": "در جمع، حرف آخر «zaino» از «o» به «i» و حرف آخر «etichetta» از «a» به «e» تغییر می‌کند.",
+     "examplesFr": [
+      "due zaini blu",
+      "le etichette"
+     ],
+     "noteId": "plurale-dei-nomi"
+    },
+    {
+     "tipFa": "وقتی حرف تعریف معین بلافاصله پیش از اسم مذکری می‌آید که با «z» شروع می‌شود، در مفرد «lo» و در جمع «gli» به کار می‌رود.",
+     "examplesFr": [
+      "lo zaino blu",
+      "gli zaini blu"
+     ],
+     "noteId": "articoli-determinativi"
+    }
+   ],
+   "resourceTags": [
+    "school",
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire quanti oggetti ci sono.",
+     "So riconoscere il mio zaino dal nome sull’etichetta."
+    ],
+    "goals": [
+     "count_school_items",
+     "identify_items_by_name"
+    ],
+    "reviewOf": [
+     "it.a1.cognome",
+     "it.a1.farmacia"
+    ],
+    "production": {
+     "promptFr": "Guarda gli zaini sulla panchina. Di’ quanti sono, leggi i nomi sulle etichette e di’ qual è il tuo.",
+     "promptFa": "به کوله‌پشتی‌های روی نیمکت نگاه کنید. بگویید چند تا هستند، اسم‌های روی برچسب‌ها را بخوانید و بگویید کدام کوله‌پشتی مال شماست.",
+     "sampleAnswer": "Ci sono due zaini. Su questo c’è scritto Marta, sull’altro Leo. Il mio è quello con il nome Leo.",
+     "checklistFr": [
+      "Di’ quanti zaini ci sono.",
+      "Leggi i due nomi.",
+      "Indica il tuo zaino."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Quale nome legge Leo per primo?",
+     "options": {
+      "a": "Marta",
+      "b": "Leo",
+      "c": "Elena"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Leo": {
+     "gender": "male",
+     "age": "child",
+     "look": "Tousled blond hair, slim, green hoodie and navy shorts"
+    },
+    "Elena": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Black hair in a high bun, athletic, teal sweater and dark jeans"
+    }
+   }
+  },
+  {
+   "id": "it.a1.uscita",
+   "targetLanguage": "it",
+   "titleFr": "Chi viene a prenderti?",
+   "objectiveFr": "Di’ chi viene a prenderti e a che ora finisce di lavorare.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Viola",
+     "french": "Papà, a mezzogiorno viene la zia, vero?",
+     "persian": "بابا، ظهر عمه میاد، آره؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Davide",
+     "french": "Oggi resti a scuola per il pranzo.",
+     "persian": "امروز برای ناهار توی مدرسه می‌مونی."
+    },
+    {
+     "id": "t3",
+     "speaker": "Viola",
+     "french": "E dopo chi viene a prendermi?",
+     "persian": "بعدش کی میاد دنبالم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Davide",
+     "french": "Oggi vengo io a prenderti!",
+     "persian": "امروز خودم میام دنبالت!",
+     "image": "images/it/a1/it.a1.uscita-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Viola",
+     "french": "Ma tu lavori fino a tardi!",
+     "persian": "ولی تو تا دیروقت کار می‌کنی!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Davide",
+     "french": "Io oggi finisco di lavorare alle quattro.",
+     "persian": "امروز ساعت چهار کارم تموم می‌شه."
+    },
+    {
+     "id": "t7",
+     "speaker": "Viola",
+     "french": "Ti aspetto qui!",
+     "persian": "همین‌جا منتظرت می‌مونم!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Davide",
+     "french": "Sì, davanti al cancello. A dopo!",
+     "persian": "آره، جلوی در مدرسه. تا بعد!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "a mezzogiorno",
+     "persian": "ظهر"
+    },
+    {
+     "french": "la zia",
+     "persian": "عمه، خاله"
+    },
+    {
+     "french": "viene a prendermi",
+     "persian": "می‌آید دنبالم"
+    },
+    {
+     "french": "finisco di lavorare",
+     "persian": "کارم تمام می‌شود"
+    },
+    {
+     "french": "davanti al cancello",
+     "persian": "جلوی درِ ورودیِ حیاط"
+    }
+   ],
+   "usageNoteFa": "وقتی قرار است همان روز دوباره همدیگر را ببینید، موقع خداحافظی می‌توانید بگویید «A dopo!» یعنی «تا بعد!»",
+   "questions": [
+    {
+     "id": "it.a1.uscita.q1",
+     "exercise": {
+      "id": "it.a1.uscita.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص اینکه ویولا انتظار دارد چه کسی ظهر دنبالش بیاید"
+      },
+      "stimulus": "Viola: Papà, a mezzogiorno viene la zia, vero?",
+      "prompt": {
+       "fr": "Secondo Viola, chi viene a mezzogiorno?",
+       "fa": "ویولا فکر می‌کند ظهر چه کسی می‌آید دنبالش؟"
+      },
+      "options": {
+       "a": "La mamma",
+       "b": "La zia",
+       "c": "Il papà"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "a mezzogiorno viene la zia",
+      "feedback": {
+       "fa": "ویولا فکر می‌کند ظهر عمه‌اش می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "ویولا از عمه‌اش حرف می‌زند. «la mamma» یعنی مادر.",
+       "c": "ویولا از پدرش می‌پرسد آیا عمه‌اش ظهر می‌آید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.uscita.q2",
+     "exercise": {
+      "id": "it.a1.uscita.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن محل ناهار خوردن ویولا"
+      },
+      "stimulus": "Davide: Oggi resti a scuola per il pranzo.",
+      "prompt": {
+       "fr": "Dove pranza Viola oggi?",
+       "fa": "ویولا امروز کجا ناهار می‌خورد؟"
+      },
+      "options": {
+       "a": "A scuola",
+       "b": "A casa",
+       "c": "A casa della zia"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "a scuola per il pranzo",
+      "feedback": {
+       "fa": "پدر ویولا می‌گوید او برای ناهار در مدرسه می‌ماند."
+      },
+      "distractorFeedback": {
+       "b": "پدرش می‌گوید «a scuola»، یعنی در مدرسه.",
+       "c": "ویولا برای ناهار در مدرسه می‌ماند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.uscita.q3",
+     "exercise": {
+      "id": "it.a1.uscita.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص کسی که به دنبال ویولا می‌آید"
+      },
+      "stimulus": "Viola: Papà, a mezzogiorno viene la zia, vero?\nDavide: Oggi resti a scuola per il pranzo.\nViola: E dopo chi viene a prendermi?\nDavide: Oggi vengo io a prenderti!",
+      "prompt": {
+       "fr": "Chi viene a prendere Viola oggi?",
+       "fa": "امروز چه کسی می‌آید دنبال ویولا؟"
+      },
+      "options": {
+       "a": "La zia",
+       "b": "Il nonno",
+       "c": "Il papà"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Davide: Oggi vengo io a prenderti!",
+      "feedback": {
+       "fa": "داویده، پدر ویولا، می‌گوید خودش می‌آید دنبالش."
+      },
+      "distractorFeedback": {
+       "a": "ویولا اول فکر می‌کند عمه‌اش می‌آید، اما پدرش می‌گوید «vengo io».",
+       "b": "داویده می‌گوید خودش می‌آید. او پدر ویولاست."
+      }
+     }
+    },
+    {
+     "id": "it.a1.uscita.q4",
+     "exercise": {
+      "id": "it.a1.uscita.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب شکل اول شخص فعل آمدن"
+      },
+      "stimulus": "Oggi ___ io a prenderti!",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "viene",
+       "b": "vengo",
+       "c": "vieni"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "io a prenderti",
+      "feedback": {
+       "fa": "با «io» شکل «vengo» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«viene» برای سوم شخص مفرد است، مثل «la zia viene».",
+       "c": "«vieni» با «tu» می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.uscita.q5",
+     "exercise": {
+      "id": "it.a1.uscita.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل برای گفتن ساعت پایان کار"
+      },
+      "stimulus": "Io oggi ___ di lavorare alle quattro.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "finisco",
+       "b": "finiamo",
+       "c": "finisci"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Io oggi ___",
+      "feedback": {
+       "fa": "داویده دربارهٔ کار خودش حرف می‌زند و می‌گوید «finisco»."
+      },
+      "distractorFeedback": {
+       "b": "«finiamo» برای «noi» است. داویده می‌گوید کار خودش چه ساعتی تمام می‌شود.",
+       "c": "«finisci» برای «tu» است. داویده از خودش حرف می‌زند."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.uscita.q6",
+     "reorder": {
+      "id": "it.a1.uscita.q6",
+      "sentence": "Ti aspetto qui!",
+      "tokens": [
+       "aspetto",
+       "qui!",
+       "Ti"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.uscita.webp",
+   "grammarNoteIds": [
+    "presente-dei-verbi-in-ire",
+    "presente-dei-verbi-irregolari"
+   ],
+   "unitId": "it.a1.u3",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، فعل «finire» برای «io» به شکل «finisco» و برای «lui» یا «lei» به شکل «finisce» می‌آید.",
+     "examplesFr": [
+      "Finisco di lavorare alle quattro.",
+      "La zia finisce di lavorare alle tre."
+     ],
+     "noteId": "presente-dei-verbi-in-ire"
+    },
+    {
+     "tipFa": "فعل «venire» در زمان حال بی‌قاعده است. برای «io» می‌گوییم «vengo» و برای «lui» یا «lei» می‌گوییم «viene».",
+     "examplesFr": [
+      "Vengo io a prenderti.",
+      "La zia viene a prendermi."
+     ],
+     "noteId": "presente-dei-verbi-irregolari"
+    }
+   ],
+   "resourceTags": [
+    "school",
+    "work",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire chi viene a prendermi a scuola.",
+     "So dire a che ora finisce di lavorare la persona che viene a prendermi."
+    ],
+    "goals": [
+     "say_who_picks_me_up",
+     "say_when_work_ends"
+    ],
+    "reviewOf": [
+     "it.a1.morning",
+     "it.a1.foto"
+    ],
+    "production": {
+     "promptFr": "Di’ chi viene a prenderti a scuola e a che ora finisce di lavorare.",
+     "promptFa": "بگویید چه کسی به مدرسه می‌آید تا شما را ببرد و کارش چه ساعتی تمام می‌شود.",
+     "sampleAnswer": "Mia madre viene a prendermi. Finisce di lavorare alle quattro.",
+     "checklistFr": [
+      "Di’ chi viene a prenderti.",
+      "Di’ a che ora finisce di lavorare."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Dove aspetta Viola?",
+     "options": {
+      "a": "In classe",
+      "b": "A casa",
+      "c": "Davanti al cancello"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Viola": {
+     "gender": "female",
+     "age": "child",
+     "look": "Light brown pigtails, slight build, pink sweater and denim skirt"
+    },
+    "Davide": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Shaved head and short black beard, muscular, olive overshirt and jeans"
+    }
+   }
+  }
+ ]
+}

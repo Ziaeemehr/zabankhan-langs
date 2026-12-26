@@ -1,0 +1,48 @@
+{
+ "unit": "it.a1.u2",
+ "round": 2,
+ "findings": [
+  {
+   "id": "it.a1.directions.q2",
+   "severity": "minor",
+   "problem": "The feedback for the piazza distractor repeated the correct traffic-light instruction without explaining why the option was wrong.",
+   "fix": "Clarified that Matteo says to go straight to the traffic lights.",
+   "open": false
+  },
+  {
+   "id": "it.a1.directions.q3",
+   "severity": "minor",
+   "problem": "The feedback for the right-turn distractor defined the correct left-turn phrase instead of addressing the chosen option.",
+   "fix": "Explained the meaning of the left-turn phrase and linked it to Matteo’s instruction.",
+   "open": false
+  },
+  {
+   "id": "it.a1.directions.q5",
+   "severity": "minor",
+   "problem": "The gap stimulus included a speaker label, so filling the gap did not reproduce a dialogue line exactly.",
+   "fix": "Used the dialogue line without its speaker label.",
+   "open": false
+  },
+  {
+   "id": "it.a1.morning.q3",
+   "severity": "minor",
+   "problem": "The feedback for the apple distractor repeated the correct yogurt answer and did not explain the mismatch.",
+   "fix": "Referred to Elena’s answer in the dialogue to explain the distractor.",
+   "open": false
+  },
+  {
+   "id": "it.a1.morning.q5",
+   "severity": "minor",
+   "problem": "The evidence quoted only the start of the reflexive verb phrase and did not show the full gap context.",
+   "fix": "Quoted the complete gap stimulus as evidence.",
+   "open": false
+  },
+  {
+   "id": "it.a1.u2.review.application",
+   "severity": "minor",
+   "problem": "Both distractor feedback entries failed to clearly explain the corresponding direction error.",
+   "fix": "Explained the incorrect turn direction and landmark in each distractor feedback entry.",
+   "open": false
+  }
+ ]
+}

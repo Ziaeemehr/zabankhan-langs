@@ -1,0 +1,1111 @@
+{
+ "unit": {
+  "id": "it.a1.u1",
+  "level": "A1",
+  "titleFr": "Presentarsi e ordinare al bar",
+  "titleFa": "آشنایی و سفارش در کافه",
+  "order": 1,
+  "cover": "meeting",
+  "file": "a1/it.a1.u1.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u1.review.application",
+    "exercise": {
+     "id": "it.a1.u1.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "فهمیدن اینکه چه کسی اول خودش را معرفی می‌کند"
+     },
+     "stimulus": "Marco: Sì, certo. Io sono Marco.\nGiulia: Piacere, mi chiamo Giulia.",
+     "prompt": {
+      "fr": "Chi dice il suo nome per primo?",
+      "fa": "چه کسی اول اسمش را می‌گوید؟"
+     },
+     "options": {
+      "a": "Giulia",
+      "b": "Marco",
+      "c": "Nessuno"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Io sono Marco.\nGiulia: Piacere, mi chiamo Giulia.",
+     "feedback": {
+      "fa": "مارکو اول اسمش را می‌گوید و بعد جولیا خودش را معرفی می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "پیش از جولیا، مارکو خودش را معرفی می‌کند.",
+      "c": "هر دو اسمشان را می‌گویند و مارکو اول است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u1.assessment.application",
+    "exercise": {
+     "id": "it.a1.u1.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "فهمیدن سفارش کامل کیارا"
+     },
+     "stimulus": "Chiara: Buongiorno, un cappuccino, per favore.\nLuca: Certo. Vuole anche qualcosa da mangiare?\nChiara: Sì, un cornetto alla crema.\nLuca: Va bene. Al banco o al tavolo?\nChiara: Al banco, grazie. Ah, anche un bicchiere d'acqua, per favore.",
+     "prompt": {
+      "fr": "Che cosa ordina Chiara in tutto?",
+      "fa": "کیارا در مجموع چه چیزهایی سفارش می‌دهد؟"
+     },
+     "options": {
+      "a": "Un cappuccino, un cornetto e un bicchiere d'acqua",
+      "b": "Un tè, un cornetto e un bicchiere d'acqua",
+      "c": "Un cappuccino, un panino e un bicchiere d'acqua"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Chiara: Buongiorno, un cappuccino, per favore.\nLuca: Certo. Vuole anche qualcosa da mangiare?\nChiara: Sì, un cornetto alla crema.\nLuca: Va bene. Al banco o al tavolo?\nChiara: Al banco, grazie. Ah, anche un bicchiere d'acqua, per favore.",
+     "feedback": {
+      "fa": "کیارا یک کاپوچینو، یک شیرینی هلالی کرم‌دار و یک لیوان آب سفارش می‌دهد."
+     },
+     "distractorFeedback": {
+      "b": "نوشیدنی اول کیارا کاپوچینو است.",
+      "c": "کیارا شیرینی هلالی کرم‌دار سفارش می‌دهد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.greeting",
+   "targetLanguage": "it",
+   "titleFr": "Ciao, mi chiamo Giulia",
+   "objectiveFr": "Saluta e presentati a lezione.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Giulia",
+     "french": "Ciao! È libero questo posto?",
+     "persian": "سلام! این صندلی خالی است؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Marco",
+     "french": "Sì, certo. Io sono Marco.",
+     "persian": "بله، البته. من مارکو هستم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Giulia",
+     "french": "Piacere, mi chiamo Giulia.",
+     "persian": "خوشوقتم، اسمم جولیاست."
+    },
+    {
+     "id": "t4",
+     "speaker": "Marco",
+     "french": "Piacere! Sei di Bologna?",
+     "persian": "من هم خوشوقتم! اهل بولونیا هستی؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Giulia",
+     "french": "No, sono di Parma. E tu?",
+     "persian": "نه، اهل پارما هستم. تو چطور؟",
+     "image": "images/it/a1/it.a1.greeting-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Marco",
+     "french": "Sono di Bologna.",
+     "persian": "اهل بولونیا هستم."
+    },
+    {
+     "id": "t7",
+     "speaker": "Giulia",
+     "french": "È la tua prima lezione?",
+     "persian": "این اولین جلسهٔ کلاس توست؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Marco",
+     "french": "Sì, è la prima.",
+     "persian": "بله، این اولین جلسهٔ من است."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "ciao",
+     "persian": "سلام"
+    },
+    {
+     "french": "È libero questo posto?",
+     "persian": "این صندلی خالی است؟"
+    },
+    {
+     "french": "piacere",
+     "persian": "خوشوقتم"
+    },
+    {
+     "french": "mi chiamo",
+     "persian": "اسمم ... است"
+    },
+    {
+     "french": "la tua prima lezione",
+     "persian": "اولین جلسهٔ کلاس تو"
+    }
+   ],
+   "usageNoteFa": "در جمعی صمیمی مثل این کلاس می‌توانید با «Ciao» سلام کنید. هنگام آشنایی، «Piacere» یعنی «خوشوقتم».",
+   "questions": [
+    {
+     "id": "it.a1.greeting.q1",
+     "exercise": {
+      "id": "it.a1.greeting.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن اینکه صندلی خالی است یا نه"
+      },
+      "stimulus": "Giulia: Ciao! È libero questo posto?\nMarco: Sì, certo. Io sono Marco.",
+      "prompt": {
+       "fr": "Il posto è libero?",
+       "fa": "صندلی خالی است؟"
+      },
+      "options": {
+       "a": "Sì.",
+       "b": "No."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ciao! È libero questo posto?\nMarco: Sì, certo.",
+      "feedback": {
+       "fa": "مارکو در جواب جولیا می‌گوید صندلی خالی است."
+      },
+      "distractorFeedback": {
+       "b": "مارکو به پرسش جولیا جواب مثبت می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.greeting.q2",
+     "exercise": {
+      "id": "it.a1.greeting.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن نام زن"
+      },
+      "stimulus": "Giulia: Piacere, mi chiamo Giulia.",
+      "prompt": {
+       "fr": "Come si chiama la donna?",
+       "fa": "اسم زن چیست؟"
+      },
+      "options": {
+       "a": "Chiara",
+       "b": "Sofia",
+       "c": "Giulia"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "mi chiamo Giulia",
+      "feedback": {
+       "fa": "اسم زن جولیاست. خودش می‌گوید «Mi chiamo Giulia»."
+      },
+      "distractorFeedback": {
+       "a": "او می‌گوید اسمش جولیاست.",
+       "b": "نامی که در جمله می‌خوانید جولیاست."
+      }
+     }
+    },
+    {
+     "id": "it.a1.greeting.q3",
+     "exercise": {
+      "id": "it.a1.greeting.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن اینکه مارکو اهل کجاست"
+      },
+      "stimulus": "Marco: Piacere! Sei di Bologna?\nGiulia: No, sono di Parma. E tu?\nMarco: Sono di Bologna.",
+      "prompt": {
+       "fr": "Di dov'è Marco?",
+       "fa": "مارکو اهل کجاست؟"
+      },
+      "options": {
+       "a": "Di Parma",
+       "b": "Di Bologna",
+       "c": "Di Milano"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Marco: Sono di Bologna.",
+      "feedback": {
+       "fa": "مارکو اهل بولونیاست."
+      },
+      "distractorFeedback": {
+       "a": "جولیا اهل پارماست.",
+       "c": "مارکو نام بولونیا را می‌آورد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.greeting.q4",
+     "exercise": {
+      "id": "it.a1.greeting.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن اینکه این اولین جلسهٔ مارکوست یا نه"
+      },
+      "stimulus": "Giulia: È la tua prima lezione?\nMarco: Sì, è la prima.",
+      "prompt": {
+       "fr": "È la prima lezione di Marco?",
+       "fa": "این اولین جلسهٔ کلاس مارکوست؟"
+      },
+      "options": {
+       "a": "Sì, è la prima.",
+       "b": "No, è la seconda."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Sì, è la prima.",
+      "feedback": {
+       "fa": "مارکو تأیید می‌کند که این اولین جلسهٔ کلاس اوست."
+      },
+      "distractorFeedback": {
+       "b": "مارکو می‌گوید «la prima»، یعنی جلسهٔ اول."
+      }
+     }
+    },
+    {
+     "id": "it.a1.greeting.q5",
+     "exercise": {
+      "id": "it.a1.greeting.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص شکل درست فعل در جملهٔ مارکو"
+      },
+      "stimulus": "Sì, ___ la prima.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "siamo",
+       "b": "è"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "la prima.",
+      "feedback": {
+       "fa": "مارکو می‌گوید این جلسهٔ اول است. برای گفتن «است» از «è» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "«siamo» برای «ما» به کار می‌رود. اینجا دربارهٔ یک جلسه صحبت می‌کنیم، پس باید بگوییم «è»."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.greeting.q6",
+     "reorder": {
+      "id": "it.a1.greeting.q6",
+      "sentence": "Sono di Bologna.",
+      "tokens": [
+       "Bologna.",
+       "Sono",
+       "di"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.greeting.webp",
+   "grammarNoteIds": [
+    "verbo-essere",
+    "accento-e-apostrofo"
+   ],
+   "unitId": "it.a1.u1",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن نامتان می‌توانید از «sono» و برای گفتن اینکه اهل کجایید از «sono di» استفاده کنید.",
+     "examplesFr": [
+      "Io sono Marco.",
+      "Sono di Bologna."
+     ],
+     "noteId": "verbo-essere"
+    },
+    {
+     "tipFa": "«è» یکی از شکل‌های فعل «essere» است و در این جمله‌ها یعنی «است». «e» بدون علامت تکیه یعنی «و».",
+     "examplesFr": [
+      "È la tua prima lezione?",
+      "Sì, è la prima.",
+      "Giulia e Marco"
+     ],
+     "noteId": "accento-e-apostrofo"
+    }
+   ],
+   "resourceTags": [
+    "greetings",
+    "introductions"
+   ],
+   "study": {
+    "canDoFr": [
+     "So salutare una persona.",
+     "So dire come mi chiamo e di dove sono."
+    ],
+    "goals": [
+     "greet_someone",
+     "exchange_names",
+     "give_place_of_origin"
+    ],
+    "reviewOf": [],
+    "production": {
+     "promptFr": "Saluta una persona a lezione. Di' come ti chiami e di dove sei.",
+     "promptFa": "در کلاس به کسی سلام کنید. بگویید اسمتان چیست و اهل کجایید.",
+     "sampleAnswer": "Ciao! Mi chiamo Sara. Sono di Torino.",
+     "checklistFr": [
+      "Saluta.",
+      "Di' il tuo nome.",
+      "Di' di dove sei."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5"
+     ],
+     "promptFr": "Di dov'è Giulia?",
+     "options": {
+      "a": "Di Bologna",
+      "b": "Di Parma",
+      "c": "Di Roma"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Giulia": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Dark brown bob with bangs, petite, mustard cardigan and jeans"
+    },
+    "Marco": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short black curls, broad shoulders, navy polo and beige chinos"
+    }
+   }
+  },
+  {
+   "id": "it.a1.cafe",
+   "targetLanguage": "it",
+   "titleFr": "Un cappuccino, per favore",
+   "objectiveFr": "Ordina al bar e chiedi il prezzo.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Chiara",
+     "french": "Buongiorno, un cappuccino, per favore.",
+     "persian": "سلام، لطفاً یک کاپوچینو."
+    },
+    {
+     "id": "t2",
+     "speaker": "Luca",
+     "french": "Certo. Vuole anche qualcosa da mangiare?",
+     "persian": "حتماً. چیزی هم برای خوردن می‌خواهید؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Chiara",
+     "french": "Sì, un cornetto alla crema.",
+     "persian": "بله، یک شیرینی هلالی کرم‌دار."
+    },
+    {
+     "id": "t4",
+     "speaker": "Luca",
+     "french": "Va bene. Al banco o al tavolo?",
+     "persian": "بسیار خب. کنار پیشخوان میل می‌کنید یا سر میز؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Chiara",
+     "french": "Al banco, grazie. Ah, anche un bicchiere d'acqua, per favore.",
+     "persian": "کنار پیشخوان، ممنون. راستی، یک لیوان آب هم لطفاً.",
+     "image": "images/it/a1/it.a1.cafe-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Luca",
+     "french": "Ecco a Lei.",
+     "persian": "بفرمایید."
+    },
+    {
+     "id": "t7",
+     "speaker": "Chiara",
+     "french": "Quanto le devo?",
+     "persian": "چقدر تقدیم کنم؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Luca",
+     "french": "Quattro euro.",
+     "persian": "چهار یورو."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "un cappuccino",
+     "persian": "یک کاپوچینو"
+    },
+    {
+     "french": "un cornetto alla crema",
+     "persian": "یک شیرینی هلالی کرم‌دار"
+    },
+    {
+     "french": "al banco",
+     "persian": "کنار پیشخوان"
+    },
+    {
+     "french": "un bicchiere d'acqua",
+     "persian": "یک لیوان آب"
+    },
+    {
+     "french": "Quanto le devo?",
+     "persian": "چقدر تقدیم کنم؟"
+    }
+   ],
+   "usageNoteFa": "در ایتالیا «bar» اغلب جایی است که می‌توانید قهوه و شیرینی سفارش دهید. برای سفارش مؤدبانه کافی است نام چیزی را که می‌خواهید بگویید و به آن «per favore» اضافه کنید.",
+   "questions": [
+    {
+     "id": "it.a1.cafe.q1",
+     "exercise": {
+      "id": "it.a1.cafe.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص اولین نوشیدنی‌ای که کیارا سفارش می‌دهد"
+      },
+      "stimulus": "Chiara: Buongiorno, un cappuccino, per favore.",
+      "prompt": {
+       "fr": "Che cosa ordina Chiara all'inizio?",
+       "fa": "کیارا اول چه چیزی سفارش می‌دهد؟"
+      },
+      "options": {
+       "a": "Un tè",
+       "b": "Un cappuccino",
+       "c": "Un succo d'arancia"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "un cappuccino, per favore",
+      "feedback": {
+       "fa": "کیارا اول یک کاپوچینو سفارش می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "اولین سفارش کیارا کاپوچینو است.",
+       "c": "کیارا اول کاپوچینو سفارش می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.cafe.q2",
+     "exercise": {
+      "id": "it.a1.cafe.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص اینکه کیارا چه شیرینی‌ای سفارش می‌دهد"
+      },
+      "stimulus": "Luca: Certo. Vuole anche qualcosa da mangiare?\nChiara: Sì, un cornetto alla crema.",
+      "prompt": {
+       "fr": "Che cosa prende da mangiare Chiara?",
+       "fa": "کیارا برای خوردن چه چیزی سفارش می‌دهد؟"
+      },
+      "options": {
+       "a": "Un cornetto alla crema",
+       "b": "Un panino",
+       "c": "Una fetta di torta"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "un cornetto alla crema",
+      "feedback": {
+       "fa": "او یک شیرینی هلالی کرم‌دار سفارش می‌دهد."
+      },
+      "distractorFeedback": {
+       "b": "کیارا یک شیرینی هلالی می‌خواهد.",
+       "c": "کیارا می‌گوید «un cornetto alla crema»، یعنی یک شیرینی هلالی کرم‌دار."
+      }
+     }
+    },
+    {
+     "id": "it.a1.cafe.q3",
+     "exercise": {
+      "id": "it.a1.cafe.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن اینکه کیارا کجا شیرینی‌اش را می‌خورد"
+      },
+      "stimulus": "Luca: Va bene. Al banco o al tavolo?\nChiara: Al banco, grazie. Ah, anche un bicchiere d'acqua, per favore.",
+      "prompt": {
+       "fr": "Dove mangia Chiara?",
+       "fa": "کیارا کجا شیرینی‌اش را می‌خورد؟"
+      },
+      "options": {
+       "a": "Al tavolo",
+       "b": "A casa",
+       "c": "Al banco"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Al banco, grazie.",
+      "feedback": {
+       "fa": "کیارا می‌گوید شیرینی‌اش را کنار پیشخوان می‌خورد."
+      },
+      "distractorFeedback": {
+       "a": "وقتی لوکا از او می‌پرسد، کیارا پیشخوان را انتخاب می‌کند.",
+       "b": "کیارا می‌گوید «Al banco»، یعنی کنار پیشخوان."
+      }
+     }
+    },
+    {
+     "id": "it.a1.cafe.q4",
+     "exercise": {
+      "id": "it.a1.cafe.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن مبلغ سفارش"
+      },
+      "stimulus": "Chiara: Quanto le devo?\nLuca: Quattro euro.",
+      "prompt": {
+       "fr": "Quanto deve pagare Chiara?",
+       "fa": "کیارا چقدر باید بپردازد؟"
+      },
+      "options": {
+       "a": "Tre euro",
+       "b": "Quattro euro",
+       "c": "Cinque euro"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Quattro euro.",
+      "feedback": {
+       "fa": "مبلغ سفارش چهار یورو است."
+      },
+      "distractorFeedback": {
+       "a": "«quattro» به معنی چهار است.",
+       "c": "لوکا می‌گوید چهار یورو."
+      }
+     }
+    },
+    {
+     "id": "it.a1.cafe.q5",
+     "exercise": {
+      "id": "it.a1.cafe.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب حرف تعریف مناسب برای «cornetto»"
+      },
+      "stimulus": "Sì, ___ cornetto alla crema.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "un",
+       "b": "una"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "cornetto alla crema",
+      "feedback": {
+       "fa": "«cornetto» اسم مذکر است. برای سفارش یک شیرینی هلالی می‌گویید «un cornetto»."
+      },
+      "distractorFeedback": {
+       "b": "«una» برای اسم مؤنث به کار می‌رود. «cornetto» مذکر است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.cafe.q6",
+     "reorder": {
+      "id": "it.a1.cafe.q6",
+      "sentence": "Quanto le devo?",
+      "tokens": [
+       "devo?",
+       "Quanto",
+       "le"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.cafe.webp",
+   "grammarNoteIds": [
+    "articoli-indeterminativi",
+    "accento-e-apostrofo"
+   ],
+   "unitId": "it.a1.u1",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "در «un cappuccino» و «un cornetto»، حرف تعریف نامعین «un» یعنی «یک». با اسم مؤنثی مثل «tazza» از «una» استفاده می‌کنیم.",
+     "examplesFr": [
+      "un cappuccino",
+      "un cornetto",
+      "una tazza"
+     ],
+     "noteId": "articoli-indeterminativi"
+    },
+    {
+     "tipFa": "در این دو مثال، پیش از «acqua» واکهٔ پایانی «la» و «di» حذف می‌شود و به‌جای آن آپاستروف می‌آید.",
+     "examplesFr": [
+      "l'acqua",
+      "un bicchiere d'acqua"
+     ],
+     "noteId": "accento-e-apostrofo"
+    }
+   ],
+   "resourceTags": [
+    "cafe",
+    "food",
+    "prices"
+   ],
+   "study": {
+    "canDoFr": [
+     "So ordinare da bere e da mangiare.",
+     "So chiedere quanto devo pagare."
+    ],
+    "goals": [
+     "order_food_and_drink",
+     "ask_prices"
+    ],
+    "reviewOf": [],
+    "production": {
+     "promptFr": "Ordina un tè e un cornetto al bar. Poi chiedi il prezzo.",
+     "promptFa": "در کافه یک چای و یک شیرینی هلالی سفارش دهید. بعد بپرسید چقدر می‌شود.",
+     "sampleAnswer": "Buongiorno, un tè e un cornetto, per favore. Quanto le devo?",
+     "checklistFr": [
+      "Ordina un tè e un cornetto.",
+      "Usa per favore.",
+      "Chiedi il prezzo."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5"
+     ],
+     "promptFr": "Che cosa chiede ancora Chiara?",
+     "options": {
+      "a": "Un bicchiere d'acqua",
+      "b": "Un tè",
+      "c": "Un caffè"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Chiara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long auburn braid, tall and slim, cream blouse and green trousers"
+    },
+    "Luca": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Close-cropped brown hair, stocky, white shirt and burgundy bar apron"
+    }
+   }
+  },
+  {
+   "id": "it.a1.cognome",
+   "targetLanguage": "it",
+   "titleFr": "Come si scrive il suo cognome?",
+   "objectiveFr": "Di' il tuo cognome lettera per lettera e dai il tuo numero di telefono.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Sara",
+     "french": "Buongiorno, mi chiamo Sara Ghirardi. Sono qui per l'iscrizione.",
+     "persian": "سلام، من سارا گیراردی هستم. برای ثبت‌نام آمده‌ام."
+    },
+    {
+     "id": "t2",
+     "speaker": "Davide",
+     "french": "Ghirardi... come si scrive il suo cognome?",
+     "persian": "گیراردی... نام خانوادگی‌تان را چطور می‌نویسید؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Sara",
+     "french": "C'è un'acca dopo la gi.",
+     "persian": "بعد از حرف G یک H می‌آید."
+    },
+    {
+     "id": "t4",
+     "speaker": "Davide",
+     "french": "Scusi, mi detta tutte le lettere?",
+     "persian": "ببخشید، می‌شود همهٔ حروف را یکی‌یکی بگویید؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Sara",
+     "french": "Certo. Gi, acca, i, erre, a, erre, di, i.",
+     "persian": "حتماً. جی، اَکّا، ای، اِرّه، آ، اِرّه، دی، ای.",
+     "image": "images/it/a1/it.a1.cognome-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Davide",
+     "french": "Bene, manca solo il numero di telefono.",
+     "persian": "خیلی خوب، فقط شمارهٔ تلفن مانده است."
+    },
+    {
+     "id": "t7",
+     "speaker": "Sara",
+     "french": "Tre, due, zero, cinque, uno, quattro, sette, zero, nove, due.",
+     "persian": "سه، دو، صفر، پنج، یک، چهار، هفت، صفر، نه، دو."
+    },
+    {
+     "id": "t8",
+     "speaker": "Davide",
+     "french": "Perfetto, ora il modulo è completo.",
+     "persian": "عالی است، حالا فرم کامل است."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "Come si scrive?",
+     "persian": "چطور نوشته می‌شود؟"
+    },
+    {
+     "french": "il suo cognome",
+     "persian": "نام خانوادگی‌تان"
+    },
+    {
+     "french": "tutte le lettere",
+     "persian": "همهٔ حروف"
+    },
+    {
+     "french": "il numero di telefono",
+     "persian": "شمارهٔ تلفن"
+    },
+    {
+     "french": "il modulo",
+     "persian": "فرم"
+    }
+   ],
+   "usageNoteFa": "در گفت‌وگوی رسمی برای پرسیدن املای نام خانوادگی می‌توانید بگویید «Come si scrive il suo cognome?»",
+   "questions": [
+    {
+     "id": "it.a1.cognome.q1",
+     "exercise": {
+      "id": "it.a1.cognome.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص نام خانوادگی سارا"
+      },
+      "stimulus": "Sara: Buongiorno, mi chiamo Sara Ghirardi. Sono qui per l'iscrizione.",
+      "prompt": {
+       "fr": "Qual è il cognome di Sara?",
+       "fa": "نام خانوادگی سارا چیست؟"
+      },
+      "options": {
+       "a": "Girardi",
+       "b": "Ghirardi",
+       "c": "Gherardi"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sara Ghirardi",
+      "feedback": {
+       "fa": "نام خانوادگی سارا «Ghirardi» است."
+      },
+      "distractorFeedback": {
+       "a": "در نام خانوادگی سارا بعد از «g» حرف «h» می‌آید.",
+       "c": "بعد از «gh» حرف «i» می‌آید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.cognome.q2",
+     "exercise": {
+      "id": "it.a1.cognome.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص جای حرف «h» در نام خانوادگی"
+      },
+      "stimulus": "Davide: Ghirardi... come si scrive il suo cognome?\nSara: C'è un'acca dopo la gi.",
+      "prompt": {
+       "fr": "Dove va la lettera h?",
+       "fa": "حرف «h» کجای نام خانوادگی می‌آید؟"
+      },
+      "options": {
+       "a": "Dopo la i",
+       "b": "Dopo la erre",
+       "c": "Dopo la gi"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "C'è un'acca dopo la gi.",
+      "feedback": {
+       "fa": "سارا می‌گوید حرف «h» بعد از «g» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "در «Ghirardi» حرف «h» پیش از «i» می‌آید.",
+       "b": "سارا می‌گوید «dopo la gi»، یعنی بعد از حرف «g»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.cognome.q3",
+     "exercise": {
+      "id": "it.a1.cognome.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "شناخت نام حروف در ایتالیایی"
+      },
+      "stimulus": "Davide: Scusi, mi detta tutte le lettere?\nSara: Certo. Gi, acca, i, erre, a, erre, di, i.",
+      "prompt": {
+       "fr": "Quali sono le prime tre lettere del cognome?",
+       "fa": "سه حرف اول نام خانوادگی کدام‌اند؟"
+      },
+      "options": {
+       "a": "G, H, I",
+       "b": "G, A, I",
+       "c": "G, H, E"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Gi, acca, i",
+      "feedback": {
+       "fa": "«gi» نام حرف «g» و «acca» نام حرف «h» است. حرف سوم «i» است."
+      },
+      "distractorFeedback": {
+       "b": "سارا حرف دوم را «acca» می‌خواند، یعنی «h».",
+       "c": "سارا حرف سوم را «i» می‌خواند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.cognome.q4",
+     "exercise": {
+      "id": "it.a1.cognome.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص رقم‌های پایانی شمارهٔ تلفن"
+      },
+      "stimulus": "Davide: Bene, manca solo il numero di telefono.\nSara: Tre, due, zero, cinque, uno, quattro, sette, zero, nove, due.",
+      "prompt": {
+       "fr": "Quali sono le ultime tre cifre del numero?",
+       "fa": "سه رقم آخر شمارهٔ تلفن کدام‌اند؟"
+      },
+      "options": {
+       "a": "792",
+       "b": "092",
+       "c": "029"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "zero, nove, due.",
+      "feedback": {
+       "fa": "سه رقم آخر به ترتیب صفر، نه و دو هستند."
+      },
+      "distractorFeedback": {
+       "a": "سارا بعد از «sette» سه رقم دیگر می‌گوید که اولی «zero» است.",
+       "c": "بعد از «zero»، سارا اول «nove» و بعد «due» را می‌گوید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.cognome.q5",
+     "exercise": {
+      "id": "it.a1.cognome.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل در عبارت «c’è»"
+      },
+      "stimulus": "C'___ un'acca dopo la gi.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "e",
+       "b": "sono",
+       "c": "è"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "un'acca dopo la gi.",
+      "feedback": {
+       "fa": "برای گفتن «یک حرف h هست» می‌گوییم «c’è un’acca». در «c’è» حرف «è» شکل سوم‌شخص مفرد فعل «essere» است."
+      },
+      "distractorFeedback": {
+       "a": "«e» یعنی «و». در «c’è» به فعل «è» با علامت تکیه نیاز داریم.",
+       "b": "«un’acca» مفرد است. برای یک حرف می‌گوییم «c’è» و برای چند حرف «ci sono»."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.cognome.q6",
+     "reorder": {
+      "id": "it.a1.cognome.q6",
+      "sentence": "Sono qui per l'iscrizione.",
+      "tokens": [
+       "l'iscrizione.",
+       "per",
+       "Sono",
+       "qui"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.cognome.webp",
+   "grammarNoteIds": [
+    "alfabeto-e-pronuncia",
+    "numeri-cardinali"
+   ],
+   "unitId": "it.a1.u1",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "نام حرف «h» در ایتالیایی «acca» است. در «ghi» این حرف خودش صدایی ندارد و باعث می‌شود «g» را «گ» بخوانیم.",
+     "examplesFr": [
+      "Ghirardi",
+      "ghiaccio",
+      "funghi"
+     ],
+     "noteId": "alfabeto-e-pronuncia"
+    },
+    {
+     "tipFa": "وقتی شمارهٔ تلفن را رقم‌به‌رقم می‌گویید، صفر را هم جداگانه «zero» می‌خوانید.",
+     "examplesFr": [
+      "320 → tre, due, zero",
+      "092 → zero, nove, due"
+     ],
+     "noteId": "numeri-cardinali"
+    }
+   ],
+   "resourceTags": [
+    "school",
+    "introductions"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire il mio cognome lettera per lettera.",
+     "So dare il mio numero di telefono."
+    ],
+    "goals": [
+     "spell_surname",
+     "give_phone_number"
+    ],
+    "reviewOf": [
+     "it.a1.greeting"
+    ],
+    "production": {
+     "promptFr": "Sei in una scuola di lingue a Parma. Presentati, di' il tuo cognome lettera per lettera e dai un numero di telefono.",
+     "promptFa": "در یک آموزشگاه زبان در پارما خودتان را معرفی کنید، نام خانوادگی‌تان را حرف‌به‌حرف بگویید و یک شمارهٔ تلفن بدهید.",
+     "sampleAnswer": "Buongiorno, mi chiamo Anna Riva. Erre, i, vi, a. Il mio numero è tre, tre, uno, sei, zero, due, quattro, otto, cinque, nove.",
+     "checklistFr": [
+      "Saluta e di' il tuo nome e cognome.",
+      "Di' tutte le lettere del cognome in ordine.",
+      "Di' il numero di telefono cifra per cifra."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Qual è il numero di telefono di Sara?",
+     "options": {
+      "a": "320 514 7092",
+      "b": "320 541 7092",
+      "c": "302 514 7092"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Sara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long black curls, slender, rust tunic and navy trousers"
+    },
+    "Davide": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Shaved head and short black beard, muscular, olive overshirt and jeans"
+    }
+   }
+  }
+ ]
+}

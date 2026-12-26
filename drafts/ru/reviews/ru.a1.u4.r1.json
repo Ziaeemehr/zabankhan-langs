@@ -1,0 +1,139 @@
+{
+  "unit": "ru.a1.u4",
+  "round": 1,
+  "findings": [
+    {
+      "id": "ru.a1.desk.t2",
+      "severity": "minor",
+      "problem": "The Russian asked where the pen was while the Persian asked which one was Petya’s. Both pens are in view.",
+      "fix": "Asked which pen was his in Russian and updated both stimuli.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.desk.t4",
+      "severity": "minor",
+      "problem": "The identification of the pen was awkward in Russian.",
+      "fix": "Put моя first and marked the pause before the pointing phrase. Updated the example and question.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.desk.t5",
+      "severity": "minor",
+      "problem": "The Persian used an awkward singular predicate for the initials.",
+      "fix": "Used a plural predicate and the familiar wording from the vocabulary item.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.desk",
+      "severity": "minor",
+      "problem": "The usage note mixed formal and informal address. The first tip described pointing at a noun.",
+      "fix": "Used consistent address and explained how the distance of the object affects the choice.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.desk.q1",
+      "severity": "minor",
+      "problem": "The Persian question and feedback used stiff existential phrasing.",
+      "fix": "Used the everyday phrasing from Lena’s reply.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.desk.q2",
+      "severity": "minor",
+      "problem": "The feedback credited обе alone with indicating the shared color.",
+      "fix": "Explained the full phrase.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.desk.q4",
+      "severity": "minor",
+      "problem": "The Persian pronoun could refer to either child and the explanation sounded like a formal declaration of ownership.",
+      "fix": "Made the owner explicit and explained the possessive in Lena’s reply.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.desk",
+      "severity": "minor",
+      "problem": "The listening excerpt began with a reference to initials without identifying the first pen.",
+      "fix": "Included Petya’s identification so the listener can distinguish the two pens.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.board.t1",
+      "severity": "minor",
+      "problem": "The Persian asked what Sonya could see instead of what was on the card.",
+      "fix": "Matched the question about the card.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.board.t6",
+      "severity": "minor",
+      "problem": "The Persian omitted the object marker for a specific letter in the dialogue, review and spelling tip.",
+      "fix": "Added را and made the spelling rule explicit in the tip.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.board",
+      "severity": "minor",
+      "problem": "The objective and production prompt used чай without marking it as the word being discussed.",
+      "fix": "Added Russian quotation marks around the cited word.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.board.q3",
+      "severity": "minor",
+      "problem": "The Russian asked which word to recall while the Persian asked about its spelling.",
+      "fix": "Asked which word Pavel uses as an example in both languages.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.board.q5",
+      "severity": "major",
+      "problem": "The generic gap instruction allowed a quoted string to be read as a literal transcription of a spelling mistake.",
+      "fix": "Used the teacher’s instruction to test agreement with букву. Only эту fits. The spelling choice remains in the unit review and production task.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.reading.t2",
+      "severity": "minor",
+      "problem": "The Persian construction for listening to music omitted به in the dialogue, vocabulary and answer feedback.",
+      "fix": "Used به موسیقی گوش دادن throughout.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.reading.t7",
+      "severity": "minor",
+      "problem": "The Persian added a sense of still being on page one and used an awkward expression for the page.",
+      "fix": "Conveyed the timing with اتفاقاً and described the page Alina is reading.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.reading.q4",
+      "severity": "minor",
+      "problem": "The Persian question used an unnatural location expression and the feedback added an unsupported sense of still.",
+      "fix": "Asked which page Alina is reading and answered directly.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.reading",
+      "severity": "minor",
+      "problem": "The second conjugation tip described the infinitive itself as ending in personal endings.",
+      "fix": "Specified the endings of the present forms and paired each with its subject.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.u4.assessment.application",
+      "severity": "minor",
+      "problem": "The feedback for music used an unnatural Persian construction for the proposed library activity.",
+      "fix": "Stated what Nikita suggests doing in the library.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.reading.q3",
+      "severity": "minor",
+      "problem": "The question could be read as a general question about library etiquette.",
+      "fix": "Asked specifically about Alina’s advice in both languages.",
+      "open": false
+    }
+  ]
+}
