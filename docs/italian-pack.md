@@ -34,7 +34,7 @@ has an empty `reverse.fa` list.
   CC BY-SA 4.0. For the entry history, look up the Italian headword on English
   Wiktionary. [Kaikki Italian dictionary](https://kaikki.org/dictionary/Italian/) · [English Wiktionary](https://en.wiktionary.org/)
 - Frequency data is from wordfreq under CC BY-SA 4.0. [wordfreq](https://github.com/rspeer/wordfreq)
-- Persian meanings and example translations are AI generated. So are a few example sentences.
+- Persian meanings and example translations are AI generated.
 - Some example sentences are from [Tatoeba](https://tatoeba.org/) under
   [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). `it/v2/tatoeba_credits.tsv` lists the authors.
 
