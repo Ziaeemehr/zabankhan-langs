@@ -5,18 +5,18 @@ The Italian bilingual dictionary uses the v2 shard format. The app reads
 
 ## Import and validate
 
-Run from the dictionary repository. Set the source to the finished Italian v2
+Run from a checkout of zabankhan-dict, which holds the tools. Set the source to the finished Italian v2
 directory from the app's `content-tools` export.
 
 ```sh
-ITALIAN_V2=/Users/ziaee/git/zabankhan/content-tools/out/it/v2
-python3 tools/import_en.py "$ITALIAN_V2" --lang it
-python3 tools/add_en_reverse.py --lang it
-python3 tools/validate.py --pack it/v2 --lang it --kind v2
+LANGS="$HOME/git/zabankhan-langs"
+ITALIAN_V2=$HOME/git/zabankhan/content-tools/out/it/v2
+python3 tools/import_en.py "$ITALIAN_V2" --lang it --root "$LANGS"
+python3 tools/add_en_reverse.py "$LANGS/it/v2" --lang it
+python3 tools/validate.py --pack "$LANGS/it/v2" --lang it --kind v2
 ```
 
-`python3 tools/publish.py "$ITALIAN_V2" it` is an alternative to the import
-command. The importer stages a copy, writes the credits, validates the staged
+The importer stages a copy, writes the credits, validates the staged
 pack, and swaps it into `it/v2`. Repeating an identical import leaves the
 target in place. The importer refuses a smaller pack unless explicitly invoked
 with `--allow-shrink`.

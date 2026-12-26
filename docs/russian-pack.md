@@ -14,18 +14,18 @@ and the builder must use the same map.
 
 ## Import and validate
 
-Run from the dictionary repository. Set the source to the finished Russian v2
+Run from a checkout of zabankhan-dict, which holds the tools. Set the source to the finished Russian v2
 directory from the app's `content-tools` export.
 
 ```sh
-RUSSIAN_V2=/Users/ziaee/git/zabankhan/content-tools/out/ru/v2
-python3 tools/import_en.py "$RUSSIAN_V2" --lang ru
-python3 tools/add_en_reverse.py --lang ru
-python3 tools/validate.py --pack ru/v2 --lang ru --kind v2
+LANGS="$HOME/git/zabankhan-langs"
+RUSSIAN_V2=$HOME/git/zabankhan/content-tools/out/ru/v2
+python3 tools/import_en.py "$RUSSIAN_V2" --lang ru --root "$LANGS"
+python3 tools/add_en_reverse.py "$LANGS/ru/v2" --lang ru
+python3 tools/validate.py --pack "$LANGS/ru/v2" --lang ru --kind v2
 ```
 
-`python3 tools/publish.py "$RUSSIAN_V2" ru` is an alternative to the import
-command. The importer stages a copy, writes the credits, validates the staged
+The importer stages a copy, writes the credits, validates the staged
 pack, and swaps it into `ru/v2`. Repeating an identical import leaves the
 target in place. The importer refuses a smaller pack unless explicitly invoked
 with `--allow-shrink`.
