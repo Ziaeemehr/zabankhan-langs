@@ -14,6 +14,17 @@
     },
     {
       "level": "A1",
+      "version": 2,
+      "file": "packs/it/a1-v2.json",
+      "sha256": "e2e01b0ba3cd688e5bdbd125f911ba1217e2069f40ccc75b8a52eb1a09d71c10",
+      "bytes": 402966,
+      "units": 10,
+      "lessons": 30,
+      "language": "it",
+      "audioBytes": 4913760
+    },
+    {
+      "level": "A1",
       "version": 1,
       "file": "packs/ru/a1-v1.json",
       "sha256": "51a7442bf79c391fe8823b7092dd02fbef3ce04c1d62e7cb9be5c95f26fc6a87",
@@ -22,6 +33,17 @@
       "lessons": 4,
       "language": "ru",
       "audioBytes": 649728
+    },
+    {
+      "level": "A1",
+      "version": 2,
+      "file": "packs/ru/a1-v2.json",
+      "sha256": "8cdb9f0716d2bec8e2ee36308d24b426d23c0b3532f2920bcd2548e016bfda26",
+      "bytes": 423010,
+      "units": 10,
+      "lessons": 30,
+      "language": "ru",
+      "audioBytes": 4814256
     }
   ]
 }
