@@ -5,19 +5,14 @@ Units 1 to 3 had their second review from Luna, except es unit 2; that one and u
 
 | Language | Level | Text | Review 1 | Review 2 | Audio | Pictures | Published |
 |---|---|---|---|---|---|---|---|
-| it | A1 | 10 units | done | done | 240 clips | 58 of 60 | v2, 2026-12-27 |
-| ru | A1 | 10 units | done | done | 240 clips | 54 of 60 | v2, 2026-12-27 |
+| it | A1 | 10 units | done | done | 240 clips | 60 of 60 | v2, 2026-12-27 |
+| ru | A1 | 10 units | done | done | 240 clips | 60 of 60 | v2, 2026-12-27 |
 
 A2 and B1 have a curriculum only (`drafts/<language>/curriculum.json`).
 
-## Pictures still to make
+## Pictures
 
-- [ ] `it.a1.vaporetto`
-- [ ] `ru.a1.tram`, `ru.a1.card`, `ru.a1.station`
-
-They wait for the Codex quota. `tools/lesson_pictures.py LANG A1` makes only the missing ones. The level is already published (`tools/publish_level.py LANG A1 --pictures-later`); commit the new pictures under the same names, no new pack version is needed.
-
-Pictures with a small fault, good enough to keep: `ru.a1.snow` 2 (Dasha has no skates on).
+Pictures with a small fault, good enough to keep: `ru.a1.snow` 2 (Dasha has no skates on), `it.a1.vaporetto` 2 (the boat looks like a bus).
 
 ## Audio to listen to
 
