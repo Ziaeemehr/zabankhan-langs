@@ -1,0 +1,1126 @@
+{
+ "unit": {
+  "id": "it.a1.u7",
+  "level": "A1",
+  "titleFr": "Giorni e appuntamenti",
+  "titleFa": "روزها و قرارها",
+  "order": 7,
+  "cover": "meeting",
+  "file": "a1/it.a1.u7.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u7.review.application",
+    "exercise": {
+     "id": "it.a1.u7.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "تشخیص روز و ساعت قرار تأییدشده"
+     },
+     "stimulus": "Pietro: Ecco, giovedì alle cinque c'è un posto libero.\nChiara: Perfetto, giovedì alle cinque va benissimo.",
+     "prompt": {
+      "fr": "Quando ha l'appuntamento Chiara?",
+      "fa": "کیارا چه روزی و چه ساعتی وقت دارد؟"
+     },
+     "options": {
+      "a": "Giovedì alle nove",
+      "b": "Giovedì alle cinque",
+      "c": "Venerdì alle cinque"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Pietro: Ecco, giovedì alle cinque c'è un posto libero.\nChiara: Perfetto, giovedì alle cinque va benissimo.",
+     "feedback": {
+      "fa": "کیارا وقت پنجشنبه ساعت پنج را قبول می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "ساعت قرار پنج است.",
+      "c": "روز قرار پنجشنبه است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u7.assessment.application",
+    "exercise": {
+     "id": "it.a1.u7.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "فهمیدن تغییر تصمیم فرانچسکا با توجه به ساعت کار شنبه"
+     },
+     "stimulus": "Francesca: Bene, vorrei ritirare una raccomandata dopo pranzo.\nFrancesca: Oggi è sabato. A che ora chiude la posta?\nDavide: Guardo gli orari. Il sabato chiude alle dodici e mezza.\nFrancesca: Ah, allora mi metto in fila adesso.",
+     "prompt": {
+      "fr": "Che cosa decide di fare Francesca quando sente l'orario?",
+      "fa": "فرانچسکا وقتی ساعت بسته شدن ادارهٔ پست را می‌شنود، چه تصمیمی می‌گیرد؟"
+     },
+     "options": {
+      "a": "Tornare dopo pranzo",
+      "b": "Tornare lunedì",
+      "c": "Mettersi in fila subito"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Francesca: Bene, vorrei ritirare una raccomandata dopo pranzo.\nFrancesca: Oggi è sabato. A che ora chiude la posta?\nDavide: Guardo gli orari. Il sabato chiude alle dodici e mezza.\nFrancesca: Ah, allora mi metto in fila adesso.",
+     "feedback": {
+      "fa": "فرانچسکا می‌فهمد ادارهٔ پست ساعت دوازده و نیم بسته می‌شود و تصمیم می‌گیرد همان لحظه در صف بایستد."
+     },
+     "distractorFeedback": {
+      "a": "فرانچسکا اول می‌خواست بعد از ناهار نامه را بگیرد. حالا می‌گوید «adesso»، یعنی همین حالا.",
+      "b": "فرانچسکا دوشنبه نمی‌گوید؛ همان امروز در صف می‌ایستد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.dentista",
+   "targetLanguage": "it",
+   "titleFr": "Giovedì alle cinque",
+   "objectiveFr": "Prendi un appuntamento dal dentista per un giorno e un'ora precisi.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Chiara",
+     "french": "Buongiorno. Vorrei un appuntamento con il dentista.",
+     "persian": "سلام، می‌خواستم از دندان‌پزشک وقت بگیرم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Pietro",
+     "french": "Certo. Può venire domani alle nove?",
+     "persian": "حتماً. فردا ساعت نه می‌توانید بیایید؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Chiara",
+     "french": "La mattina lavoro. Posso venire nel pomeriggio?",
+     "persian": "صبح‌ها کار می‌کنم. می‌توانم بعدازظهر بیایم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Pietro",
+     "french": "Un attimo, guardo l'agenda.",
+     "persian": "یک لحظه، دفتر نوبت‌ها را چک می‌کنم."
+    },
+    {
+     "id": "t5",
+     "speaker": "Pietro",
+     "french": "Ecco, giovedì alle cinque c'è un posto libero.",
+     "persian": "بله، پنجشنبه ساعت پنج یک وقت خالی داریم.",
+     "image": "images/it/a1/it.a1.dentista-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Chiara",
+     "french": "Perfetto, giovedì alle cinque va benissimo.",
+     "persian": "عالی است، پنجشنبه ساعت پنج خیلی خوب است."
+    },
+    {
+     "id": "t7",
+     "speaker": "Pietro",
+     "french": "Le scrivo la data qui. Giovedì 12 marzo.",
+     "persian": "تاریخ را اینجا برایتان می‌نویسم. پنجشنبه دوازدهم مارس."
+    },
+    {
+     "id": "t8",
+     "speaker": "Chiara",
+     "french": "Grazie, metto il biglietto in borsa.",
+     "persian": "ممنون، یادداشت را می‌گذارم توی کیفم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "un appuntamento",
+     "persian": "یک وقت ملاقات"
+    },
+    {
+     "french": "il dentista",
+     "persian": "دندان‌پزشک"
+    },
+    {
+     "french": "nel pomeriggio",
+     "persian": "بعدازظهر"
+    },
+    {
+     "french": "un posto libero",
+     "persian": "یک وقت خالی"
+    },
+    {
+     "french": "la data",
+     "persian": "تاریخ"
+    }
+   ],
+   "usageNoteFa": "برای گرفتن وقت از مطب، «Vorrei un appuntamento» درخواست مؤدبانه‌ای است.",
+   "questions": [
+    {
+     "id": "it.a1.dentista.q1",
+     "exercise": {
+      "id": "it.a1.dentista.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص دلیل مراجعهٔ کیارا"
+      },
+      "stimulus": "Chiara: Buongiorno. Vorrei un appuntamento con il dentista.",
+      "prompt": {
+       "fr": "Che cosa vuole Chiara?",
+       "fa": "کیارا چه می‌خواهد؟"
+      },
+      "options": {
+       "a": "Un appuntamento con il dentista",
+       "b": "Un indirizzo",
+       "c": "Un numero di telefono"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "un appuntamento con il dentista",
+      "feedback": {
+       "fa": "کیارا می‌خواهد از دندان‌پزشک وقت بگیرد."
+      },
+      "distractorFeedback": {
+       "b": "کیارا آدرس نمی‌خواهد؛ می‌خواهد وقت بگیرد.",
+       "c": "کیارا شماره تلفن نمی‌خواهد؛ وقت ملاقات می‌خواهد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.dentista.q2",
+     "exercise": {
+      "id": "it.a1.dentista.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن دلیل رد کردن وقت صبح"
+      },
+      "stimulus": "Pietro: Certo. Può venire domani alle nove?\nChiara: La mattina lavoro. Posso venire nel pomeriggio?",
+      "prompt": {
+       "fr": "Perché Chiara non può venire alle nove?",
+       "fa": "چرا کیارا نمی‌تواند ساعت نه بیاید؟"
+      },
+      "options": {
+       "a": "Ha lezione.",
+       "b": "Ha un altro appuntamento.",
+       "c": "Lavora."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "La mattina lavoro.",
+      "feedback": {
+       "fa": "کیارا صبح‌ها کار می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "کیارا از درس حرفی نمی‌زند؛ می‌گوید صبح‌ها کار می‌کند.",
+       "b": "دلیلش کار صبح است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.dentista.q3",
+     "exercise": {
+      "id": "it.a1.dentista.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص روزی که وقت خالی هست"
+      },
+      "stimulus": "Pietro: Un attimo, guardo l'agenda.\nPietro: Ecco, giovedì alle cinque c'è un posto libero.",
+      "prompt": {
+       "fr": "Quando c'è un posto libero nel pomeriggio?",
+       "fa": "چه روزی بعدازظهر وقت خالی هست؟"
+      },
+      "options": {
+       "a": "Martedì",
+       "b": "Giovedì",
+       "c": "Venerdì"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "giovedì alle cinque",
+      "feedback": {
+       "fa": "پیترو برای پنجشنبه بعدازظهر وقت خالی پیدا می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "پیترو سه‌شنبه نمی‌گوید؛ می‌گوید «giovedì»، یعنی پنجشنبه.",
+       "c": "پیترو برای جمعه وقت خالی نمی‌گوید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.dentista.q4",
+     "exercise": {
+      "id": "it.a1.dentista.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "خواندن تاریخ قرار"
+      },
+      "stimulus": "Pietro: Le scrivo la data qui. Giovedì 12 marzo.",
+      "prompt": {
+       "fr": "Che data scrive Pietro?",
+       "fa": "پیترو چه تاریخی را می‌نویسد؟"
+      },
+      "options": {
+       "a": "Il 12 marzo",
+       "b": "Il 12 maggio",
+       "c": "Il 20 marzo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Giovedì 12 marzo.",
+      "feedback": {
+       "fa": "پیترو تاریخ دوازدهم مارس را می‌نویسد."
+      },
+      "distractorFeedback": {
+       "b": "ماه مورد نظر مارس است.",
+       "c": "روز قرار دوازدهم ماه است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.dentista.q5",
+     "exercise": {
+      "id": "it.a1.dentista.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "کاربرد مصدر بعد از فعل کمکی"
+      },
+      "stimulus": "Certo. Può ___ domani alle nove?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "viene",
+       "b": "vieni",
+       "c": "venire"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Può",
+      "feedback": {
+       "fa": "بعد از «può» مصدر «venire» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«viene» فعل صرف‌شده است. اینجا مصدر لازم است.",
+       "b": "«vieni» شکل فعل برای «تو» است. بعد از «può» مصدر می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.dentista.q6",
+     "reorder": {
+      "id": "it.a1.dentista.q6",
+      "sentence": "Vorrei un appuntamento con il dentista.",
+      "tokens": [
+       "con",
+       "dentista.",
+       "un",
+       "Vorrei",
+       "il",
+       "appuntamento"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.dentista.webp",
+   "grammarNoteIds": [
+    "ora-e-data",
+    "verbi-modali"
+   ],
+   "unitId": "it.a1.u7",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن ساعت قرار، قبل از عدد ساعت «alle» می‌آورید. برای ساعت یک می‌گویید «all'una». در تاریخ، شمارهٔ روز پیش از نام ماه می‌آید.",
+     "examplesFr": [
+      "Giovedì alle cinque.",
+      "Giovedì 12 marzo."
+     ],
+     "noteId": "ora-e-data"
+    },
+    {
+     "tipFa": "بعد از «posso» یا «può» فعل دوم به صورت مصدر می‌آید. برای پرسیدن از مخاطب با احترام از «può» استفاده کنید.",
+     "examplesFr": [
+      "Posso venire nel pomeriggio?",
+      "Può venire domani alle nove?"
+     ],
+     "noteId": "verbi-modali"
+    }
+   ],
+   "resourceTags": [
+    "health",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "So prendere un appuntamento per un giorno e un'ora precisi."
+    ],
+    "goals": [
+     "book_appointment",
+     "agree_on_day_and_time"
+    ],
+    "reviewOf": [
+     "it.a1.morning",
+     "it.a1.giacca"
+    ],
+    "production": {
+     "promptFr": "Chiedi un appuntamento dal dentista. Di' che giorno puoi venire e proponi un'ora.",
+     "promptFa": "از دندان‌پزشک وقت بگیرید. بگویید چه روزی می‌توانید بیایید و ساعتی پیشنهاد کنید.",
+     "sampleAnswer": "Buongiorno, vorrei un appuntamento. Posso venire venerdì alle quattro?",
+     "checklistFr": [
+      "Chiedi un appuntamento.",
+      "Indica il giorno.",
+      "Proponi un'ora."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t1",
+      "t2"
+     ],
+     "promptFr": "Che ora propone Pietro all'inizio?",
+     "options": {
+      "a": "Alle otto",
+      "b": "Alle nove",
+      "c": "Alle dieci"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Chiara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long auburn braid, tall and slim, cream blouse and green trousers"
+    },
+    "Pietro": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Wavy dark hair and stubble, medium build, burgundy sweater and grey jeans"
+    }
+   }
+  },
+  {
+   "id": "it.a1.posta",
+   "targetLanguage": "it",
+   "titleFr": "A che ora chiude la posta?",
+   "objectiveFr": "Chiedi a che ora apre e chiude l'ufficio postale.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Francesca",
+     "french": "Scusi, a che ora apre la posta?",
+     "persian": "ببخشید، ادارهٔ پست چه ساعتی باز می‌شود؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Davide",
+     "french": "Alle otto e mezza. È già aperta!",
+     "persian": "ساعت هشت و نیم. همین حالا هم باز است!"
+    },
+    {
+     "id": "t3",
+     "speaker": "Francesca",
+     "french": "Bene, vorrei ritirare una raccomandata dopo pranzo.",
+     "persian": "خب، می‌خواهم بعد از ناهار یک نامهٔ سفارشی تحویل بگیرم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Francesca",
+     "french": "Oggi è sabato. A che ora chiude la posta?",
+     "persian": "امروز شنبه است. ادارهٔ پست چه ساعتی بسته می‌شود؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Davide",
+     "french": "Guardo gli orari. Il sabato chiude alle dodici e mezza.",
+     "persian": "ساعت کاری را چک می‌کنم. شنبه‌ها ساعت دوازده و نیم بسته می‌شود.",
+     "image": "images/it/a1/it.a1.posta-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Francesca",
+     "french": "Ah, allora mi metto in fila adesso.",
+     "persian": "آهان، پس همین حالا می‌روم توی صف."
+    },
+    {
+     "id": "t7",
+     "speaker": "Davide",
+     "french": "Per le raccomandate la fila è qui.",
+     "persian": "صف تحویل نامه‌های سفارشی اینجاست."
+    },
+    {
+     "id": "t8",
+     "speaker": "Francesca",
+     "french": "Grazie, prendo il numero.",
+     "persian": "ممنون، شمارهٔ نوبت می‌گیرم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "la posta",
+     "persian": "ادارهٔ پست"
+    },
+    {
+     "french": "ritirare una raccomandata",
+     "persian": "تحویل گرفتن نامهٔ سفارشی"
+    },
+    {
+     "french": "dopo pranzo",
+     "persian": "بعد از ناهار"
+    },
+    {
+     "french": "gli orari",
+     "persian": "ساعت کاری"
+    },
+    {
+     "french": "in fila",
+     "persian": "در صف"
+    }
+   ],
+   "usageNoteFa": "در بعضی اداره‌های پست ایتالیا برای گرفتن نوبت از دستگاه شماره می‌گیرید. «Prendo il numero» یعنی «شمارهٔ نوبت می‌گیرم».",
+   "questions": [
+    {
+     "id": "it.a1.posta.q1",
+     "exercise": {
+      "id": "it.a1.posta.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن ساعت باز شدن ادارهٔ پست"
+      },
+      "stimulus": "Francesca: Scusi, a che ora apre la posta?\nDavide: Alle otto e mezza. È già aperta!",
+      "prompt": {
+       "fr": "A che ora apre la posta?",
+       "fa": "ادارهٔ پست چه ساعتی باز می‌شود؟"
+      },
+      "options": {
+       "a": "Alle otto",
+       "b": "Alle otto e mezza",
+       "c": "Alle nove e mezza"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Alle otto e mezza.",
+      "feedback": {
+       "fa": "ادارهٔ پست ساعت هشت و نیم باز می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "داویده ساعت هشت را نمی‌گوید؛ می‌گوید «otto e mezza»، یعنی هشت و نیم.",
+       "c": "داویده نه و نیم نمی‌گوید؛ ساعت هشت و نیم را می‌گوید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.posta.q2",
+     "exercise": {
+      "id": "it.a1.posta.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص کار فرانچسکا در ادارهٔ پست"
+      },
+      "stimulus": "Francesca: Bene, vorrei ritirare una raccomandata dopo pranzo.",
+      "prompt": {
+       "fr": "Che cosa vuole fare Francesca?",
+       "fa": "فرانچسکا می‌خواهد چه کار کند؟"
+      },
+      "options": {
+       "a": "Ritirare una raccomandata",
+       "b": "Spedire una lettera",
+       "c": "Comprare un francobollo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "ritirare una raccomandata",
+      "feedback": {
+       "fa": "فرانچسکا می‌خواهد نامهٔ سفارشی‌اش را تحویل بگیرد."
+      },
+      "distractorFeedback": {
+       "b": "«spedire» یعنی فرستادن؛ فرانچسکا نامه‌ای نمی‌فرستد.",
+       "c": "فرانچسکا تمبر نمی‌خرد؛ نامهٔ سفارشی را تحویل می‌گیرد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.posta.q3",
+     "exercise": {
+      "id": "it.a1.posta.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص روز هفته"
+      },
+      "stimulus": "Francesca: Bene, vorrei ritirare una raccomandata dopo pranzo.\nFrancesca: Oggi è sabato. A che ora chiude la posta?",
+      "prompt": {
+       "fr": "Che giorno è oggi?",
+       "fa": "امروز چه روزی است؟"
+      },
+      "options": {
+       "a": "Venerdì",
+       "b": "Domenica",
+       "c": "Sabato"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Oggi è sabato.",
+      "feedback": {
+       "fa": "فرانچسکا می‌گوید امروز شنبه است."
+      },
+      "distractorFeedback": {
+       "a": "«venerdì» یعنی جمعه، نه شنبه. امروز شنبه است.",
+       "b": "یکشنبه در ایتالیایی «domenica» است. امروز شنبه است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.posta.q4",
+     "exercise": {
+      "id": "it.a1.posta.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن ساعت بسته شدن ادارهٔ پست در روزهای شنبه"
+      },
+      "stimulus": "Francesca: Oggi è sabato. A che ora chiude la posta?\nDavide: Guardo gli orari. Il sabato chiude alle dodici e mezza.",
+      "prompt": {
+       "fr": "A che ora chiude la posta il sabato?",
+       "fa": "ادارهٔ پست شنبه‌ها چه ساعتی بسته می‌شود؟"
+      },
+      "options": {
+       "a": "A mezzogiorno",
+       "b": "Alle dodici e mezza",
+       "c": "All'una e mezza"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "chiude alle dodici e mezza",
+      "feedback": {
+       "fa": "شنبه‌ها ادارهٔ پست ساعت دوازده و نیم بسته می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "ادارهٔ پست نیم ساعت بعد از ساعت دوازده بسته می‌شود.",
+       "c": "داویده یک و نیم نمی‌گوید؛ می‌گوید دوازده و نیم."
+      }
+     }
+    },
+    {
+     "id": "it.a1.posta.q5",
+     "exercise": {
+      "id": "it.a1.posta.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "صرف فعل باز شدن برای سوم شخص مفرد"
+      },
+      "stimulus": "Scusi, a che ora ___ la posta?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "apre",
+       "b": "aprire",
+       "c": "aperto"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "la posta",
+      "feedback": {
+       "fa": "«la posta» مفرد است و با «apre» می‌آید."
+      },
+      "distractorFeedback": {
+       "b": "«aprire» مصدر است. اینجا باید فعل را برای سوم شخص مفرد صرف کنید.",
+       "c": "«aperto» اسم مفعول است. اینجا فعل زمان حال لازم است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.posta.q6",
+     "reorder": {
+      "id": "it.a1.posta.q6",
+      "sentence": "Per le raccomandate la fila è qui.",
+      "tokens": [
+       "fila",
+       "le",
+       "è",
+       "Per",
+       "qui.",
+       "la",
+       "raccomandate"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.posta.webp",
+   "grammarNoteIds": [
+    "presente-dei-verbi-in-ire",
+    "domande"
+   ],
+   "unitId": "it.a1.u7",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "فعل «aprire» به «ire» ختم می‌شود. در زمان حال برای «من» می‌گویید «apro» و برای «او» یا یک اداره می‌گویید «apre».",
+     "examplesFr": [
+      "Apro la porta.",
+      "La posta apre alle otto e mezza."
+     ],
+     "noteId": "presente-dei-verbi-in-ire"
+    },
+    {
+     "tipFa": "برای پرسیدن ساعت انجام کاری، جمله را با «A che ora» شروع کنید.",
+     "examplesFr": [
+      "A che ora apre la posta?",
+      "A che ora chiude la posta?"
+     ],
+     "noteId": "domande"
+    }
+   ],
+   "resourceTags": [
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere a che ora apre e chiude un ufficio."
+    ],
+    "goals": [
+     "ask_opening_time",
+     "ask_closing_time"
+    ],
+    "reviewOf": [
+     "it.a1.dentista",
+     "it.a1.farmacia"
+    ],
+    "production": {
+     "promptFr": "Chiedi a che ora apre e a che ora chiude la posta il sabato.",
+     "promptFa": "بپرسید ادارهٔ پست شنبه‌ها چه ساعتی باز و چه ساعتی بسته می‌شود.",
+     "sampleAnswer": "Scusi, a che ora apre la posta il sabato? E a che ora chiude?",
+     "checklistFr": [
+      "Chiedi l'ora di apertura.",
+      "Chiedi l'ora di chiusura.",
+      "Indica il giorno."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Che cosa prende Francesca?",
+     "options": {
+      "a": "Una penna",
+      "b": "Un biglietto del bus",
+      "c": "Il numero"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Francesca": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Straight white bob, slender, red glasses and a turquoise coat"
+    },
+    "Davide": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Shaved head and short black beard, muscular, olive overshirt and jeans"
+    }
+   }
+  },
+  {
+   "id": "it.a1.ritardo",
+   "targetLanguage": "it",
+   "titleFr": "Dieci minuti di ritardo",
+   "objectiveFr": "Spiega perché arrivi in ritardo e cambia il posto dell'appuntamento.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Amina",
+     "french": "Ciao Marco, sono sull'autobus. Scusa, arrivo in ritardo.",
+     "persian": "سلام مارکو، توی اتوبوسم. ببخش، دیر می‌رسم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Marco",
+     "french": "Tranquilla, sono già in biblioteca. Sono le quattro.",
+     "persian": "خیالت راحت، من که همین حالا هم توی کتابخانه‌ام. ساعت چهار است."
+    },
+    {
+     "id": "t3",
+     "speaker": "Amina",
+     "french": "L'autobus è in ritardo di dieci minuti.",
+     "persian": "اتوبوس ده دقیقه تأخیر دارد."
+    },
+    {
+     "id": "t4",
+     "speaker": "Marco",
+     "french": "Allora ci vediamo alle quattro e dieci?",
+     "persian": "پس ساعت چهار و ده دقیقه همدیگر را ببینیم؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Amina",
+     "french": "Sì, ma all'ingresso della biblioteca, va bene?",
+     "persian": "آره، ولی جلوی ورودی کتابخانه، خوبه؟",
+     "image": "images/it/a1/it.a1.ritardo-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Marco",
+     "french": "Certo, scendo io. Ho i libri con me.",
+     "persian": "حتماً، خودم می‌آیم پایین. کتاب‌ها همراهم هستند."
+    },
+    {
+     "id": "t7",
+     "speaker": "Amina",
+     "french": "Grazie! Oggi studiamo italiano, vero?",
+     "persian": "ممنون! امروز ایتالیایی می‌خوانیم، درسته؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Marco",
+     "french": "Sì, a tra poco! Ti aspetto all'ingresso.",
+     "persian": "آره، تا چند دقیقهٔ دیگر! جلوی ورودی منتظرت می‌مانم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "l'autobus",
+     "persian": "اتوبوس"
+    },
+    {
+     "french": "in ritardo",
+     "persian": "با تأخیر"
+    },
+    {
+     "french": "ci vediamo",
+     "persian": "همدیگر را می‌بینیم"
+    },
+    {
+     "french": "all'ingresso della biblioteca",
+     "persian": "جلوی ورودی کتابخانه"
+    },
+    {
+     "french": "a tra poco",
+     "persian": "تا چند دقیقهٔ دیگر"
+    }
+   ],
+   "usageNoteFa": "وقتی قرار است به‌زودی همدیگر را ببینید، می‌توانید موقع خداحافظی بگویید «A tra poco!».",
+   "questions": [
+    {
+     "id": "it.a1.ritardo.q1",
+     "exercise": {
+      "id": "it.a1.ritardo.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص محل آمینا هنگام تماس"
+      },
+      "stimulus": "Amina: Ciao Marco, sono sull'autobus. Scusa, arrivo in ritardo.\nMarco: Tranquilla, sono già in biblioteca. Sono le quattro.",
+      "prompt": {
+       "fr": "Dov'è Amina?",
+       "fa": "آمینا کجاست؟"
+      },
+      "options": {
+       "a": "In biblioteca",
+       "b": "Alla fermata",
+       "c": "Sull'autobus"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "sono sull'autobus",
+      "feedback": {
+       "fa": "آمینا می‌گوید در اتوبوس است."
+      },
+      "distractorFeedback": {
+       "a": "مارکو در کتابخانه است.",
+       "b": "آمینا توی اتوبوس است، نه در ایستگاه."
+      }
+     }
+    },
+    {
+     "id": "it.a1.ritardo.q2",
+     "exercise": {
+      "id": "it.a1.ritardo.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن دلیل تأخیر آمینا"
+      },
+      "stimulus": "Amina: Ciao Marco, sono sull'autobus. Scusa, arrivo in ritardo.\nMarco: Tranquilla, sono già in biblioteca. Sono le quattro.\nAmina: L'autobus è in ritardo di dieci minuti.",
+      "prompt": {
+       "fr": "Perché Amina arriva tardi?",
+       "fa": "چرا آمینا دیر می‌رسد؟"
+      },
+      "options": {
+       "a": "L'autobus è in ritardo.",
+       "b": "Amina cerca la biblioteca.",
+       "c": "Amina aspetta un'amica."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "L'autobus è in ritardo di dieci minuti.",
+      "feedback": {
+       "fa": "اتوبوس آمینا ده دقیقه تأخیر دارد."
+      },
+      "distractorFeedback": {
+       "b": "آمینا می‌گوید اتوبوس دیر کرده است.",
+       "c": "آمینا منتظر کسی نیست؛ او توی اتوبوس است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.ritardo.q3",
+     "exercise": {
+      "id": "it.a1.ritardo.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص ساعت جدید قرار"
+      },
+      "stimulus": "Amina: L'autobus è in ritardo di dieci minuti.\nMarco: Allora ci vediamo alle quattro e dieci?\nAmina: Sì, ma all'ingresso della biblioteca, va bene?",
+      "prompt": {
+       "fr": "A che ora si vedono?",
+       "fa": "چه ساعتی همدیگر را می‌بینند؟"
+      },
+      "options": {
+       "a": "Alle quattro",
+       "b": "Alle quattro e dieci",
+       "c": "Alle quattro e venti"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "alle quattro e dieci",
+      "feedback": {
+       "fa": "آمینا قبول می‌کند که ساعت چهار و ده دقیقه همدیگر را ببینند."
+      },
+      "distractorFeedback": {
+       "a": "مارکو ساعت چهار و ده دقیقه را پیشنهاد می‌دهد، نه ساعت چهار.",
+       "c": "مارکو می‌گوید «quattro e dieci»، یعنی چهار و ده دقیقه."
+      }
+     }
+    },
+    {
+     "id": "it.a1.ritardo.q4",
+     "exercise": {
+      "id": "it.a1.ritardo.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص محل جدید قرار"
+      },
+      "stimulus": "Amina: Sì, ma all'ingresso della biblioteca, va bene?\nMarco: Certo, scendo io. Ho i libri con me.\nAmina: Grazie! Oggi studiamo italiano, vero?\nMarco: Sì, a tra poco! Ti aspetto all'ingresso.",
+      "prompt": {
+       "fr": "Dove si vedono Amina e Marco?",
+       "fa": "آمینا و مارکو کجا همدیگر را می‌بینند؟"
+      },
+      "options": {
+       "a": "Alla fermata dell'autobus",
+       "b": "Al bar",
+       "c": "All'ingresso della biblioteca"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ti aspetto all'ingresso",
+      "feedback": {
+       "fa": "مارکو جلوی ورودی کتابخانه منتظر آمینا می‌ماند."
+      },
+      "distractorFeedback": {
+       "a": "قرار جلوی ایستگاه اتوبوس نیست؛ جلوی ورودی کتابخانه است.",
+       "b": "در این گفت‌وگو حرفی از کافه نیست."
+      }
+     }
+    },
+    {
+     "id": "it.a1.ritardo.q5",
+     "exercise": {
+      "id": "it.a1.ritardo.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "صرف فعل بودن برای سوم شخص مفرد"
+      },
+      "stimulus": "L'autobus ___ in ritardo di dieci minuti.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "sono",
+       "b": "è",
+       "c": "sei"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "L'autobus",
+      "feedback": {
+       "fa": "«l'autobus» سوم شخص مفرد است و با «è» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«sono» برای «من» یا «آن‌ها» است. اینجا دربارهٔ یک اتوبوس صحبت می‌شود.",
+       "c": "«sei» برای «تو» است. فاعل جمله اتوبوس است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.ritardo.q6",
+     "reorder": {
+      "id": "it.a1.ritardo.q6",
+      "sentence": "Sono le quattro.",
+      "tokens": [
+       "quattro.",
+       "Sono",
+       "le"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.ritardo.webp",
+   "grammarNoteIds": [
+    "presente-dei-verbi-irregolari",
+    "preposizioni-semplici"
+   ],
+   "unitId": "it.a1.u7",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "فعل «essere» در زمان حال بی‌قاعده است. برای «من» از «sono» و برای یک چیز مثل اتوبوس از «è» استفاده کنید.",
+     "examplesFr": [
+      "Sono già in biblioteca.",
+      "L'autobus è in ritardo."
+     ],
+     "noteId": "presente-dei-verbi-irregolari"
+    },
+    {
+     "tipFa": "برای گفتن اینکه کجا هستید، می‌توانید بگویید «in biblioteca». برای بیان مدت تأخیر، بعد از «in ritardo» از «di» استفاده کنید.",
+     "examplesFr": [
+      "Sono in biblioteca.",
+      "Sono in ritardo di dieci minuti."
+     ],
+     "noteId": "preposizioni-semplici"
+    }
+   ],
+   "resourceTags": [
+    "transport",
+    "school",
+    "plans"
+   ],
+   "study": {
+    "canDoFr": [
+     "So spiegare perché arrivo con un po' di ritardo.",
+     "So proporre un nuovo punto d'incontro."
+    ],
+    "goals": [
+     "explain_delay",
+     "change_meeting_point"
+    ],
+    "reviewOf": [
+     "it.a1.dentista",
+     "it.a1.directions"
+    ],
+    "production": {
+     "promptFr": "Chiama un amico. Spiega perché arrivi tardi. Di' quanti minuti di ritardo hai. Proponi un altro posto per l'incontro.",
+     "promptFa": "به دوستی زنگ بزنید. بگویید چرا و چند دقیقه دیر می‌رسید و جای دیگری برای قرار پیشنهاد کنید.",
+     "sampleAnswer": "Scusa, l'autobus è in ritardo di cinque minuti. Ci vediamo davanti al bar?",
+     "checklistFr": [
+      "Spiega il motivo del ritardo.",
+      "Indica i minuti.",
+      "Proponi un altro posto."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Che cosa ha Marco con sé?",
+     "options": {
+      "a": "I libri",
+      "b": "Il computer",
+      "c": "Il quaderno"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Amina": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short tight black curls, tall and athletic, orange jacket and dark trousers"
+    },
+    "Marco": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short black curls, broad shoulders, navy polo and beige chinos"
+    }
+   }
+  }
+ ]
+}

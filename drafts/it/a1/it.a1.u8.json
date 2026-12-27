@@ -1,0 +1,1122 @@
+{
+ "unit": {
+  "id": "it.a1.u8",
+  "level": "A1",
+  "titleFr": "Il tempo e il fine settimana",
+  "titleFa": "آب‌وهوا و آخر هفته",
+  "order": 8,
+  "cover": "directions",
+  "file": "a1/it.a1.u8.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u8.review.application",
+    "exercise": {
+     "id": "it.a1.u8.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "انتخاب مسیر مناسب برای پیاده‌روی در باران"
+     },
+     "stimulus": "Giulia: Sul sentiero per San Luca piove forte.\nAndrea: Hai un ombrello?\nGiulia: No, ma possiamo andare sotto il portico!\nAndrea: Giusto! Sotto il portico siamo al riparo.",
+     "prompt": {
+      "fr": "Giulia e Andrea vogliono camminare senza bagnarsi. Dove vanno?",
+      "fa": "جولیا و آندره‌آ می‌خواهند پیاده بروند و خیس نشوند. از کدام مسیر می‌روند؟"
+     },
+     "options": {
+      "a": "Sotto il portico",
+      "b": "Sul sentiero",
+      "c": "In piazza"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Giulia: Sul sentiero per San Luca piove forte.\nAndrea: Hai un ombrello?\nGiulia: No, ma possiamo andare sotto il portico!\nAndrea: Giusto! Sotto il portico siamo al riparo.",
+     "feedback": {
+      "fa": "جولیا مسیر زیر رواق را پیشنهاد می‌کند و آندره‌آ هم موافق است."
+     },
+     "distractorFeedback": {
+      "b": "در مسیر پیاده‌روی باران شدیدی می‌بارد.",
+      "c": "جولیا مسیر زیر رواق را پیشنهاد می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u8.assessment.application",
+    "exercise": {
+     "id": "it.a1.u8.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "تشخیص برنامهٔ مناسب برای ساحل در هوای بادی"
+     },
+     "stimulus": "Beatrice: Che onde alte! C'è troppo vento.\nCarlo: Con questo mare non possiamo fare il bagno.\nBeatrice: Però possiamo fare una passeggiata sul lungomare.\nCarlo: Volentieri! E dopo prendiamo un gelato?\nBeatrice: Certo, conosco una gelateria qui vicino.",
+     "prompt": {
+      "fr": "Che cosa decidono di fare Beatrice e Carlo?",
+      "fa": "بئاتریچه و کارلو تصمیم می‌گیرند چه کار کنند؟"
+     },
+     "options": {
+      "a": "Fare il bagno e poi prendere un gelato",
+      "b": "Restare in spiaggia e aspettare",
+      "c": "Camminare sul lungomare e poi prendere un gelato"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Beatrice: Che onde alte! C'è troppo vento.\nCarlo: Con questo mare non possiamo fare il bagno.\nBeatrice: Però possiamo fare una passeggiata sul lungomare.\nCarlo: Volentieri! E dopo prendiamo un gelato?\nBeatrice: Certo, conosco una gelateria qui vicino.",
+     "feedback": {
+      "fa": "اول کنار ساحل قدم می‌زنند و بعد بستنی می‌خورند."
+     },
+     "distractorFeedback": {
+      "a": "کارلو می‌گوید با این وضع دریا نمی‌توانند شنا کنند.",
+      "b": "هیچ‌کدام پیشنهاد نمی‌کند در ساحل بمانند و صبر کنند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.pioggia",
+   "targetLanguage": "it",
+   "titleFr": "Piove sui colli",
+   "objectiveFr": "Descrivi il tempo e scegli la strada per San Luca.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Giulia",
+     "french": "Andrea, guarda! Piove già sui colli.",
+     "persian": "آندره‌آ، نگاه کن! روی تپه‌ها باران شروع شده."
+    },
+    {
+     "id": "t2",
+     "speaker": "Andrea",
+     "french": "E qui a Bologna c'è anche vento.",
+     "persian": "اینجا در بولونیا باد هم می‌وزد."
+    },
+    {
+     "id": "t3",
+     "speaker": "Giulia",
+     "french": "Sul sentiero per San Luca piove forte.",
+     "persian": "در مسیر پیاده‌روی سان لوکا باران شدیدی می‌بارد."
+    },
+    {
+     "id": "t4",
+     "speaker": "Andrea",
+     "french": "Hai un ombrello?",
+     "persian": "چتر داری؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Giulia",
+     "french": "No, ma possiamo andare sotto il portico!",
+     "persian": "نه، ولی می‌توانیم از زیر رواق برویم!",
+     "image": "images/it/a1/it.a1.pioggia-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Andrea",
+     "french": "Giusto! Sotto il portico siamo al riparo.",
+     "persian": "درست می‌گویی! زیر رواق از باران در امانیم."
+    },
+    {
+     "id": "t7",
+     "speaker": "Giulia",
+     "french": "E ci sono anche le panchine.",
+     "persian": "تازه نیمکت هم هست."
+    },
+    {
+     "id": "t8",
+     "speaker": "Andrea",
+     "french": "Bene, allora andiamo di là.",
+     "persian": "خوب است، پس از آن طرف برویم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "piove forte",
+     "persian": "باران شدیدی می‌بارد"
+    },
+    {
+     "french": "c'è anche vento",
+     "persian": "باد هم می‌وزد"
+    },
+    {
+     "french": "sul sentiero",
+     "persian": "در مسیر پیاده‌روی"
+    },
+    {
+     "french": "sotto il portico",
+     "persian": "زیر رواق"
+    },
+    {
+     "french": "al riparo",
+     "persian": "در پناه"
+    }
+   ],
+   "usageNoteFa": "در بولونیا، رواق‌های سرپوشیدهٔ کنار خیابان به عابران کمک می‌کنند زیر باران خیس نشوند.",
+   "questions": [
+    {
+     "id": "it.a1.pioggia.q1",
+     "exercise": {
+      "id": "it.a1.pioggia.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص وضع هوا روی تپه‌ها"
+      },
+      "stimulus": "Giulia: Andrea, guarda! Piove già sui colli.\nAndrea: E qui a Bologna c'è anche vento.",
+      "prompt": {
+       "fr": "Che tempo fa sui colli?",
+       "fa": "روی تپه‌ها هوا چطور است؟"
+      },
+      "options": {
+       "a": "C'è il sole.",
+       "b": "Piove.",
+       "c": "Nevica."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Giulia: Andrea, guarda! Piove già sui colli.\nAndrea: E qui a Bologna c'è anche vento.",
+      "feedback": {
+       "fa": "جولیا می‌گوید روی تپه‌ها باران می‌بارد."
+      },
+      "distractorFeedback": {
+       "a": "جولیا از باران خبر می‌دهد.",
+       "c": "«Nevica» یعنی برف می‌بارد. در گفت‌وگو از برف حرفی نیست."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pioggia.q2",
+     "exercise": {
+      "id": "it.a1.pioggia.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص شدت باران"
+      },
+      "stimulus": "Giulia: Sul sentiero per San Luca piove forte.",
+      "prompt": {
+       "fr": "Quanto piove sul sentiero?",
+       "fa": "باران در مسیر پیاده‌روی چقدر شدید است؟"
+      },
+      "options": {
+       "a": "Piove forte.",
+       "b": "Piove poco.",
+       "c": "Non piove più."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Giulia: Sul sentiero per San Luca piove forte.",
+      "feedback": {
+       "fa": "«Piove forte» یعنی باران شدید است."
+      },
+      "distractorFeedback": {
+       "b": "«Forte» شدت باران را نشان می‌دهد.",
+       "c": "باران قطع نشده است. جولیا می‌گوید در مسیر باران شدیدی می‌بارد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pioggia.q3",
+     "exercise": {
+      "id": "it.a1.pioggia.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن اینکه جولیا چتر دارد یا نه"
+      },
+      "stimulus": "Andrea: Hai un ombrello?\nGiulia: No, ma possiamo andare sotto il portico!",
+      "prompt": {
+       "fr": "Giulia ha un ombrello?",
+       "fa": "جولیا چتر دارد؟"
+      },
+      "options": {
+       "a": "Sì, uno piccolo.",
+       "b": "Sì, uno grande.",
+       "c": "No."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Andrea: Hai un ombrello?\nGiulia: No, ma possiamo andare sotto il portico!",
+      "feedback": {
+       "fa": "جولیا می‌گوید چتر ندارد و راهی سرپوشیده پیشنهاد می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "جولیا به پرسش آندره‌آ جواب منفی می‌دهد.",
+       "b": "جولیا به جای چتر، رواق را پیشنهاد می‌کند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pioggia.q4",
+     "exercise": {
+      "id": "it.a1.pioggia.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "کاربرد فعل جمع برای چند نیمکت"
+      },
+      "stimulus": "E ci ___ anche le panchine.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "è",
+       "b": "sono",
+       "c": "sei"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "E ci ___ anche le panchine.",
+      "feedback": {
+       "fa": "«Le panchine» جمع است و با «ci sono» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«È» برای اسم مفرد است. «Le panchine» جمع است و به «sono» نیاز دارد.",
+       "c": "«Sei» برای دوم شخص مفرد است و اینجا دربارهٔ چند نیمکت صحبت می‌کنیم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.pioggia.q5",
+     "exercise": {
+      "id": "it.a1.pioggia.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن دلیل انتخاب رواق"
+      },
+      "stimulus": "Giulia: No, ma possiamo andare sotto il portico!\nAndrea: Giusto! Sotto il portico siamo al riparo.",
+      "prompt": {
+       "fr": "Perché scelgono il portico?",
+       "fa": "چرا مسیر زیر رواق را انتخاب می‌کنند؟"
+      },
+      "options": {
+       "a": "È più corto.",
+       "b": "È più vicino a casa.",
+       "c": "Sono al riparo."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Giulia: No, ma possiamo andare sotto il portico!\nAndrea: Giusto! Sotto il portico siamo al riparo.",
+      "feedback": {
+       "fa": "زیر رواق از باران در امان‌اند."
+      },
+      "distractorFeedback": {
+       "a": "آندره‌آ از پناه گرفتن زیر رواق حرف می‌زند.",
+       "b": "صحبت از سرپناه است و فاصله تا خانه مطرح نیست."
+      }
+     }
+    },
+    {
+     "id": "it.a1.pioggia.q6",
+     "reorder": {
+      "id": "it.a1.pioggia.q6",
+      "sentence": "Hai un ombrello?",
+      "tokens": [
+       "ombrello?",
+       "Hai",
+       "un"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.pioggia.webp",
+   "grammarNoteIds": [
+    "presente-dei-verbi-irregolari",
+    "ce-e-ci-sono"
+   ],
+   "unitId": "it.a1.u8",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، فعل «andare» برای «ما» به شکل «andiamo» می‌آید. برای پیشنهاد رفتن به جایی هم می‌توانید از همین شکل استفاده کنید.",
+     "examplesFr": [
+      "Andiamo di là.",
+      "Andiamo sotto il portico."
+     ],
+     "noteId": "presente-dei-verbi-irregolari"
+    },
+    {
+     "tipFa": "برای گفتن اینکه چیزی در جایی هست، پیش از اسم مفرد از «c'è» و پیش از اسم جمع از «ci sono» استفاده کنید.",
+     "examplesFr": [
+      "C'è vento.",
+      "Ci sono le panchine."
+     ],
+     "noteId": "ce-e-ci-sono"
+    }
+   ],
+   "resourceTags": [
+    "weather",
+    "directions",
+    "travel"
+   ],
+   "study": {
+    "canDoFr": [
+     "So descrivere il tempo.",
+     "So scegliere una strada per andare a piedi."
+    ],
+    "goals": [
+     "describe_weather",
+     "choose_walking_route"
+    ],
+    "reviewOf": [
+     "it.a1.directions",
+     "it.a1.ritardo"
+    ],
+    "production": {
+     "promptFr": "Sei a Bologna con un amico. Di' che tempo fa e proponi una strada per San Luca.",
+     "promptFa": "با دوستی در بولونیا هستید. بگویید هوا چطور است و مسیری برای رفتن به سان لوکا پیشنهاد کنید.",
+     "sampleAnswer": "Piove forte. Andiamo sotto il portico!",
+     "checklistFr": [
+      "Di' che tempo fa.",
+      "Proponi una strada."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Che cosa c'è sotto il portico?",
+     "options": {
+      "a": "Le panchine",
+      "b": "Gli ombrelli",
+      "c": "Le biciclette"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Giulia": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Dark brown bob with bangs, petite, mustard cardigan and jeans"
+    },
+    "Andrea": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Long black hair tied back, lean, plaid overshirt and black jeans"
+    }
+   }
+  },
+  {
+   "id": "it.a1.valigia",
+   "targetLanguage": "it",
+   "titleFr": "Fa freddo a Torino?",
+   "objectiveFr": "Scegli cosa mettere in valigia per il freddo.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Marta",
+     "french": "Samuele, cosa metti in valigia per Torino?",
+     "persian": "ساموئله، برای سفر به تورین چی توی چمدان می‌گذاری؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Samuele",
+     "french": "Solo la felpa, mamma. Qui a Modena fa caldo!",
+     "persian": "فقط سویشرت، مامان. اینجا در مودنا هوا گرم است!"
+    },
+    {
+     "id": "t3",
+     "speaker": "Marta",
+     "french": "Aspetta, guardiamo le previsioni per Torino.",
+     "persian": "صبر کن، ببینیم برای تورین چه هوایی پیش‌بینی کرده‌اند."
+    },
+    {
+     "id": "t4",
+     "speaker": "Samuele",
+     "french": "Ecco, adesso a Torino ci sono quattro gradi.",
+     "persian": "ببین، الان دمای هوا در تورین چهار درجه است.",
+     "image": "images/it/a1/it.a1.valigia-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Marta",
+     "french": "E domani mattina c'è un grado!",
+     "persian": "فردا صبح هم دما فقط یک درجه است!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Samuele",
+     "french": "Allora la felpa è troppo leggera.",
+     "persian": "پس سویشرت خیلی نازک است."
+    },
+    {
+     "id": "t7",
+     "speaker": "Marta",
+     "french": "Il cappotto è caldo. È nell'armadio.",
+     "persian": "پالتو خوب گرمت می‌کند. توی کمد است."
+    },
+    {
+     "id": "t8",
+     "speaker": "Samuele",
+     "french": "Va bene, metto anche il cappotto in valigia.",
+     "persian": "باشه، پالتو را هم توی چمدان می‌گذارم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "in valigia",
+     "persian": "توی چمدان"
+    },
+    {
+     "french": "la felpa",
+     "persian": "سویشرت"
+    },
+    {
+     "french": "fa caldo",
+     "persian": "هوا گرم است"
+    },
+    {
+     "french": "quattro gradi",
+     "persian": "چهار درجه"
+    },
+    {
+     "french": "il cappotto",
+     "persian": "پالتو"
+    }
+   ],
+   "usageNoteFa": "در ایتالیا دمای هوا را بر حسب درجهٔ سلسیوس بیان می‌کنند. در گفت‌وگوی روزمره معمولاً گفتن «gradi» کافی است.",
+   "questions": [
+    {
+     "id": "it.a1.valigia.q1",
+     "exercise": {
+      "id": "it.a1.valigia.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص انتخاب اولیهٔ ساموئله"
+      },
+      "stimulus": "Marta: Samuele, cosa metti in valigia per Torino?\nSamuele: Solo la felpa, mamma. Qui a Modena fa caldo!",
+      "prompt": {
+       "fr": "Che cosa vuole portare Samuele all'inizio?",
+       "fa": "ساموئله اول می‌خواهد چه لباسی با خودش ببرد؟"
+      },
+      "options": {
+       "a": "Solo il cappotto",
+       "b": "La felpa e il cappotto",
+       "c": "Solo la felpa"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Marta: Samuele, cosa metti in valigia per Torino?\nSamuele: Solo la felpa, mamma. Qui a Modena fa caldo!",
+      "feedback": {
+       "fa": "ساموئله اول می‌خواهد فقط سویشرت را ببرد."
+      },
+      "distractorFeedback": {
+       "a": "ساموئله اول می‌گوید فقط سویشرت را می‌برد.",
+       "b": "او اول می‌گوید «Solo la felpa»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.valigia.q2",
+     "exercise": {
+      "id": "it.a1.valigia.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص وضع هوای مودنا"
+      },
+      "stimulus": "Samuele: Solo la felpa, mamma. Qui a Modena fa caldo!",
+      "prompt": {
+       "fr": "Che tempo fa a Modena?",
+       "fa": "در مودنا هوا چطور است؟"
+      },
+      "options": {
+       "a": "Fa caldo.",
+       "b": "Fa freddo.",
+       "c": "Piove."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Samuele: Solo la felpa, mamma. Qui a Modena fa caldo!",
+      "feedback": {
+       "fa": "ساموئله می‌گوید در مودنا هوا گرم است."
+      },
+      "distractorFeedback": {
+       "b": "«Fa caldo» یعنی هوا گرم است.",
+       "c": "ساموئله از گرمای هوا حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.valigia.q3",
+     "exercise": {
+      "id": "it.a1.valigia.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن دمای فعلی تورین"
+      },
+      "stimulus": "Marta: Aspetta, guardiamo le previsioni per Torino.\nSamuele: Ecco, adesso a Torino ci sono quattro gradi.\nMarta: E domani mattina c'è un grado!",
+      "prompt": {
+       "fr": "Quanti gradi ci sono adesso a Torino?",
+       "fa": "الان دمای هوای تورین چند درجه است؟"
+      },
+      "options": {
+       "a": "Un grado",
+       "b": "Quattro gradi",
+       "c": "Cinque gradi"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Marta: Aspetta, guardiamo le previsioni per Torino.\nSamuele: Ecco, adesso a Torino ci sono quattro gradi.\nMarta: E domani mattina c'è un grado!",
+      "feedback": {
+       "fa": "الان دمای هوا در تورین چهار درجه است."
+      },
+      "distractorFeedback": {
+       "a": "یک درجه دمای فردا صبح است.",
+       "c": "«Cinque» یعنی پنج. در گفت‌وگو عدد پنج نیامده است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.valigia.q4",
+     "exercise": {
+      "id": "it.a1.valigia.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "هماهنگی صفت با اسم مؤنث مفرد"
+      },
+      "stimulus": "Allora la felpa è troppo ___.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "leggero",
+       "b": "leggere",
+       "c": "leggera"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Allora la felpa è troppo ___.",
+      "feedback": {
+       "fa": "«La felpa» مؤنث مفرد است و صفت آن «leggera» می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "«Leggero» برای اسم مذکر مفرد است.",
+       "b": "«Leggere» برای اسم مؤنث جمع است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.valigia.q5",
+     "exercise": {
+      "id": "it.a1.valigia.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن تغییر تصمیم دربارهٔ لباس"
+      },
+      "stimulus": "Samuele: Allora la felpa è troppo leggera.\nMarta: Il cappotto è caldo. È nell'armadio.\nSamuele: Va bene, metto anche il cappotto in valigia.",
+      "prompt": {
+       "fr": "Che cosa mette in valigia Samuele oltre alla felpa?",
+       "fa": "ساموئله علاوه بر سویشرت چه لباسی در چمدان می‌گذارد؟"
+      },
+      "options": {
+       "a": "Il cappotto",
+       "b": "Una seconda felpa",
+       "c": "Una giacca"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Samuele: Allora la felpa è troppo leggera.\nMarta: Il cappotto è caldo. È nell'armadio.\nSamuele: Va bene, metto anche il cappotto in valigia.",
+      "feedback": {
+       "fa": "ساموئله پالتو را هم در چمدان می‌گذارد."
+      },
+      "distractorFeedback": {
+       "b": "ساموئله می‌گوید سویشرت برای این هوا خیلی نازک است.",
+       "c": "«Una giacca» در گفت‌وگو نیامده است. ساموئله پالتو را اضافه می‌کند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.valigia.q6",
+     "reorder": {
+      "id": "it.a1.valigia.q6",
+      "sentence": "Il cappotto è caldo.",
+      "tokens": [
+       "caldo.",
+       "è",
+       "Il",
+       "cappotto"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.valigia.webp",
+   "grammarNoteIds": [
+    "numeri-cardinali",
+    "accordo-degli-aggettivi"
+   ],
+   "unitId": "it.a1.u8",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای یک درجه می‌گوییم «un grado». از دو به بالا، «grado» به شکل جمع «gradi» می‌آید.",
+     "examplesFr": [
+      "C'è un grado.",
+      "Ci sono quattro gradi."
+     ],
+     "noteId": "numeri-cardinali"
+    },
+    {
+     "tipFa": "صفت از نظر جنس و شمار با اسم هماهنگ می‌شود. «Felpa» مؤنث است و «cappotto» مذکر.",
+     "examplesFr": [
+      "La felpa è leggera.",
+      "Il cappotto è caldo."
+     ],
+     "noteId": "accordo-degli-aggettivi"
+    }
+   ],
+   "resourceTags": [
+    "weather",
+    "travel",
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire quanti gradi ci sono.",
+     "So scegliere i vestiti in base alla temperatura."
+    ],
+    "goals": [
+     "state_temperature",
+     "choose_clothes_for_temperature"
+    ],
+    "reviewOf": [
+     "it.a1.giacca",
+     "it.a1.pioggia"
+    ],
+    "production": {
+     "promptFr": "Domani vai a Torino. Di' quanti gradi ci sono e cosa metti in valigia.",
+     "promptFa": "فردا به تورین می‌روید. بگویید دمای هوا چند درجه است و چه لباسی در چمدان می‌گذارید.",
+     "sampleAnswer": "A Torino c'è un grado. Metto in valigia la felpa e il cappotto.",
+     "checklistFr": [
+      "Di' la temperatura.",
+      "Scegli un vestito adatto al tempo."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5"
+     ],
+     "promptFr": "Quanti gradi ci sono domani mattina a Torino?",
+     "options": {
+      "a": "Quattro gradi",
+      "b": "Un grado",
+      "c": "Due gradi"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Marta": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Chin-length red curls, broad build, forest green jacket and brown trousers"
+    },
+    "Samuele": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Very short dark hair, lanky, sky blue T-shirt and grey cargo trousers"
+    }
+   }
+  },
+  {
+   "id": "it.a1.mare",
+   "targetLanguage": "it",
+   "titleFr": "Troppo vento per il bagno",
+   "objectiveFr": "Di' cosa puoi fare al mare quando c'è vento.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Beatrice",
+     "french": "Carlo, hai il costume da bagno?",
+     "persian": "کارلو، مایو همراهت هست؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Carlo",
+     "french": "Sì, ma guarda il mare, Beatrice!",
+     "persian": "بله، ولی دریا را نگاه کن، بئاتریچه!"
+    },
+    {
+     "id": "t3",
+     "speaker": "Beatrice",
+     "french": "Che onde alte! C'è troppo vento.",
+     "persian": "چه موج‌های بلندی! باد خیلی شدید است."
+    },
+    {
+     "id": "t4",
+     "speaker": "Carlo",
+     "french": "Con questo mare non possiamo fare il bagno.",
+     "persian": "با این وضع دریا نمی‌توانیم شنا کنیم."
+    },
+    {
+     "id": "t5",
+     "speaker": "Beatrice",
+     "french": "Però possiamo fare una passeggiata sul lungomare.",
+     "persian": "ولی می‌توانیم در مسیر کنار ساحل قدم بزنیم.",
+     "image": "images/it/a1/it.a1.mare-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Carlo",
+     "french": "Volentieri! E dopo prendiamo un gelato?",
+     "persian": "با کمال میل! بعدش هم بستنی بخوریم؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Beatrice",
+     "french": "Certo, conosco una gelateria qui vicino.",
+     "persian": "حتماً، همین نزدیکی یک بستنی‌فروشی می‌شناسم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Carlo",
+     "french": "Perfetto, allora andiamo!",
+     "persian": "عالی است، پس برویم!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "il costume da bagno",
+     "persian": "مایو"
+    },
+    {
+     "french": "troppo vento",
+     "persian": "باد بیش از حد شدید"
+    },
+    {
+     "french": "fare il bagno",
+     "persian": "شنا کردن"
+    },
+    {
+     "french": "fare una passeggiata",
+     "persian": "قدم زدن"
+    },
+    {
+     "french": "sul lungomare",
+     "persian": "در مسیر کنار ساحل"
+    }
+   ],
+   "usageNoteFa": "کنار دریا، «fare il bagno» یعنی به آب رفتن و شنا کردن. در خانه همین عبارت می‌تواند به معنی حمام کردن باشد.",
+   "questions": [
+    {
+     "id": "it.a1.mare.q1",
+     "exercise": {
+      "id": "it.a1.mare.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن اینکه کارلو مایو دارد یا نه"
+      },
+      "stimulus": "Beatrice: Carlo, hai il costume da bagno?\nCarlo: Sì, ma guarda il mare, Beatrice!",
+      "prompt": {
+       "fr": "Carlo ha il costume da bagno?",
+       "fa": "کارلو مایو همراهش دارد؟"
+      },
+      "options": {
+       "a": "Sì.",
+       "b": "No.",
+       "c": "Non lo sa."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Beatrice: Carlo, hai il costume da bagno?\nCarlo: Sì, ma guarda il mare, Beatrice!",
+      "feedback": {
+       "fa": "کارلو می‌گوید مایو دارد و توجه بئاتریچه را به دریا جلب می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "کارلو با «Sì» جواب می‌دهد.",
+       "c": "کارلو با اطمینان می‌گوید مایو دارد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.mare.q2",
+     "exercise": {
+      "id": "it.a1.mare.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص وضعیت دریا و باد"
+      },
+      "stimulus": "Carlo: Sì, ma guarda il mare, Beatrice!\nBeatrice: Che onde alte! C'è troppo vento.",
+      "prompt": {
+       "fr": "Com'è il mare? C'è vento?",
+       "fa": "دریا چه وضعی دارد؟ باد می‌وزد؟"
+      },
+      "options": {
+       "a": "C'è vento e il mare è calmo.",
+       "b": "Ci sono onde alte e molto vento.",
+       "c": "Piove e il mare è calmo."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Carlo: Sì, ma guarda il mare, Beatrice!\nBeatrice: Che onde alte! C'è troppo vento.",
+      "feedback": {
+       "fa": "بئاتریچه از موج‌های بلند و باد شدید حرف می‌زند."
+      },
+      "distractorFeedback": {
+       "a": "موج‌های بلند نشان می‌دهند دریا آرام نیست.",
+       "c": "بئاتریچه از باد شدید و موج‌های بلند می‌گوید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.mare.q3",
+     "exercise": {
+      "id": "it.a1.mare.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن اینکه چرا شنا ممکن نیست"
+      },
+      "stimulus": "Beatrice: Che onde alte! C'è troppo vento.\nCarlo: Con questo mare non possiamo fare il bagno.",
+      "prompt": {
+       "fr": "Perché non possono fare il bagno?",
+       "fa": "چرا نمی‌توانند شنا کنند؟"
+      },
+      "options": {
+       "a": "L'acqua è fredda.",
+       "b": "È tardi.",
+       "c": "Ci sono onde alte."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Beatrice: Che onde alte! C'è troppo vento.\nCarlo: Con questo mare non possiamo fare il bagno.",
+      "feedback": {
+       "fa": "موج‌ها بلندند و باد شدیدی می‌وزد."
+      },
+      "distractorFeedback": {
+       "a": "بئاتریچه به بلندی موج‌ها اشاره می‌کند.",
+       "b": "کارلو از وضع دریا حرف می‌زند و به ساعت اشاره‌ای نمی‌کند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.mare.q4",
+     "exercise": {
+      "id": "it.a1.mare.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "کاربرد مصدر بعد از فعل وجهی"
+      },
+      "stimulus": "Con questo mare non possiamo ___ il bagno.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "facciamo",
+       "b": "fare",
+       "c": "fanno"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Con questo mare non possiamo ___ il bagno.",
+      "feedback": {
+       "fa": "بعد از «possiamo» مصدر «fare» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«Facciamo» صرف شده است. اینجا به مصدر نیاز داریم.",
+       "c": "«Fanno» برای سوم شخص جمع است. بعد از «possiamo» مصدر می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.mare.q5",
+     "exercise": {
+      "id": "it.a1.mare.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن پاسخ کارلو به پیشنهاد پیاده‌روی"
+      },
+      "stimulus": "Beatrice: Però possiamo fare una passeggiata sul lungomare.\nCarlo: Volentieri! E dopo prendiamo un gelato?",
+      "prompt": {
+       "fr": "Carlo accetta la proposta di Beatrice?",
+       "fa": "کارلو پیشنهاد بئاتریچه را قبول می‌کند؟"
+      },
+      "options": {
+       "a": "Sì, volentieri.",
+       "b": "No, preferisce restare in spiaggia.",
+       "c": "No, vuole andare a casa."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Beatrice: Però possiamo fare una passeggiata sul lungomare.\nCarlo: Volentieri! E dopo prendiamo un gelato?",
+      "feedback": {
+       "fa": "«Volentieri» یعنی کارلو با میل و رغبت قبول می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "کارلو با «Volentieri» از پیشنهاد پیاده‌روی استقبال می‌کند.",
+       "c": "کارلو پیشنهاد می‌کند بعد از پیاده‌روی بستنی بخورند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.mare.q6",
+     "reorder": {
+      "id": "it.a1.mare.q6",
+      "sentence": "C'è troppo vento.",
+      "tokens": [
+       "vento.",
+       "troppo",
+       "C'è"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.mare.webp",
+   "grammarNoteIds": [
+    "verbi-modali",
+    "negazione"
+   ],
+   "unitId": "it.a1.u8",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "بعد از «potere» از مصدر استفاده می‌کنیم. «Possiamo» یعنی «می‌توانیم».",
+     "examplesFr": [
+      "Possiamo fare una passeggiata.",
+      "Possiamo nuotare."
+     ],
+     "noteId": "verbi-modali"
+    },
+    {
+     "tipFa": "برای منفی کردن جمله، «non» را پیش از فعل صرف‌شده می‌آوریم.",
+     "examplesFr": [
+      "Non possiamo fare il bagno.",
+      "Non posso nuotare."
+     ],
+     "noteId": "negazione"
+    }
+   ],
+   "resourceTags": [
+    "weather",
+    "travel",
+    "hobbies"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire cosa posso fare quando c'è vento.",
+     "So dire cosa non posso fare."
+    ],
+    "goals": [
+     "describe_windy_weather",
+     "express_possibility",
+     "suggest_an_activity"
+    ],
+    "reviewOf": [
+     "it.a1.pioggia",
+     "it.a1.gelato"
+    ],
+    "production": {
+     "promptFr": "Sei in spiaggia a Rimini. C'è vento. Di' cosa non puoi fare e proponi un'altra attività.",
+     "promptFa": "در ساحل ریمینی هستید و باد می‌وزد. بگویید چه کاری نمی‌توانید انجام بدهید و کار دیگری پیشنهاد کنید.",
+     "sampleAnswer": "Non posso fare il bagno. Possiamo fare una passeggiata sul lungomare.",
+     "checklistFr": [
+      "Di' cosa non puoi fare.",
+      "Proponi un'attività con possiamo."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Che cosa vuole prendere Carlo dopo la passeggiata?",
+     "options": {
+      "a": "Un caffè",
+      "b": "Una pizza",
+      "c": "Un gelato"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Beatrice": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Blond pixie cut, petite, navy dress and cream scarf"
+    },
+    "Carlo": {
+     "gender": "male",
+     "age": "senior",
+     "look": "White hair at the temples and grey moustache, tall and lean, brown vest and checked shirt"
+    }
+   }
+  }
+ ]
+}

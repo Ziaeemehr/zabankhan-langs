@@ -1,0 +1,97 @@
+{
+ "unit": "ru.a1.u10",
+ "round": 1,
+ "findings": [
+  {
+   "id": "ru.a1.tram.t2",
+   "severity": "major",
+   "problem": "Route 5 in Yekaterinburg serves metro stations on the way to Shartash, so the advice implied a direct ride downtown.",
+   "fix": "Added the metro transfer and specified the transfer point in t8. Updated the quoted turns and the unit review.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.tram.t3",
+   "severity": "minor",
+   "problem": "The sighting of tram 3 assumes a shared stop with route 5.",
+   "fix": "Asked when route 5 will arrive and updated the quoted turns in q2, q3 and the review.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.tram.t7",
+   "severity": "minor",
+   "problem": "The passenger announces that she is already inside the tram to the driver who just let her aboard.",
+   "fix": "Kept the thanks and the question about where to get off.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.tram",
+   "severity": "minor",
+   "problem": "The objective omitted the route number, and the grammar example repeated the direct trip downtown. The Persian tip did not name the cardinal form.",
+   "fix": "Made the numbered route explicit in the objective and can-do statement, used the metro as the example destination and clarified the number forms.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.tram.q2",
+   "severity": "minor",
+   "problem": "The feedback for option a relied on the earlier sighting of tram 3.",
+   "fix": "Explained the spoken route number and distinguished five from seven.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.u10.review.application",
+   "severity": "minor",
+   "problem": "The feedback relied on the old sighting and omitted the transfer.",
+   "fix": "Aligned the explanations with the new route advice.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.card.t5",
+   "severity": "minor",
+   "problem": "The Persian wording for the pocket contents was awkward in casual speech.",
+   "fix": "Used a natural first-person expression for the keys and matched the q4 feedback.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.card.t3",
+   "severity": "minor",
+   "problem": "The Persian phone sentence used an awkward locative construction.",
+   "fix": "Moved the location after the phone and matched the q2 feedback.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.card.q1",
+   "severity": "minor",
+   "problem": "The Persian explanation described a suggestion to search the bag.",
+   "fix": "Reported Dmitri’s question about the card instead.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.card",
+   "severity": "minor",
+   "problem": "The sample answer added an instruction to look that the production task did not require.",
+   "fix": "Used a direct question about the present location.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.station",
+   "severity": "minor",
+   "problem": "The usage note tied the expression to holding a ticket and left the meaning of the longer phrase implicit.",
+   "fix": "Explained the contextual meaning and gave the explicit railway-station expression.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.station.q2",
+   "severity": "minor",
+   "problem": "The Persian feedback claimed that the airport was named.",
+   "fix": "Translated the destination phrase directly.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.u10.assessment.application",
+   "severity": "minor",
+   "problem": "The Persian compound for the station bus left its destination unclear.",
+   "fix": "Spelled out the destination and the boarding point.",
+   "open": false
+  }
+ ]
+}

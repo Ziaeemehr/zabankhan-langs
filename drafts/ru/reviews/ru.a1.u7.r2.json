@@ -1,0 +1,1 @@
+{"unit": "ru.a1.u7", "round": 2, "findings": [{"id": "ru.a1.soup.study.production", "severity": "minor", "problem": "The production prompt and sample answer offered borscht, but the scene says borscht has run out.", "fix": "Prompt lists only shchi, rice and buckwheat; sample answer orders a portion of shchi.", "open": false}]}

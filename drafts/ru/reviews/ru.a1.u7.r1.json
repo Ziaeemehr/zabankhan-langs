@@ -1,0 +1,104 @@
+{
+  "unit": "ru.a1.u7",
+  "round": 1,
+  "findings": [
+    {
+      "id": "ru.a1.soup.t4",
+      "severity": "minor",
+      "problem": "The Persian interjection suggested a sigh when Boris was delighted. The preceding line also used an awkward adverb with a completed action.",
+      "fix": "Used a delighted reaction and simplified the Persian announcement in t3.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.soup.q5",
+      "severity": "minor",
+      "problem": "The feedback gave the answer without explaining the change of ending.",
+      "fix": "Linked the accusative ending to the direct object of возьму.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.soup",
+      "severity": "major",
+      "problem": "The alternation tip omitted the third-person singular хочет and left the scope of the rule unclear.",
+      "fix": "Specified all three singular forms and the contrasting plural stem.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.blini.t2",
+      "severity": "major",
+      "problem": "Katya used formal address while Maksim used informal forms in t2, t6 and t8. The Persian dialogue also switched register.",
+      "fix": "Used polite address throughout the stall exchange in both languages and updated the quotations in q1 and q4.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.blini.t4",
+      "severity": "minor",
+      "problem": "The Persian phrasing with دیگر and تمام شده was awkward in the dialogue and vocabulary.",
+      "fix": "Used a natural announcement and a direct equivalent of варенья уже нет in the vocabulary.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.blini.q3",
+      "severity": "minor",
+      "problem": "The Persian objective nested identical guillemets.",
+      "fix": "Used distinct inner quotation marks for the quoted reaction.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.blini.q5",
+      "severity": "major",
+      "problem": "The feedback placed the noun after нет although the gap precedes it. The tip also suggested a fixed word order.",
+      "fix": "Explained the genitive with нет in both places without prescribing word order.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.blini",
+      "severity": "major",
+      "problem": "The phrase с чем есть блины can ask how to eat pancakes. It obscures the availability task at the stall.",
+      "fix": "Used с чем можно взять блины in the objective, can-do statement, production prompt and checklist. Matched the Persian prompt to the task.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.dinner.t3",
+      "severity": "minor",
+      "problem": "The Persian هم suggested that Timur also ate salad. The opening time reference and Vera’s moment of recollection sounded stilted.",
+      "fix": "Preserved the contrast between their lunches and used idiomatic Persian for last night and the recollection in t1 and t5.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.dinner.q2",
+      "severity": "major",
+      "problem": "Timur’s mention of soup does not rule out his having eaten salad as well.",
+      "fix": "Asked who reports eating salad so only Vera fits the excerpt.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.dinner.q3",
+      "severity": "major",
+      "problem": "The excerpt omitted the time reference and the lunch and fish details used in the distractor feedback. The Persian question used an awkward time expression.",
+      "fix": "Included the conversation through t6, used the two lunch dishes as distractors and specified last night in Persian.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.dinner",
+      "severity": "major",
+      "problem": "The past-tense rule tied gender to the speaker even when the subject is another person.",
+      "fix": "Tied agreement to the subject and limited gender agreement to the singular.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.dinner",
+      "severity": "minor",
+      "problem": "The checklist phrase ваше общее блюдо could suggest a shared serving.",
+      "fix": "Asked what the two people ate together for dinner.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.u7.assessment.application",
+      "severity": "minor",
+      "problem": "Two consecutive lines from Vera skipped Timur’s clue, making her sudden recollection hard to follow.",
+      "fix": "Restored t4 between Vera’s question and her recollection.",
+      "open": false
+    }
+  ]
+}

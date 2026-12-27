@@ -1,0 +1,111 @@
+{
+ "unit": "ru.a1.u9",
+ "round": 1,
+ "findings": [
+  {
+   "id": "ru.a1.snow",
+   "severity": "major",
+   "problem": "The adjective tip gives the same ending for both masculine examples.",
+   "fix": "Distinguished -ый in сильный from -ий in горячий.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.snow.t8",
+   "severity": "minor",
+   "problem": "The comma separates the purpose infinitive from the direction of movement.",
+   "fix": "Removed the comma in the turn and the gap.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.snow",
+   "severity": "minor",
+   "problem": "The rink gloss repeats روی and the frost translation uses an awkward predicate.",
+   "fix": "Simplified the rink gloss and used an idiomatic frost expression throughout.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.snow.q4",
+   "severity": "minor",
+   "problem": "The answer feedback switches between a shorter route and a small route.",
+   "fix": "Used the short route consistently in the Persian turn and feedback.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.music.t5",
+   "severity": "major",
+   "problem": "The choice of Kalinka immediately after the reference to folk songs suggests a folk origin. Ivan Larionov wrote it.",
+   "fix": "Used the traditional dance tune Barynya and updated the turns, stimuli, evidence, options, feedback and reorder tokens with the proper title punctuation.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.music.q4",
+   "severity": "minor",
+   "problem": "The distractor mixes an unnamed dance genre with specific song titles.",
+   "fix": "Used a third named tune for parallel options.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.music",
+   "severity": "minor",
+   "problem": "Local songs is narrower than folk songs. The gloss for мне нравятся can suggest that liking several things is required.",
+   "fix": "Used the standard Persian term for folk songs and tied the plural to the noun.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.music.t4",
+   "severity": "minor",
+   "problem": "The Persian question about musical taste lacks the natural object marker.",
+   "fix": "Added را in the dialogue, question and production prompt.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.rain",
+   "severity": "major",
+   "problem": "The compound future tip omits the imperfective aspect restriction.",
+   "fix": "Specified the imperfective infinitive in the Persian explanation.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.rain",
+   "severity": "minor",
+   "problem": "The first conjunction example links two objects while the tip describes two actions.",
+   "fix": "Used the two coordinated actions from the final turn.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.rain.t1",
+   "severity": "minor",
+   "problem": "The Persian picnic phrasing is awkward in the invitation and the location question.",
+   "fix": "Used a natural invitation and matched the question and feedback.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.rain.t7",
+   "severity": "minor",
+   "problem": "The unqualified Persian loanword پای can be mistaken for the word for foot.",
+   "fix": "Clarified the food as a pie in the translation.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.rain",
+   "severity": "minor",
+   "problem": "The Persian production prompt refers to a rainy day instead of a possible change in the weather.",
+   "fix": "Made the condition and the indoor alternative explicit.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.u9.assessment.application",
+   "severity": "minor",
+   "problem": "The Persian distractor feedback uses an awkward phrase for checking a forecast.",
+   "fix": "Stated that they learned it would rain.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.rain.q4",
+   "severity": "minor",
+   "problem": "The Persian pronoun in the park distractor feedback leaves the owner of the house unclear.",
+   "fix": "Used the reflexive pronoun to refer to Andrei.",
+   "open": false
+  }
+ ]
+}

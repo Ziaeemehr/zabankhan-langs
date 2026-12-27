@@ -1,0 +1,77 @@
+{
+  "unit": "it.a1.u10",
+  "round": 2,
+  "findings": [
+    {
+      "id": "it.a1.vaporetto.q2",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'La stazione' restated the correct answer.",
+      "fix": "State that the station is not mentioned.",
+      "open": false
+    },
+    {
+      "id": "it.a1.vaporetto.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'A San Marco' only named Rialto and did not say San Marco is absent.",
+      "fix": "State that San Marco is not mentioned and Andrea says Rialto.",
+      "open": false
+    },
+    {
+      "id": "it.a1.vaporetto.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'A Piazzale Roma' quoted the correct answer.",
+      "fix": "State that Piazzale Roma is where she boards, not where she gets off.",
+      "open": false
+    },
+    {
+      "id": "it.a1.u10.assessment.application",
+      "severity": "minor",
+      "problem": "Distractor feedback for option a (line due) quoted Francesca's correct line.",
+      "fix": "State that she takes line one, not line two.",
+      "open": false
+    },
+    {
+      "id": "it.a1.biglietto.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'A Rimini' repeated Ravenna, the correct answer.",
+      "fix": "State that Rimini is not mentioned.",
+      "open": false
+    },
+    {
+      "id": "it.a1.biglietto.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Alle 22:57' repeated the correct time instead of saying 22:57 is absent.",
+      "fix": "State that 22:57 is not mentioned.",
+      "open": false
+    },
+    {
+      "id": "it.a1.binario.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Uno' repeated the correct answer.",
+      "fix": "State that Chiara says two trains, so one is wrong.",
+      "open": false
+    },
+    {
+      "id": "it.a1.binario.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Tre' explained the word 'due'.",
+      "fix": "State that three trains is not mentioned.",
+      "open": false
+    },
+    {
+      "id": "it.a1.binario.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'A sinistra' quoted the correct answer.",
+      "fix": "State that left is not mentioned; she must go right.",
+      "open": false
+    },
+    {
+      "id": "it.a1.binario",
+      "severity": "major",
+      "problem": "usageNoteFa called 'binario' a 'linea' (line). It means platform.",
+      "fix": "Replaced 'linea' with 'platform' (سکو) and adjusted the boarding sentence.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: 2 edit(s) of this round corrected or reverted after comparison with the dialogue."
+}

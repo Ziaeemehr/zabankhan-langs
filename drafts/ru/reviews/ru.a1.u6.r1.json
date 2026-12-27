@@ -1,0 +1,90 @@
+{
+  "unit": "ru.a1.u6",
+  "round": 1,
+  "findings": [
+    {
+      "id": "ru.a1.keys.t6",
+      "severity": "minor",
+      "problem": "The Persian singular verb sounds awkward with the plural keys and makes Ivan’s short guess sound like a statement.",
+      "fix": "Used the same short location question as in Russian.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.keys",
+      "severity": "minor",
+      "problem": "The Persian production prompt could suggest a floor of the building or a shelf in the doorway.",
+      "fix": "Specified a shelf in the entrance hall.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.keys.q4",
+      "severity": "minor",
+      "problem": "Ivan guesses a location. The feedback treated his guess as a question about where the keys were and inferred who saw them first.",
+      "fix": "Asked who announces the discovery and described Ivan’s guess in the feedback.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.room.q6",
+      "severity": "major",
+      "problem": "The original words allow both стало просторнее and просторнее стало in speech.",
+      "fix": "Used a short instruction with a fixed prepositional group and adjusted Maria’s instruction in t5 in both languages.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.room.t6",
+      "severity": "minor",
+      "problem": "The Persian warning omitted the location of the door and added a possible collision.",
+      "fix": "Translated the warning about the door directly.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.room",
+      "severity": "minor",
+      "problem": "The usage note described the verb after Давай only as plural.",
+      "fix": "Specified the first-person plural form used in the dialogue.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.room.q1",
+      "severity": "minor",
+      "problem": "میز اول can refer to the first of several desks.",
+      "fix": "Made the initial location explicit in the Persian question and feedback.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.u6.assessment.application",
+      "severity": "minor",
+      "problem": "The Russian question asked generally what the speakers do with the desk, while the Persian question and all options specify a route. The Persian feedback could refer to a first desk.",
+      "fix": "Asked for both rooms in Russian and clarified the starting location in Persian.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.bath.q1",
+      "severity": "minor",
+      "problem": "The Persian question used an awkward word order for being late, repeated in Misha’s line and the feedback.",
+      "fix": "Used the idiomatic Persian expression for running late in t2, the question and its feedback.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.bath",
+      "severity": "minor",
+      "problem": "The vocabulary gloss for я пока оденусь added an unnecessary sense of also.",
+      "fix": "Removed هم from the gloss and Lena’s line in t5.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.bath",
+      "severity": "minor",
+      "problem": "The Persian grammar note used inconsistent spacing in the grammatical person label.",
+      "fix": "Used a half-space in اول‌شخص.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.bath.q3",
+      "severity": "minor",
+      "problem": "The two Persian explanations used inconsistent spacing in the labels for grammatical person.",
+      "fix": "Standardized the spelling of اول‌شخص and دوم‌شخص.",
+      "open": false
+    }
+  ]
+}

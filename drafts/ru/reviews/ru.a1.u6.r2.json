@@ -1,0 +1,1 @@
+{"unit": "ru.a1.u6", "round": 2, "findings": [{"id": "ru.a1.u6.review.application", "severity": "minor", "problem": "Distractor feedback for option a (in the jacket pocket) described where Anna points the keys, which is the correct option, not the wrong one.", "fix": "Feedback now says Anna says the keys are on the shelf, not in the jacket pocket.", "open": false}]}

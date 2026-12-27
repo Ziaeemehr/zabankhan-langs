@@ -1,0 +1,49 @@
+{
+  "unit": "it.a1.u9",
+  "round": 2,
+  "findings": [
+    {
+      "id": "it.a1.fumetti.q3",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Natale' explained what compleanno means and never says Christmas is absent.",
+      "fix": "State that Natale is not mentioned in the dialogue.",
+      "open": false
+    },
+    {
+      "id": "it.a1.fumetti.q3",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Fine della scuola' restated the correct answer.",
+      "fix": "State that the end of school is not mentioned.",
+      "open": false
+    },
+    {
+      "id": "it.a1.palestra.q6",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Per il tennis' said Samuele talks about volleyball, which is the correct answer.",
+      "fix": "State that tennis is not mentioned in the dialogue.",
+      "open": false
+    },
+    {
+      "id": "it.a1.coro.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Suonare il piano' only defined cantare and did not say piano is absent.",
+      "fix": "State that Rosa does not play piano; cantare means to sing.",
+      "open": false
+    },
+    {
+      "id": "it.a1.coro.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Ascoltare un concerto' restated the correct answer.",
+      "fix": "State that a concert is not mentioned.",
+      "open": false
+    },
+    {
+      "id": "it.a1.coro.q6",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'La domenica alle otto di sera' gave Enzo's 10 am time, not a reason for rejecting 8 pm.",
+      "fix": "State that 8 pm is not mentioned; the group rehearses at 10 am.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: 1 edit(s) of this round corrected or reverted after comparison with the dialogue."
+}

@@ -1,0 +1,139 @@
+{
+ "unit": "it.a1.u8",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.pioggia.t1",
+   "severity": "minor",
+   "problem": "The Persian line drops già and places the rain above the hills.",
+   "fix": "Expressed the onset of rain on the hills.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pioggia.t2",
+   "severity": "minor",
+   "problem": "The Persian wind expression is less idiomatic in standard Persian.",
+   "fix": "Used باد می‌وزد.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pioggia",
+   "severity": "minor",
+   "problem": "The weather and path entries omit anche and the contracted preposition used in the dialogue.",
+   "fix": "Used the exact phrases c’è anche vento and sul sentiero with matching Persian glosses.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pioggia.q1",
+   "severity": "minor",
+   "problem": "The Persian question and feedback refer to the air above the hills.",
+   "fix": "Matched the location in sui colli.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pioggia.q2",
+   "severity": "minor",
+   "problem": "The feedback adds a claim about how long it has been raining.",
+   "fix": "Kept the stated intensity and removed the unsupported time reference.",
+   "open": false
+  },
+  {
+   "id": "it.a1.pioggia.q4",
+   "severity": "minor",
+   "problem": "The explanation for è overlooks the required elision of ci.",
+   "fix": "Explained elision and singular agreement.",
+   "open": false
+  },
+  {
+   "id": "it.a1.valigia.t2",
+   "severity": "minor",
+   "problem": "The isolated object marker makes the short Persian reply sound stiff.",
+   "fix": "Used a natural short answer to the mother’s question.",
+   "open": false
+  },
+  {
+   "id": "it.a1.valigia.t3",
+   "severity": "minor",
+   "problem": "The Persian phrase for checking the forecast is awkward.",
+   "fix": "Used a natural expression for checking the forecast for Turin.",
+   "open": false
+  },
+  {
+   "id": "it.a1.valigia.t7",
+   "severity": "minor",
+   "problem": "The Persian wording can suggest that the coat itself is warm to the touch.",
+   "fix": "Made the coat’s warmth for the wearer explicit.",
+   "open": false
+  },
+  {
+   "id": "it.a1.valigia",
+   "severity": "minor",
+   "problem": "The Persian wording for the Celsius scale is awkward.",
+   "fix": "Used the standard expression for a unit of measurement.",
+   "open": false
+  },
+  {
+   "id": "it.a1.valigia.q1",
+   "severity": "minor",
+   "problem": "The Persian feedback uses an awkward expression for mentioning the sweatshirt.",
+   "fix": "Stated the initial choice directly.",
+   "open": false
+  },
+  {
+   "id": "it.a1.valigia",
+   "severity": "minor",
+   "problem": "The production example gives two degrees for the trip tomorrow, while the dialogue gives one degree tomorrow morning.",
+   "fix": "Used the forecast from the dialogue in the model answer.",
+   "open": false
+  },
+  {
+   "id": "it.a1.mare.t3",
+   "severity": "minor",
+   "problem": "The Persian adds an unsupported additive particle to the wind observation.",
+   "fix": "Removed the extra particle.",
+   "open": false
+  },
+  {
+   "id": "it.a1.mare.t8",
+   "severity": "minor",
+   "problem": "Carlo redundantly specifies walking after the pair have already agreed to take a walk.",
+   "fix": "Closed the exchange with a natural invitation to set off.",
+   "open": false
+  },
+  {
+   "id": "it.a1.mare",
+   "severity": "major",
+   "problem": "Le onde alte and il lungomare are absent from the dialogue, which uses che onde alte and sul lungomare.",
+   "fix": "Selected the exact phrases troppo vento and sul lungomare.",
+   "open": false
+  },
+  {
+   "id": "it.a1.mare.q2",
+   "severity": "minor",
+   "problem": "The Italian question sounds strained and the Persian asks about general weather instead of wind.",
+   "fix": "Asked directly about the sea and wind in both languages.",
+   "open": false
+  },
+  {
+   "id": "it.a1.mare.q4",
+   "severity": "minor",
+   "problem": "The Persian objective uses the broad term for an auxiliary, and the tip repeats the word for verb.",
+   "fix": "Named the modal verb category and simplified the infinitive rule.",
+   "open": false
+  },
+  {
+   "id": "it.a1.mare.q5",
+   "severity": "minor",
+   "problem": "The Persian feedback can place the suggestion itself after the walk.",
+   "fix": "Clarified that the ice cream comes after the walk.",
+   "open": false
+  },
+  {
+   "id": "it.a1.u8.assessment.application",
+   "severity": "major",
+   "problem": "The excerpt ends with Carlo’s suggestion, before Beatrice agrees to ice cream.",
+   "fix": "Included Beatrice’s acceptance in the stimulus and evidence.",
+   "open": false
+  }
+ ]
+}

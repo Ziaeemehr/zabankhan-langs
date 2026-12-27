@@ -1,0 +1,49 @@
+{
+  "unit": "ru.a1.u8",
+  "round": 2,
+  "findings": [
+    {
+      "id": "ru.a1.clinic.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'На вторник' explained the correct answer instead of why Tuesday is wrong.",
+      "fix": "Say Galina does not ask for Tuesday; her first request is for Monday.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.clinic.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Карту' did not say why a card is wrong.",
+      "fix": "Say Fyodor gives no card; 'талон' means the appointment slip.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.call.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Алина' spoke about Pavel greeting Irina instead of excluding Alina.",
+      "fix": "Say Alina is not in the call; the caller is Irina.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.cinema.q3",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'У выхода' did not mention that 'выхода' means exit.",
+      "fix": "Say 'выхода' means exit; Nikita says 'у кассы'.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.cinema.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'В пять' explained the correct answer 'в шесть'.",
+      "fix": "Say 'в пять' means five; Alina proposes six.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.u8.assessment.application",
+      "severity": "minor",
+      "problem": "Distractor feedback for option b described the real call time, not why the option is wrong.",
+      "fix": "Say classes end at four, not five, and the call is at five, not six.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: 1 edit(s) of this round corrected or reverted after comparison with the dialogue."
+}

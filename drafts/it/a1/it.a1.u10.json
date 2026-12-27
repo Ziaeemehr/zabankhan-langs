@@ -1,0 +1,1133 @@
+{
+ "unit": {
+  "id": "it.a1.u10",
+  "level": "A1",
+  "titleFr": "In viaggio",
+  "titleFa": "در راه",
+  "order": 10,
+  "cover": "directions",
+  "file": "a1/it.a1.u10.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u10.review.application",
+    "exercise": {
+     "id": "it.a1.u10.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "کیارا دنبال قطار ساعت ۱۸:۳۰ است. به کدام سکو می‌رود؟"
+     },
+     "stimulus": "Chiara: Sul biglietto c’è scritto diciotto e trenta.\nMatteo: Vediamo. Il primo parte alle diciotto dal binario uno.\nChiara: Ah, allora il mio è il secondo!\nMatteo: Esatto, quello delle diciotto e trenta. Parte dal binario tre.",
+     "prompt": {
+      "fr": "Chiara cerca il treno delle 18:30. A quale binario va?",
+      "fa": "کیارا دنبال قطار ساعت ۱۸:۳۰ است. به کدام سکو می‌رود؟"
+     },
+     "options": {
+      "a": "Al binario uno",
+      "b": "Al binario tre",
+      "c": "Al binario due"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Chiara: Sul biglietto c’è scritto diciotto e trenta.\nMatteo: Vediamo. Il primo parte alle diciotto dal binario uno.\nChiara: Ah, allora il mio è il secondo!\nMatteo: Esatto, quello delle diciotto e trenta. Parte dal binario tre.",
+     "feedback": {
+      "fa": "قطار ساعت ۱۸:۳۰ از سکوی سه حرکت می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "قطار ساعت ۱۸ از سکوی یک حرکت می‌کند.",
+      "c": "قطار کیارا دومی است و از سکوی سه حرکت می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u10.assessment.application",
+    "exercise": {
+     "id": "it.a1.u10.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "فرانچسکا می‌خواهد کانال بزرگ را ببیند. سوار کدام خط می‌شود و کجا پیاده می‌شود؟"
+     },
+     "stimulus": "Francesca: Vorrei vedere il Canal Grande con calma. Quale mi consiglia?\nAndrea: La uno fa tutte le fermate sul Canal Grande.\nAndrea: La due è più veloce, ma fa meno fermate.\nFrancesca: Allora prendo la uno. Dove scendo?\nAndrea: Scenda a Rialto. Ecco, arriva la uno!",
+     "prompt": {
+      "fr": "Francesca vuole vedere il Canal Grande. Quale linea prende e dove scende?",
+      "fa": "فرانچسکا می‌خواهد کانال بزرگ را ببیند. سوار کدام خط می‌شود و کجا پیاده می‌شود؟"
+     },
+     "options": {
+      "a": "Prende la due e scende a Rialto.",
+      "b": "Prende la uno e scende a San Marco.",
+      "c": "Prende la uno e scende a Rialto."
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Francesca: Vorrei vedere il Canal Grande con calma. Quale mi consiglia?\nAndrea: La uno fa tutte le fermate sul Canal Grande.\nAndrea: La due è più veloce, ma fa meno fermate.\nFrancesca: Allora prendo la uno. Dove scendo?\nAndrea: Scenda a Rialto. Ecco, arriva la uno!",
+     "feedback": {
+      "fa": "فرانچسکا خط یک را انتخاب می‌کند و در ریالتو پیاده می‌شود."
+     },
+     "distractorFeedback": {
+      "a": "فرانچسکا خط دو را نمی‌گیرد؛ خط یک را انتخاب می‌کند.",
+      "b": "آندره‌آ به فرانچسکا می‌گوید در ریالتو پیاده شود."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.biglietto",
+   "targetLanguage": "it",
+   "titleFr": "Un biglietto per Ravenna",
+   "objectiveFr": "Compra un biglietto di andata e ritorno e chiedi a che ora parte l’ultimo treno.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Sofia",
+     "french": "Buongiorno, un biglietto per Ravenna, per favore.",
+     "persian": "سلام، لطفاً یک بلیت برای راونا می‌خواهم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Riccardo",
+     "french": "Solo andata o andata e ritorno?",
+     "persian": "فقط رفت یا رفت‌وبرگشت؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Sofia",
+     "french": "Andata e ritorno. Rientro a Bologna stasera.",
+     "persian": "رفت‌وبرگشت. امشب به بولونیا برمی‌گردم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Riccardo",
+     "french": "Certo. Per il ritorno ha già un orario?",
+     "persian": "حتماً. برای برگشت ساعت خاصی در نظر دارید؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Sofia",
+     "french": "Per il ritorno, a che ora parte l’ultimo treno?",
+     "persian": "برای برگشت، آخرین قطار چه ساعتی حرکت می‌کند؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Riccardo",
+     "french": "Un momento, controllo. L’ultimo regionale parte alle ventidue e quarantasette.",
+     "persian": "یک لحظه، بررسی می‌کنم. آخرین قطار منطقه‌ای ساعت ده و چهل‌وهفت دقیقهٔ شب حرکت می‌کند.",
+     "image": "images/it/a1/it.a1.biglietto-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Sofia",
+     "french": "Perfetto, io prendo quello delle ventidue e quarantasette.",
+     "persian": "عالی است، من همان قطار ساعت ده و چهل‌وهفت دقیقهٔ شب را می‌گیرم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Riccardo",
+     "french": "Ecco il biglietto. Buon viaggio!",
+     "persian": "بفرمایید، این هم بلیتتان. سفر خوبی داشته باشید!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "il biglietto",
+     "persian": "بلیت"
+    },
+    {
+     "french": "andata e ritorno",
+     "persian": "رفت‌وبرگشت"
+    },
+    {
+     "french": "a che ora",
+     "persian": "چه ساعتی"
+    },
+    {
+     "french": "l’ultimo treno",
+     "persian": "آخرین قطار"
+    },
+    {
+     "french": "solo andata",
+     "persian": "فقط رفت"
+    }
+   ],
+   "usageNoteFa": "در باجهٔ بلیت می‌توانید برای بلیت یک‌طرفه بگویید «solo andata» و برای بلیت رفت‌وبرگشت بگویید «andata e ritorno».",
+   "questions": [
+    {
+     "id": "it.a1.biglietto.q1",
+     "exercise": {
+      "id": "it.a1.biglietto.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "سوفیا می‌خواهد به کجا برود؟"
+      },
+      "stimulus": "Sofia: Buongiorno, un biglietto per Ravenna, per favore.\nSofia: Andata e ritorno. Rientro a Bologna stasera.",
+      "prompt": {
+       "fr": "Dove vuole andare Sofia?",
+       "fa": "سوفیا می‌خواهد به کجا برود؟"
+      },
+      "options": {
+       "a": "A Bologna",
+       "b": "A Ravenna",
+       "c": "A Rimini"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sofia: Buongiorno, un biglietto per Ravenna, per favore.\nSofia: Andata e ritorno. Rientro a Bologna stasera.",
+      "feedback": {
+       "fa": "سوفیا برای راونا بلیت می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "بولونیا مقصد برگشت اوست.",
+       "c": "ریمینی در گفت‌وگو نیامده است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.biglietto.q2",
+     "exercise": {
+      "id": "it.a1.biglietto.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "سوفیا چه بلیتی می‌خواهد؟"
+      },
+      "stimulus": "Riccardo: Solo andata o andata e ritorno?\nSofia: Andata e ritorno. Rientro a Bologna stasera.",
+      "prompt": {
+       "fr": "Che biglietto vuole Sofia?",
+       "fa": "سوفیا چه بلیتی می‌خواهد؟"
+      },
+      "options": {
+       "a": "Solo andata",
+       "b": "Solo ritorno",
+       "c": "Andata e ritorno"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Riccardo: Solo andata o andata e ritorno?\nSofia: Andata e ritorno. Rientro a Bologna stasera.",
+      "feedback": {
+       "fa": "سوفیا بلیت رفت‌وبرگشت می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "سوفیا امشب برمی‌گردد و بلیت برگشت هم می‌خواهد.",
+       "b": "سوفیا برای رفت هم بلیت می‌خواهد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.biglietto.q3",
+     "exercise": {
+      "id": "it.a1.biglietto.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "سوفیا چه زمانی به بولونیا برمی‌گردد؟"
+      },
+      "stimulus": "Sofia: Andata e ritorno. Rientro a Bologna stasera.",
+      "prompt": {
+       "fr": "Quando rientra Sofia a Bologna?",
+       "fa": "سوفیا چه زمانی به بولونیا برمی‌گردد؟"
+      },
+      "options": {
+       "a": "Stasera",
+       "b": "Domani mattina",
+       "c": "Domani sera"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Sofia: Andata e ritorno. Rientro a Bologna stasera.",
+      "feedback": {
+       "fa": "«stasera» یعنی امشب."
+      },
+      "distractorFeedback": {
+       "b": "سوفیا از امشب حرف می‌زند، نه فردا صبح.",
+       "c": "«stasera» به همین امشب اشاره دارد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.biglietto.q4",
+     "exercise": {
+      "id": "it.a1.biglietto.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "آخرین قطار منطقه‌ای چه ساعتی حرکت می‌کند؟"
+      },
+      "stimulus": "Sofia: Per il ritorno, a che ora parte l’ultimo treno?\nRiccardo: Un momento, controllo. L’ultimo regionale parte alle ventidue e quarantasette.",
+      "prompt": {
+       "fr": "A che ora parte l’ultimo regionale?",
+       "fa": "آخرین قطار منطقه‌ای چه ساعتی حرکت می‌کند؟"
+      },
+      "options": {
+       "a": "Alle 22:40",
+       "b": "Alle 22:47",
+       "c": "Alle 22:57"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sofia: Per il ritorno, a che ora parte l’ultimo treno?\nRiccardo: Un momento, controllo. L’ultimo regionale parte alle ventidue e quarantasette.",
+      "feedback": {
+       "fa": "«ventidue e quarantasette» یعنی ساعت ۲۲:۴۷."
+      },
+      "distractorFeedback": {
+       "a": "«quarantasette» یعنی چهل‌وهفت، نه چهل.",
+       "c": "ساعت ۲۲:۵۷ در گفت‌وگو نیامده است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.biglietto.q5",
+     "exercise": {
+      "id": "it.a1.biglietto.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل برای اول‌شخص مفرد"
+      },
+      "stimulus": "Perfetto, io ___ quello delle ventidue e quarantasette.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "prendi",
+       "b": "prendo",
+       "c": "prendiamo"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "quello delle ventidue e quarantasette.",
+      "feedback": {
+       "fa": "سوفیا دربارهٔ انتخاب خودش حرف می‌زند. برای «من» از «prendo» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "«prendi» برای «تو» است.",
+       "c": "«prendiamo» برای «ما» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.biglietto.q6",
+     "reorder": {
+      "id": "it.a1.biglietto.q6",
+      "sentence": "Ecco il biglietto.",
+      "tokens": [
+       "biglietto.",
+       "il",
+       "Ecco"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.biglietto.webp",
+   "grammarNoteIds": [
+    "presente-dei-verbi-in-ere",
+    "ora-e-data"
+   ],
+   "unitId": "it.a1.u10",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "فعل «prendere» از فعل‌های پایان‌یافته به «-ere» است. برای «من» می‌گوییم «prendo» و برای «شما» در خطاب رسمی «prende».",
+     "examplesFr": [
+      "Perfetto, io prendo quello delle ventidue e quarantasette.",
+      "Prende il regionale?"
+     ],
+     "noteId": "presente-dei-verbi-in-ere"
+    },
+    {
+     "tipFa": "برای گفتن ساعت حرکت قطار، ساعت یک را با «all’una» بیان می‌کنیم. برای ساعت‌های دو تا بیست‌وسه، پیش از عدد ساعت «alle» می‌آوریم.",
+     "examplesFr": [
+      "Il treno parte alle ventidue e quarantasette.",
+      "Il treno parte all’una."
+     ],
+     "noteId": "ora-e-data"
+    }
+   ],
+   "resourceTags": [
+    "travel",
+    "transport",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "So comprare un biglietto di andata e ritorno.",
+     "So chiedere a che ora parte l’ultimo treno."
+    ],
+    "goals": [
+     "buy_return_ticket",
+     "ask_last_departure_time"
+    ],
+    "reviewOf": [
+     "it.a1.pane",
+     "it.a1.ritardo"
+    ],
+    "production": {
+     "promptFr": "Sei alla biglietteria di Bologna Centrale. Chiedi un biglietto di andata e ritorno per Ravenna e l’orario dell’ultimo treno per Bologna.",
+     "promptFa": "در باجهٔ بلیت‌فروشی ایستگاه مرکزی بولونیا برای راونا بلیت رفت‌وبرگشت بخواهید و ساعت حرکت آخرین قطار از راونا به بولونیا را بپرسید.",
+     "sampleAnswer": "Buongiorno, un biglietto di andata e ritorno per Ravenna, per favore. A che ora parte l’ultimo treno per Bologna?",
+     "checklistFr": [
+      "Indica la destinazione.",
+      "Chiedi un biglietto di andata e ritorno.",
+      "Chiedi l’orario dell’ultimo treno."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Quale treno sceglie Sofia?",
+     "options": {
+      "a": "Quello delle 21:10",
+      "b": "Quello delle 22:47",
+      "c": "Quello delle 22:30"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Sofia": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Wavy chestnut hair to the shoulders, medium build, red jacket and jeans"
+    },
+    "Riccardo": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short blond hair and trimmed beard, athletic, black polo and khaki trousers"
+    }
+   }
+  },
+  {
+   "id": "it.a1.binario",
+   "targetLanguage": "it",
+   "titleFr": "Il treno parte dal binario tre",
+   "objectiveFr": "Trova il tuo treno sul tabellone in base all’orario e al numero del binario.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Chiara",
+     "french": "Guarda, sul tabellone ci sono due treni per Bologna.",
+     "persian": "نگاه کن، روی تابلو دو قطار به مقصد بولونیا هست."
+    },
+    {
+     "id": "t2",
+     "speaker": "Matteo",
+     "french": "A che ora parte il tuo treno?",
+     "persian": "قطارت چه ساعتی حرکت می‌کند؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Chiara",
+     "french": "Sul biglietto c’è scritto diciotto e trenta.",
+     "persian": "روی بلیت ساعت هجده و سی دقیقه نوشته شده است."
+    },
+    {
+     "id": "t4",
+     "speaker": "Matteo",
+     "french": "Vediamo. Il primo parte alle diciotto dal binario uno.",
+     "persian": "ببینیم. اولی ساعت هجده از سکوی یک حرکت می‌کند."
+    },
+    {
+     "id": "t5",
+     "speaker": "Chiara",
+     "french": "Ah, allora il mio è il secondo!",
+     "persian": "آهان، پس قطار من دومی است!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Matteo",
+     "french": "Esatto, quello delle diciotto e trenta. Parte dal binario tre.",
+     "persian": "دقیقاً، همان قطار ساعت هجده و سی دقیقه. از سکوی سه حرکت می‌کند.",
+     "image": "images/it/a1/it.a1.binario-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Chiara",
+     "french": "Il binario tre è di là, vero?",
+     "persian": "سکوی سه آن طرف است، نه؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Matteo",
+     "french": "Sì, in fondo al sottopassaggio, a destra.",
+     "persian": "بله، انتهای زیرگذر، سمت راست."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "il tabellone",
+     "persian": "تابلوی اطلاعات قطارها"
+    },
+    {
+     "french": "il biglietto",
+     "persian": "بلیت"
+    },
+    {
+     "french": "il binario",
+     "persian": "سکوی قطار"
+    },
+    {
+     "french": "di là",
+     "persian": "آن طرف"
+    },
+    {
+     "french": "in fondo al sottopassaggio",
+     "persian": "در انتهای زیرگذر"
+    }
+   ],
+   "usageNoteFa": "در ایستگاه‌های قطار ایتالیا، شمارهٔ خط را در ستون «binario» روی تابلو پیدا کنید. برای سوار شدن به قطار به سکوی کنار همان خط بروید.",
+   "questions": [
+    {
+     "id": "it.a1.binario.q1",
+     "exercise": {
+      "id": "it.a1.binario.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "روی تابلو چند قطار به مقصد بولونیا هست؟"
+      },
+      "stimulus": "Chiara: Guarda, sul tabellone ci sono due treni per Bologna.",
+      "prompt": {
+       "fr": "Quanti treni per Bologna ci sono sul tabellone?",
+       "fa": "روی تابلو چند قطار به مقصد بولونیا هست؟"
+      },
+      "options": {
+       "a": "Uno",
+       "b": "Due",
+       "c": "Tre"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Chiara: Guarda, sul tabellone ci sono due treni per Bologna.",
+      "feedback": {
+       "fa": "کیارا می‌گوید دو قطار به مقصد بولونیا روی تابلو دیده می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "کیارا می‌گوید «due treni»، پس یک قطار نیست.",
+       "c": "«Tre» در گفت‌وگو نیامده است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.binario.q2",
+     "exercise": {
+      "id": "it.a1.binario.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "روی بلیت کیارا چه ساعتی نوشته شده است؟"
+      },
+      "stimulus": "Matteo: A che ora parte il tuo treno?\nChiara: Sul biglietto c’è scritto diciotto e trenta.",
+      "prompt": {
+       "fr": "Che ora c’è sul biglietto di Chiara?",
+       "fa": "روی بلیت کیارا چه ساعتی نوشته شده است؟"
+      },
+      "options": {
+       "a": "18:00",
+       "b": "18:13",
+       "c": "18:30"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Matteo: A che ora parte il tuo treno?\nChiara: Sul biglietto c’è scritto diciotto e trenta.",
+      "feedback": {
+       "fa": "روی بلیت ساعت ۱۸:۳۰ نوشته شده است."
+      },
+      "distractorFeedback": {
+       "a": "کیارا بعد از «diciotto» می‌گوید «e trenta».",
+       "b": "«trenta» یعنی سی، نه سیزده."
+      }
+     }
+    },
+    {
+     "id": "it.a1.binario.q3",
+     "exercise": {
+      "id": "it.a1.binario.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "قطار اول از کدام سکو حرکت می‌کند؟"
+      },
+      "stimulus": "Matteo: Vediamo. Il primo parte alle diciotto dal binario uno.",
+      "prompt": {
+       "fr": "Da quale binario parte il primo treno?",
+       "fa": "قطار اول از کدام سکو حرکت می‌کند؟"
+      },
+      "options": {
+       "a": "Dal binario uno",
+       "b": "Dal binario due",
+       "c": "Dal binario tre"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Matteo: Vediamo. Il primo parte alle diciotto dal binario uno.",
+      "feedback": {
+       "fa": "قطار اول از سکوی یک حرکت می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "ماتئو می‌گوید «binario uno».",
+       "c": "ماتئو می‌گوید قطار اول از سکوی یک حرکت می‌کند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.binario.q4",
+     "exercise": {
+      "id": "it.a1.binario.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "کیارا در انتهای زیرگذر باید به کدام سمت برود؟"
+      },
+      "stimulus": "Chiara: Il binario tre è di là, vero?\nMatteo: Sì, in fondo al sottopassaggio, a destra.",
+      "prompt": {
+       "fr": "Dove deve andare Chiara in fondo al sottopassaggio?",
+       "fa": "کیارا در انتهای زیرگذر باید به کدام سمت برود؟"
+      },
+      "options": {
+       "a": "A sinistra",
+       "b": "A destra",
+       "c": "Dritto"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Chiara: Il binario tre è di là, vero?\nMatteo: Sì, in fondo al sottopassaggio, a destra.",
+      "feedback": {
+       "fa": "کیارا باید در انتهای زیرگذر به سمت راست برود."
+      },
+      "distractorFeedback": {
+       "a": "«A sinistra» در گفت‌وگو نیامده است؛ باید به راست برود.",
+       "c": "ماتئو می‌گوید در انتهای زیرگذر به راست برود."
+      }
+     }
+    },
+    {
+     "id": "it.a1.binario.q5",
+     "exercise": {
+      "id": "it.a1.binario.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "ترکیب حرف اضافه و حرف تعریف پیش از اسم «binario»"
+      },
+      "stimulus": "Esatto, quello delle diciotto e trenta. Parte ___ binario tre.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "dalla",
+       "b": "dai",
+       "c": "dal"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "binario tre.",
+      "feedback": {
+       "fa": "«binario» مذکر و مفرد است. «da» و «il» با هم «dal» می‌شوند."
+      },
+      "distractorFeedback": {
+       "a": "«dalla» برای اسم مؤنث مفرد است.",
+       "b": "«dai» با اسم مذکر جمع می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.binario.q6",
+     "reorder": {
+      "id": "it.a1.binario.q6",
+      "sentence": "Parte dal binario tre.",
+      "tokens": [
+       "tre.",
+       "binario",
+       "dal",
+       "Parte"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.binario.webp",
+   "grammarNoteIds": [
+    "preposizioni-articolate",
+    "numeri-cardinali"
+   ],
+   "unitId": "it.a1.u10",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "وقتی «su» یا «da» پیش از حرف تعریف «il» می‌آید، با آن ترکیب می‌شود. از «su + il» صورت «sul» و از «da + il» صورت «dal» ساخته می‌شود.",
+     "examplesFr": [
+      "Sul biglietto c’è scritto diciotto e trenta.",
+      "Il treno parte dal binario tre."
+     ],
+     "noteId": "preposizioni-articolate"
+    },
+    {
+     "tipFa": "برای شمارهٔ سکو از عددهای اصلی مثل «uno» و «tre» استفاده می‌کنیم. برای ترتیب قطارها می‌گوییم «il primo» و «il secondo».",
+     "examplesFr": [
+      "Il primo parte dal binario uno.",
+      "Il secondo parte dal binario tre."
+     ],
+     "noteId": "numeri-cardinali"
+    }
+   ],
+   "resourceTags": [
+    "transport",
+    "travel"
+   ],
+   "study": {
+    "canDoFr": [
+     "So riconoscere il mio treno dall’orario di partenza.",
+     "So dire da quale binario parte."
+    ],
+    "goals": [
+     "identify_train_by_time",
+     "give_platform_number"
+    ],
+    "reviewOf": [
+     "it.a1.biglietto",
+     "it.a1.directions"
+    ],
+    "production": {
+     "promptFr": "Sei alla stazione di Ravenna. Sul tabellone vedi due treni per Bologna. Il tuo parte alle 19:15 dal binario due. Di’ a un amico qual è il tuo treno.",
+     "promptFa": "در ایستگاه راونا روی تابلو دو قطار به مقصد بولونیا می‌بینید. قطار شما ساعت ۱۹:۱۵ از سکوی دو حرکت می‌کند. به دوستی بگویید قطار شما کدام است.",
+     "sampleAnswer": "Il mio treno per Bologna è quello delle diciannove e quindici. Parte dal binario due.",
+     "checklistFr": [
+      "Indica la destinazione.",
+      "Di’ a che ora parte il treno.",
+      "Indica il binario."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Quale treno parte dal binario tre?",
+     "options": {
+      "a": "Quello delle 18:30",
+      "b": "Quello delle 18:00",
+      "c": "Quello delle 19:30"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Chiara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long auburn braid, tall and slim, cream blouse and green trousers"
+    },
+    "Matteo": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Sandy hair brushed back, lanky, blue denim shirt and black trousers"
+    }
+   }
+  },
+  {
+   "id": "it.a1.vaporetto",
+   "targetLanguage": "it",
+   "titleFr": "Quale vaporetto per Rialto?",
+   "objectiveFr": "Chiedi quale vaporetto prendere e dove scendere.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Francesca",
+     "french": "Scusi, quale vaporetto prendo per Rialto?",
+     "persian": "ببخشید، برای رفتن به ریالتو سوار کدام اتوبوس آبی شوم؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Andrea",
+     "french": "Da Piazzale Roma può prendere la linea uno o la due.",
+     "persian": "از پیاتساله روما می‌توانید سوار خط یک یا دو شوید."
+    },
+    {
+     "id": "t3",
+     "speaker": "Francesca",
+     "french": "Vorrei vedere il Canal Grande con calma. Quale mi consiglia?",
+     "persian": "دوست دارم سر فرصت کانال بزرگ را تماشا کنم. کدام را پیشنهاد می‌کنید؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Andrea",
+     "french": "La uno fa tutte le fermate sul Canal Grande.",
+     "persian": "خط یک در همهٔ ایستگاه‌های مسیر کانال بزرگ توقف می‌کند.",
+     "image": "images/it/a1/it.a1.vaporetto-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Andrea",
+     "french": "La due è più veloce, ma fa meno fermate.",
+     "persian": "خط دو سریع‌تر است، ولی در ایستگاه‌های کمتری توقف می‌کند."
+    },
+    {
+     "id": "t6",
+     "speaker": "Francesca",
+     "french": "Allora prendo la uno. Dove scendo?",
+     "persian": "پس سوار خط یک می‌شوم. کجا پیاده شوم؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Andrea",
+     "french": "Scenda a Rialto. Ecco, arriva la uno!",
+     "persian": "در ریالتو پیاده شوید. ببینید، اتوبوس آبی خط یک دارد می‌رسد!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Francesca",
+     "french": "Grazie, salgo subito. Arrivederci!",
+     "persian": "ممنون، همین حالا سوار می‌شوم. خداحافظ!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "il vaporetto",
+     "persian": "اتوبوس آبی"
+    },
+    {
+     "french": "la linea uno",
+     "persian": "خط یک"
+    },
+    {
+     "french": "il Canal Grande",
+     "persian": "کانال بزرگ ونیز"
+    },
+    {
+     "french": "le fermate",
+     "persian": "ایستگاه‌ها"
+    },
+    {
+     "french": "dove scendo?",
+     "persian": "کجا پیاده شوم؟"
+    }
+   ],
+   "usageNoteFa": "در ونیز به اتوبوس آبی «vaporetto» می‌گویند. در گفت‌وگو می‌توانید به‌جای «la linea uno» کوتاه‌تر بگویید «la uno».",
+   "questions": [
+    {
+     "id": "it.a1.vaporetto.q1",
+     "exercise": {
+      "id": "it.a1.vaporetto.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فرانچسکا برای رفتن به ریالتو می‌تواند سوار کدام خطوط شود؟"
+      },
+      "stimulus": "Francesca: Scusi, quale vaporetto prendo per Rialto?\nAndrea: Da Piazzale Roma può prendere la linea uno o la due.",
+      "prompt": {
+       "fr": "Quali linee può prendere Francesca per Rialto?",
+       "fa": "فرانچسکا برای رفتن به ریالتو می‌تواند سوار کدام خطوط شود؟"
+      },
+      "options": {
+       "a": "La uno e la tre",
+       "b": "La due e la tre",
+       "c": "La uno e la due"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Francesca: Scusi, quale vaporetto prendo per Rialto?\nAndrea: Da Piazzale Roma può prendere la linea uno o la due.",
+      "feedback": {
+       "fa": "آندره‌آ می‌گوید خط یک و خط دو هر دو به ریالتو می‌روند."
+      },
+      "distractorFeedback": {
+       "a": "آندره‌آ در کنار خط یک، خط دو را نام می‌برد.",
+       "b": "آندره‌آ از خط یک و دو حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.vaporetto.q2",
+     "exercise": {
+      "id": "it.a1.vaporetto.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فرانچسکا چه چیزی را می‌خواهد ببیند؟"
+      },
+      "stimulus": "Francesca: Vorrei vedere il Canal Grande con calma. Quale mi consiglia?",
+      "prompt": {
+       "fr": "Che cosa vuole vedere Francesca?",
+       "fa": "فرانچسکا چه چیزی را می‌خواهد ببیند؟"
+      },
+      "options": {
+       "a": "Il Canal Grande",
+       "b": "Piazza San Marco",
+       "c": "La stazione"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Francesca: Vorrei vedere il Canal Grande con calma. Quale mi consiglia?",
+      "feedback": {
+       "fa": "فرانچسکا می‌خواهد کانال بزرگ را ببیند."
+      },
+      "distractorFeedback": {
+       "b": "فرانچسکا از کانال بزرگ حرف می‌زند.",
+       "c": "«La stazione» یعنی ایستگاه قطار. فرانچسکا می‌خواهد کانال بزرگ را ببیند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.vaporetto.q3",
+     "exercise": {
+      "id": "it.a1.vaporetto.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "کدام خط در ایستگاه‌های کمتری توقف می‌کند؟"
+      },
+      "stimulus": "Andrea: La uno fa tutte le fermate sul Canal Grande.\nAndrea: La due è più veloce, ma fa meno fermate.",
+      "prompt": {
+       "fr": "Quale linea fa meno fermate?",
+       "fa": "کدام خط در ایستگاه‌های کمتری توقف می‌کند؟"
+      },
+      "options": {
+       "a": "La uno",
+       "b": "La due",
+       "c": "Tutte e due fanno lo stesso numero di fermate"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Andrea: La uno fa tutte le fermate sul Canal Grande.\nAndrea: La due è più veloce, ma fa meno fermate.",
+      "feedback": {
+       "fa": "خط دو در ایستگاه‌های کمتری توقف می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "خط یک در همهٔ ایستگاه‌های مسیر توقف می‌کند.",
+       "c": "آندره‌آ می‌گوید خط دو توقف‌های کمتری دارد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.vaporetto.q4",
+     "exercise": {
+      "id": "it.a1.vaporetto.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فرانچسکا باید کجا پیاده شود؟"
+      },
+      "stimulus": "Francesca: Allora prendo la uno. Dove scendo?\nAndrea: Scenda a Rialto. Ecco, arriva la uno!",
+      "prompt": {
+       "fr": "Dove deve scendere Francesca?",
+       "fa": "فرانچسکا باید کجا پیاده شود؟"
+      },
+      "options": {
+       "a": "A San Marco",
+       "b": "A Piazzale Roma",
+       "c": "A Rialto"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Francesca: Allora prendo la uno. Dove scendo?\nAndrea: Scenda a Rialto. Ecco, arriva la uno!",
+      "feedback": {
+       "fa": "آندره‌آ به فرانچسکا می‌گوید در ریالتو پیاده شود."
+      },
+      "distractorFeedback": {
+       "a": "سان مارکو در گفت‌وگو نیامده است. آندره‌آ می‌گوید در ریالتو پیاده شوید.",
+       "b": "پیاتساله روما جای سوار شدن است، نه پیاده شدن."
+      }
+     }
+    },
+    {
+     "id": "it.a1.vaporetto.q5",
+     "exercise": {
+      "id": "it.a1.vaporetto.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب شکل سوم‌شخص مفرد فعل «fare»"
+      },
+      "stimulus": "La uno ___ tutte le fermate sul Canal Grande.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "faccio",
+       "b": "fa",
+       "c": "fai"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "tutte le fermate sul Canal Grande.",
+      "feedback": {
+       "fa": "فاعل جمله «la uno» است. برای سوم‌شخص مفرد از «fa» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "«faccio» برای «من» است.",
+       "c": "«fai» برای «تو» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.vaporetto.q6",
+     "reorder": {
+      "id": "it.a1.vaporetto.q6",
+      "sentence": "Scenda a Rialto.",
+      "tokens": [
+       "Rialto.",
+       "a",
+       "Scenda"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.vaporetto.webp",
+   "grammarNoteIds": [
+    "domande",
+    "presente-dei-verbi-irregolari",
+    "preposizioni-semplici"
+   ],
+   "unitId": "it.a1.u10",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "برای پرسیدن «کدام» پیش از اسم مفرد از «quale» استفاده می‌کنیم. برای پرسیدن مکان از «dove» استفاده می‌کنیم.",
+     "examplesFr": [
+      "Quale vaporetto prendo per Rialto?",
+      "Dove scendo?"
+     ],
+     "noteId": "domande"
+    },
+    {
+     "tipFa": "فعل «fare» در زمان حال بی‌قاعده است. برای «من» می‌گوییم «faccio» و برای سوم‌شخص مفرد «fa».",
+     "examplesFr": [
+      "La uno fa tutte le fermate.",
+      "Faccio una foto."
+     ],
+     "noteId": "presente-dei-verbi-irregolari"
+    },
+    {
+     "tipFa": "در این گفت‌وگو «da» مبدأ را نشان می‌دهد و «a» محل پیاده شدن را مشخص می‌کند.",
+     "examplesFr": [
+      "Parto da Piazzale Roma.",
+      "Scendo a Rialto."
+     ],
+     "noteId": "preposizioni-semplici"
+    }
+   ],
+   "resourceTags": [
+    "travel",
+    "transport"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere quale vaporetto prendere.",
+     "So chiedere dove scendere."
+    ],
+    "goals": [
+     "ask_which_boat_to_take",
+     "ask_where_to_get_off"
+    ],
+    "reviewOf": [
+     "it.a1.binario",
+     "it.a1.farmacia"
+    ],
+    "production": {
+     "promptFr": "Sei a Piazzale Roma. Chiedi a una persona quale vaporetto prendere per Rialto e dove scendere.",
+     "promptFa": "در پیاتساله روما از کسی بپرسید برای رفتن به ریالتو باید سوار کدام اتوبوس آبی شوید و کجا پیاده شوید.",
+     "sampleAnswer": "Scusi, quale vaporetto prendo per Rialto? Dove scendo?",
+     "checklistFr": [
+      "Inizia con Scusi.",
+      "Chiedi quale vaporetto prendere per Rialto.",
+      "Chiedi dove scendere."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Quale linea prende Francesca?",
+     "options": {
+      "a": "La due",
+      "b": "La tre",
+      "c": "La uno"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Francesca": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Straight white bob, slender, red glasses and a turquoise coat"
+    },
+    "Andrea": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Long black hair tied back, lean, plaid overshirt and black jeans"
+    }
+   }
+  }
+ ]
+}

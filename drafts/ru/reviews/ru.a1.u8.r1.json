@@ -1,0 +1,125 @@
+{
+  "unit": "ru.a1.u8",
+  "round": 1,
+  "findings": [
+    {
+      "id": "ru.a1.u8",
+      "severity": "minor",
+      "problem": "Persian questions throughout the unit used the Latin question mark.",
+      "fix": "Used the Persian question mark in Persian sentences and kept Russian punctuation in quoted Russian.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.clinic.t1",
+      "severity": "minor",
+      "problem": "The Persian request and vocabulary suggested getting an appointment directly from the doctor. The receptionist’s replies used awkward phrasing for available slots.",
+      "fix": "Used idiomatic Persian for booking at reception in t1–t5, the vocabulary and the usage note.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.clinic",
+      "severity": "minor",
+      "problem": "The possession tip described only names after у even though its example uses a pronoun. The weekday tip left the two uses of the day unclear.",
+      "fix": "Included pronouns and distinguished the visit day from the day requested when booking.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.clinic.q1",
+      "severity": "minor",
+      "problem": "The trailing сначала sounded awkward and the feedback for Tuesday relied on a later turn.",
+      "fix": "Moved сначала and grounded the feedback in the quoted request.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.clinic.q2",
+      "severity": "major",
+      "problem": "The dialogue rules out booking a Monday slot. It gives no information about whether Galina can come to the clinic.",
+      "fix": "Asked about booking in both languages.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.clinic.q3",
+      "severity": "minor",
+      "problem": "The question about the preferred time sounded stiff and the bare hour counts could denote durations.",
+      "fix": "Asked when it is more convenient to come and used clock times with в.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.clinic",
+      "severity": "minor",
+      "problem": "The listening prompt used an awkward singular for two alternatives. The production instruction asked the learner to confirm a time while the model asks for confirmation.",
+      "fix": "Asked which times are available on Tuesday. Made the offered time explicit in the production task and used a direct confirmation in the model.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.call.t4",
+      "severity": "minor",
+      "problem": "کلاس دارم could describe a student. The phone opening asked about ability and the Persian question in q3 had an awkward shift of subject.",
+      "fix": "Made the availability check polite, specified teaching in t4 and both feedback messages, and clarified the request to postpone in q3.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.call.t7",
+      "severity": "minor",
+      "problem": "До пяти sounded awkward as a farewell before a scheduled phone call.",
+      "fix": "Used a short thank-you before Pavel’s До связи and matched the Persian line.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.call",
+      "severity": "minor",
+      "problem": "The Persian term for imperfective could suggest an unfinished action. The time tip tied в to calls in particular.",
+      "fix": "Used the grammar note’s aspect terminology and explained the two time expressions by meaning.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.call",
+      "severity": "minor",
+      "problem": "The model used question intonation for a straightforward proposal with давайте.",
+      "fix": "Used a full stop for the proposal.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.cinema.t4",
+      "severity": "minor",
+      "problem": "The Persian exchange mixed registers and lost the preference in лучше and the future context of the popcorn remark. The vocabulary gloss turned a future form into a suggestion.",
+      "fix": "Smoothed t2–t7 in Persian, restored the preference and time reference and adjusted the vocabulary gloss and question punctuation.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.cinema",
+      "severity": "minor",
+      "problem": "The reflexive tip omitted the shared suffix and the place tip used a different Persian term from the linked grammar note.",
+      "fix": "Identified -ся in the two forms and used the note’s name for the prepositional case.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.cinema.q5",
+      "severity": "major",
+      "problem": "With the accusative, the sentence could be read as an elliptical remark about a single ticket counter for entry to the cinema.",
+      "fix": "Used the genitive as a distractor and illustrated it with у кинотеатра.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.cinema.q6",
+      "severity": "major",
+      "problem": "Смотри, два входа тут! is also a defensible order in speech.",
+      "fix": "Used the closing farewell with one sensible order.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.cinema",
+      "severity": "major",
+      "problem": "The listening prompt inferred Alina’s personal intention and a film start from a remark about available time.",
+      "fix": "Asked what the friends will have time to buy.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.u8.review.application",
+      "severity": "minor",
+      "problem": "The Persian feedback for Monday used an awkward phrase that could mean at the end of the day.",
+      "fix": "Quoted the confirmed weekday and translated it.",
+      "open": false
+    }
+  ]
+}

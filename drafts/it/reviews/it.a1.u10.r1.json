@@ -1,0 +1,118 @@
+{
+ "unit": "it.a1.u10",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.biglietto.t6",
+   "severity": "major",
+   "problem": "The last regional departure in the scene was given as 22:10, whereas the RFI Ravenna departure board lists a later regional train to Bologna at 22:47.",
+   "fix": "Used 22:47 for this scenario in t6 and t7, both translations, q4 and q5, the time examples and listening options.",
+   "open": false
+  },
+  {
+   "id": "it.a1.biglietto",
+   "severity": "minor",
+   "problem": "The Persian time rule left the upper limit unspecified, and the production prompt left the origin of the return journey implicit.",
+   "fix": "Specified the hours from two through twenty-three and made the Ravenna to Bologna leg explicit in Persian.",
+   "open": false
+  },
+  {
+   "id": "it.a1.biglietto.q5",
+   "severity": "minor",
+   "problem": "The Persian objective lacked the half-space in the first-person label.",
+   "fix": "Corrected the compound label.",
+   "open": false
+  },
+  {
+   "id": "it.a1.binario.t3",
+   "severity": "minor",
+   "problem": "The Persian wording for the printed time omitted the passive ending and read like a fragment.",
+   "fix": "Used a complete Persian sentence for the time printed on the ticket.",
+   "open": false
+  },
+  {
+   "id": "it.a1.binario.t7",
+   "severity": "minor",
+   "problem": "The Persian tag question sounded formal for the familiar exchange.",
+   "fix": "Used a conversational confirmation tag.",
+   "open": false
+  },
+  {
+   "id": "it.a1.binario",
+   "severity": "minor",
+   "problem": "The usage note used an awkward Persian construction and blurred the distinction between the numbered track and the boarding platform.",
+   "fix": "Explained how to find the track number and the adjacent platform.",
+   "open": false
+  },
+  {
+   "id": "it.a1.binario.q3",
+   "severity": "minor",
+   "problem": "Feedback for option c relied on the second train, which is absent from the excerpt.",
+   "fix": "Cited the first train’s track directly.",
+   "open": false
+  },
+  {
+   "id": "it.a1.binario.q5",
+   "severity": "minor",
+   "problem": "The Persian objective referred to a platform name although the gap tests the article before a common noun.",
+   "fix": "Named binario as the noun in the objective.",
+   "open": false
+  },
+  {
+   "id": "it.a1.vaporetto.t2",
+   "severity": "minor",
+   "problem": "The Persian spelling of Piazzale used a voiced consonant and added a redundant place label.",
+   "fix": "Used the same Persian spelling of Piazzale Roma in the dialogue and production prompt and removed the redundant label.",
+   "open": false
+  },
+  {
+   "id": "it.a1.vaporetto.t3",
+   "severity": "minor",
+   "problem": "Both boats travel along the canal, so the stated preference gave little reason to choose the slower service.",
+   "fix": "Added con calma and its Persian equivalent to the request, q2 and the unit assessment.",
+   "open": false
+  },
+  {
+   "id": "it.a1.vaporetto.t5",
+   "severity": "major",
+   "problem": "The speakers were reversed from t5 through t8. The passenger explained the second route and gave directions while the adviser chose and boarded the boat.",
+   "fix": "Assigned both route descriptions and the advice to Andrea and the choice and boarding to Francesca. Updated all quoted turns in q3, q4 and the assessment.",
+   "open": false
+  },
+  {
+   "id": "it.a1.vaporetto.t7",
+   "severity": "minor",
+   "problem": "The Persian line described the route itself as arriving.",
+   "fix": "Made the arriving water bus explicit.",
+   "open": false
+  },
+  {
+   "id": "it.a1.vaporetto.q1",
+   "severity": "minor",
+   "problem": "The Persian question used an awkward plural for transit routes.",
+   "fix": "Used the usual Persian plural for routes in the objective and prompt.",
+   "open": false
+  },
+  {
+   "id": "it.a1.vaporetto.q4",
+   "severity": "minor",
+   "problem": "Feedback for option b relied on the departure point outside the excerpt. The Persian explanation also left the addressee implicit.",
+   "fix": "Translated Andrea’s instruction in the feedback for b and named Francesca in the correct feedback and the assessment explanation.",
+   "open": false
+  },
+  {
+   "id": "it.a1.vaporetto.q5",
+   "severity": "minor",
+   "problem": "The Persian explanation treated the route label as a grammatical person and used inconsistent spacing in the person label.",
+   "fix": "Identified the subject and explained the third-person singular verb form. Corrected the half-space in the objective, feedback and grammar tip.",
+   "open": false
+  },
+  {
+   "id": "it.a1.vaporetto",
+   "severity": "minor",
+   "problem": "The Persian production prompt lacked the modal that makes the request for travel advice clear.",
+   "fix": "Added the Persian equivalent of should.",
+   "open": false
+  }
+ ]
+}

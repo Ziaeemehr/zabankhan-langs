@@ -1,0 +1,104 @@
+{
+ "unit": "it.a1.u5",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.stanze.t3",
+   "severity": "minor",
+   "problem": "The Persian exclamation sounds literal and the spelling of the compound for noise is inconsistent with standard Persian.",
+   "fix": "Used a natural exclamation and wrote سروصدا as one word in the dialogue and q3.",
+   "open": false
+  },
+  {
+   "id": "it.a1.stanze.t8",
+   "severity": "minor",
+   "problem": "The Persian line loses the sense of leaving the key with Giulia.",
+   "fix": "Translated ti lascio as leaving the key with her.",
+   "open": false
+  },
+  {
+   "id": "it.a1.stanze.q5",
+   "severity": "minor",
+   "problem": "The singular distractor produces ci è, which would require elision in this construction.",
+   "fix": "Moved the whole expression into the gap so learners can compare c’è, ci sono and ci siamo.",
+   "open": false
+  },
+  {
+   "id": "it.a1.stanze",
+   "severity": "minor",
+   "problem": "The ending rule alone can lead learners to write two i’s in the first example.",
+   "fix": "Explained the single i in studio.",
+   "open": false
+  },
+  {
+   "id": "it.a1.chiavi.t7",
+   "severity": "minor",
+   "problem": "The mail appears to cover the keys even though Andrea sees them without moving it.",
+   "fix": "Placed the mail beside the keys and updated the Persian line and listening question.",
+   "open": false
+  },
+  {
+   "id": "it.a1.chiavi",
+   "severity": "minor",
+   "problem": "The usage note presents Eccole as a general way to point out any object.",
+   "fix": "Limited the example to feminine plural referents and identified the keys in Persian.",
+   "open": false
+  },
+  {
+   "id": "it.a1.chiavi.q2",
+   "severity": "minor",
+   "problem": "The Persian pronoun can refer to either speaker.",
+   "fix": "Named Andrea as the owner of the phone.",
+   "open": false
+  },
+  {
+   "id": "it.a1.chiavi.q4",
+   "severity": "minor",
+   "problem": "The feedback describes a pointing gesture absent from the dialogue.",
+   "fix": "Reported Andrea’s words about the bowl instead.",
+   "open": false
+  },
+  {
+   "id": "it.a1.bucato.t4",
+   "severity": "minor",
+   "problem": "Paolo’s work hours were unspecified, yet the assessment feedback placed him at work in the morning.",
+   "fix": "Specified Saturday morning and synchronized the quoted turns and q4 feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.u5.assessment.application",
+   "severity": "major",
+   "problem": "Sara’s routine alone leaves her plans for this particular Saturday implicit.",
+   "fix": "Had Sara confirm her morning slot in t7 and updated the assessment stimulus and evidence.",
+   "open": false
+  },
+  {
+   "id": "it.a1.bucato",
+   "severity": "minor",
+   "problem": "The production prompt asks learners to repeat a time they never hear or read.",
+   "fix": "Supplied the neighbor’s proposed time in both languages to match the sample answer.",
+   "open": false
+  },
+  {
+   "id": "it.a1.bucato",
+   "severity": "minor",
+   "problem": "The Persian usage note leaves the object of washing implicit in the second sentence.",
+   "fix": "Specified clothes in the explanation of hand and machine washing.",
+   "open": false
+  },
+  {
+   "id": "it.a1.chiavi.q3",
+   "severity": "minor",
+   "problem": "The isolated exchange uses le twice without identifying what Andrea sees.",
+   "fix": "Included Marta’s opening question in the stimulus and evidence and made the reference clear in Persian.",
+   "open": false
+  },
+  {
+   "id": "it.a1.stanze",
+   "severity": "minor",
+   "problem": "The desk entry uses a different article from the dialogue.",
+   "fix": "Used una scrivania from t7 and matched the Persian gloss.",
+   "open": false
+  }
+ ]
+}

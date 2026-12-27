@@ -1,0 +1,1122 @@
+{
+ "unit": {
+  "id": "it.a1.u6",
+  "level": "A1",
+  "titleFr": "A tavola",
+  "titleFa": "سر سفره",
+  "order": 6,
+  "cover": "food",
+  "file": "a1/it.a1.u6.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u6.review.application",
+    "exercise": {
+     "id": "it.a1.u6.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "تشخیص مقدار هر کدام از مواد لازم"
+     },
+     "stimulus": "Luca: Certo, abbiamo il brodo di carne. Quanto ne vuole?\nRosa: Ne prendo due confezioni, grazie. Il riso ce l’ho già.\nLuca: Ecco il brodo. Ha anche lo zafferano?\nRosa: Ah, lo zafferano! Me ne serve una bustina.",
+     "prompt": {
+      "fr": "Che cosa chiede Rosa in tutto?",
+      "fa": "روزا در مجموع چه می‌خواهد؟"
+     },
+     "options": {
+      "a": "Due confezioni di brodo e una bustina di zafferano",
+      "b": "Una confezione di brodo e due bustine di zafferano",
+      "c": "Due confezioni di riso e una bustina di zafferano"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Luca: Certo, abbiamo il brodo di carne. Quanto ne vuole?\nRosa: Ne prendo due confezioni, grazie. Il riso ce l’ho già.\nLuca: Ecco il brodo. Ha anche lo zafferano?\nRosa: Ah, lo zafferano! Me ne serve una bustina.",
+     "feedback": {
+      "fa": "روزا دو بسته آبِ گوشت و یک بستهٔ کوچک زعفران می‌خواهد."
+     },
+     "distractorFeedback": {
+      "b": "روزا برای آبِ گوشت می‌گوید «due» و برای زعفران «una».",
+      "c": "روزا برنج نمی‌خرد؛ آن را از قبل دارد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u6.assessment.application",
+    "exercise": {
+     "id": "it.a1.u6.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "تشخیص انتخاب نهایی نینا پس از چشیدن بستنی"
+     },
+     "stimulus": "Nina: Mi piacciono il limone, la fragola e il pistacchio.\nMatteo: Nella coppetta piccola ci stanno solo due gusti.\nNina: Allora il limone e… Non so!\nMatteo: Vuoi assaggiare questo gelato al pistacchio?\nNina: Mmm, che buono! Prendo il pistacchio e il limone.",
+     "prompt": {
+      "fr": "Quali gusti sceglie Nina alla fine?",
+      "fa": "نینا در پایان چه طعم‌هایی را انتخاب می‌کند؟"
+     },
+     "options": {
+      "a": "Fragola e limone",
+      "b": "Fragola e pistacchio",
+      "c": "Pistacchio e limone"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Nina: Mi piacciono il limone, la fragola e il pistacchio.\nMatteo: Nella coppetta piccola ci stanno solo due gusti.\nNina: Allora il limone e… Non so!\nMatteo: Vuoi assaggiare questo gelato al pistacchio?\nNina: Mmm, che buono! Prendo il pistacchio e il limone.",
+     "feedback": {
+      "fa": "نینا بعد از چشیدن بستنی پسته‌ای، پسته و لیمو را انتخاب می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "نینا توت‌فرنگی را هم دوست دارد، اما در پایان پسته و لیمو می‌گیرد.",
+      "b": "نینا توت‌فرنگی نمی‌گیرد؛ پسته و لیمو را انتخاب می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.spesa",
+   "targetLanguage": "it",
+   "titleFr": "Per il risotto",
+   "objectiveFr": "Chiedi gli ingredienti per il risotto e indica le quantità.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Rosa",
+     "french": "Buongiorno, mi serve del brodo per il risotto.",
+     "persian": "سلام، برای ریزوتو کمی آبِ گوشت لازم دارم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Luca",
+     "french": "Certo, abbiamo il brodo di carne. Quanto ne vuole?",
+     "persian": "حتماً، آبِ گوشت داریم. چقدر می‌خواهید؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Rosa",
+     "french": "Ne prendo due confezioni, grazie. Il riso ce l’ho già.",
+     "persian": "دو بسته می‌گیرم، ممنون. برنج را از قبل دارم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Luca",
+     "french": "Ecco il brodo. Ha anche lo zafferano?",
+     "persian": "بفرمایید، این هم آبِ گوشت. زعفران هم دارید؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Rosa",
+     "french": "Ah, lo zafferano! Me ne serve una bustina.",
+     "persian": "آهان، زعفران! یک بستهٔ کوچک هم لازم دارم.",
+     "image": "images/it/a1/it.a1.spesa-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Luca",
+     "french": "Ecco una bustina di zafferano.",
+     "persian": "بفرمایید، این هم یک بستهٔ کوچک زعفران."
+    },
+    {
+     "id": "t7",
+     "speaker": "Rosa",
+     "french": "Perfetto, oggi preparo il risotto alla milanese.",
+     "persian": "عالی است، امروز ریزوتو به سبک میلانی درست می‌کنم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Luca",
+     "french": "Allora buon pranzo, signora!",
+     "persian": "پس نوش جان، خانم!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "il brodo di carne",
+     "persian": "آبِ گوشت"
+    },
+    {
+     "french": "due confezioni",
+     "persian": "دو بسته"
+    },
+    {
+     "french": "il riso",
+     "persian": "برنج"
+    },
+    {
+     "french": "lo zafferano",
+     "persian": "زعفران"
+    },
+    {
+     "french": "una bustina di zafferano",
+     "persian": "یک بستهٔ کوچک زعفران"
+    }
+   ],
+   "usageNoteFa": "در مغازه برای پرسیدن مقدار، فروشنده ممکن است با لحن محترمانه بپرسد «Quanto ne vuole?» یعنی «چقدر می‌خواهید؟».",
+   "questions": [
+    {
+     "id": "it.a1.spesa.q1",
+     "exercise": {
+      "id": "it.a1.spesa.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن کاربرد آبِ گوشت"
+      },
+      "stimulus": "Rosa: Buongiorno, mi serve del brodo per il risotto.",
+      "prompt": {
+       "fr": "Per che cosa serve il brodo?",
+       "fa": "آبِ گوشت برای چه غذایی لازم است؟"
+      },
+      "options": {
+       "a": "Per la pasta",
+       "b": "Per il risotto",
+       "c": "Per la zuppa"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Rosa: Buongiorno, mi serve del brodo per il risotto.",
+      "feedback": {
+       "fa": "روزا برای ریزوتو آبِ گوشت می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "روزا از ریزوتو حرف می‌زند.",
+       "c": "روزا می‌گوید «per il risotto»، یعنی برای ریزوتو."
+      }
+     }
+    },
+    {
+     "id": "it.a1.spesa.q2",
+     "exercise": {
+      "id": "it.a1.spesa.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص مقدار آبِ گوشت"
+      },
+      "stimulus": "Luca: Certo, abbiamo il brodo di carne. Quanto ne vuole?\nRosa: Ne prendo due confezioni, grazie. Il riso ce l’ho già.",
+      "prompt": {
+       "fr": "Quante confezioni di brodo vuole Rosa?",
+       "fa": "روزا چند بسته آبِ گوشت می‌خواهد؟"
+      },
+      "options": {
+       "a": "Una",
+       "b": "Tre",
+       "c": "Due"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Luca: Certo, abbiamo il brodo di carne. Quanto ne vuole?\nRosa: Ne prendo due confezioni, grazie. Il riso ce l’ho già.",
+      "feedback": {
+       "fa": "روزا دو بسته می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "روزا می‌گوید «due confezioni»، یعنی دو بسته.",
+       "b": "روزا برای آبِ گوشت می‌گوید «due confezioni»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.spesa.q3",
+     "exercise": {
+      "id": "it.a1.spesa.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب حرف تعریف جزئی برای آبِ گوشت"
+      },
+      "stimulus": "Buongiorno, mi serve ___ brodo per il risotto.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "del",
+       "b": "della",
+       "c": "dei"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Buongiorno, mi serve ___ brodo per il risotto.",
+      "feedback": {
+       "fa": "برای «il brodo» از «del» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "b": "«della» برای اسم مؤنث مفردی مثل «la farina» است.",
+       "c": "«dei» برای اسم‌های مذکر جمعی مثل «i pomodori» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.spesa.q4",
+     "exercise": {
+      "id": "it.a1.spesa.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص ماده‌ای که روزا از قبل دارد"
+      },
+      "stimulus": "Rosa: Ne prendo due confezioni, grazie. Il riso ce l’ho già.",
+      "prompt": {
+       "fr": "Che cosa ha già Rosa?",
+       "fa": "روزا از قبل چه چیزی دارد؟"
+      },
+      "options": {
+       "a": "Il riso",
+       "b": "Lo zafferano",
+       "c": "Il brodo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Rosa: Ne prendo due confezioni, grazie. Il riso ce l’ho già.",
+      "feedback": {
+       "fa": "«Il riso ce l’ho già» یعنی برنج را از قبل دارم."
+      },
+      "distractorFeedback": {
+       "b": "روزا زعفران را از قبل ندارد؛ آن را می‌خواهد.",
+       "c": "روزا آبِ گوشت را از قبل ندارد؛ آن را می‌خواهد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.spesa.q5",
+     "exercise": {
+      "id": "it.a1.spesa.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "هماهنگی اسم با «una»"
+      },
+      "stimulus": "Ecco una ___ di zafferano.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "bustine",
+       "b": "bustina",
+       "c": "bustino"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Ecco una ___ di zafferano.",
+      "feedback": {
+       "fa": "«Una bustina» یعنی یک بستهٔ کوچک."
+      },
+      "distractorFeedback": {
+       "a": "«bustine» جمع است و بعد از «una» اسم مفرد می‌آید.",
+       "c": "«bustino» مذکر است. بعد از «una» اسم مؤنث می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.spesa.q6",
+     "reorder": {
+      "id": "it.a1.spesa.q6",
+      "sentence": "Ecco una bustina di zafferano.",
+      "tokens": [
+       "bustina",
+       "zafferano.",
+       "Ecco",
+       "di",
+       "una"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.spesa.webp",
+   "grammarNoteIds": [
+    "articolo-partitivo",
+    "numeri-cardinali"
+   ],
+   "unitId": "it.a1.u6",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "وقتی مقدار دقیق چیزی را نمی‌گویید، می‌توانید از حرف تعریف جزئی استفاده کنید. برای «il brodo» شکل «del» و برای «lo zafferano» شکل «dello» را به کار می‌بریم.",
+     "examplesFr": [
+      "Mi serve del brodo.",
+      "Vorrei dello zafferano."
+     ],
+     "noteId": "articolo-partitivo"
+    },
+    {
+     "tipFa": "بعد از «due» اسم را به صورت جمع می‌آوریم. برای یک بسته، پیش از «bustina» از «una» استفاده می‌کنیم.",
+     "examplesFr": [
+      "Due confezioni di brodo.",
+      "Una bustina di zafferano."
+     ],
+     "noteId": "numeri-cardinali"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "shopping"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere degli ingredienti.",
+     "So indicare le quantità."
+    ],
+    "goals": [
+     "ask_for_ingredients",
+     "specify_quantities"
+    ],
+    "reviewOf": [
+     "it.a1.pane",
+     "it.a1.chiavi"
+    ],
+    "production": {
+     "promptFr": "Chiedi del brodo e dello zafferano. Di’ quanto ne vuoi.",
+     "promptFa": "کمی آبِ گوشت و زعفران بخواهید و مقدار هر کدام را بگویید.",
+     "sampleAnswer": "Vorrei due confezioni di brodo e una bustina di zafferano, per favore.",
+     "checklistFr": [
+      "Chiedi del brodo.",
+      "Indica il numero di confezioni.",
+      "Chiedi una bustina di zafferano."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5"
+     ],
+     "promptFr": "Che cosa chiede Rosa oltre al brodo?",
+     "options": {
+      "a": "Il riso",
+      "b": "Lo zafferano",
+      "c": "Il brodo"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Rosa": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver curls cut short, round build, purple cardigan and plaid skirt"
+    },
+    "Luca": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Close-cropped brown hair, stocky, white shirt and burgundy bar apron"
+    }
+   }
+  },
+  {
+   "id": "it.a1.menu",
+   "targetLanguage": "it",
+   "titleFr": "C’è carne nel ragù?",
+   "objectiveFr": "Chiedi che cosa c’è in un piatto e di’ che cosa non mangi.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Sofia",
+     "french": "Buongiorno, vorrei un primo. Che cosa avete?",
+     "persian": "سلام، می‌خواهم غذای اول سفارش بدهم. چه چیزهایی دارید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Giovanni",
+     "french": "Abbiamo le tagliatelle al ragù.",
+     "persian": "تالیاتله با سس راگو داریم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Sofia",
+     "french": "Scusi, c’è carne nel ragù?",
+     "persian": "ببخشید، در سس راگو گوشت هست؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Giovanni",
+     "french": "Sì, per il ragù usiamo carne di manzo e pomodori.",
+     "persian": "بله، برای تهیهٔ راگو از گوشت گاو و گوجه‌فرنگی استفاده می‌کنیم."
+    },
+    {
+     "id": "t5",
+     "speaker": "Sofia",
+     "french": "Ah, io non mangio carne.",
+     "persian": "آهان، من گوشت نمی‌خورم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Giovanni",
+     "french": "Le consiglio i tortelloni di ricotta, con il burro e la salvia.",
+     "persian": "پیشنهاد می‌کنم تورتلونی با پنیر ریکوتا بگیرید. با کره و مریم‌گلی سرو می‌شود.",
+     "image": "images/it/a1/it.a1.menu-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Sofia",
+     "french": "Prendo i tortelloni!",
+     "persian": "تورتلونی می‌گیرم!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Giovanni",
+     "french": "Benissimo, arrivo subito.",
+     "persian": "بسیار خوب، الان برمی‌گردم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "un primo",
+     "persian": "غذای اول"
+    },
+    {
+     "french": "non mangio carne",
+     "persian": "گوشت نمی‌خورم"
+    },
+    {
+     "french": "le tagliatelle al ragù",
+     "persian": "تالیاتله با سس راگو"
+    },
+    {
+     "french": "i tortelloni di ricotta",
+     "persian": "تورتلونی با پنیر ریکوتا"
+    },
+    {
+     "french": "il burro e la salvia",
+     "persian": "کره و مریم‌گلی"
+    }
+   ],
+   "usageNoteFa": "در منوی ایتالیایی «un primo» به غذایی مثل پاستا یا ریزوتو گفته می‌شود که معمولاً پیش از غذای دوم سرو می‌شود.",
+   "questions": [
+    {
+     "id": "it.a1.menu.q1",
+     "exercise": {
+      "id": "it.a1.menu.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص خواستهٔ سوفیا"
+      },
+      "stimulus": "Sofia: Buongiorno, vorrei un primo. Che cosa avete?",
+      "prompt": {
+       "fr": "Che cosa cerca Sofia?",
+       "fa": "سوفیا چه غذایی می‌خواهد؟"
+      },
+      "options": {
+       "a": "Un dolce alla crema",
+       "b": "Un secondo di carne",
+       "c": "Un primo"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Sofia: Buongiorno, vorrei un primo. Che cosa avete?",
+      "feedback": {
+       "fa": "سوفیا می‌خواهد غذای اول سفارش بدهد."
+      },
+      "distractorFeedback": {
+       "a": "سوفیا می‌گوید «un primo»، یعنی غذای اول.",
+       "b": "«secondo» یعنی غذای دوم. سوفیا می‌گوید «un primo»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.menu.q2",
+     "exercise": {
+      "id": "it.a1.menu.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "شناخت مواد سس راگو"
+      },
+      "stimulus": "Sofia: Scusi, c’è carne nel ragù?\nGiovanni: Sì, per il ragù usiamo carne di manzo e pomodori.",
+      "prompt": {
+       "fr": "Che cosa c’è nel ragù?",
+       "fa": "در سس راگو چه موادی هست؟"
+      },
+      "options": {
+       "a": "Manzo e pomodori",
+       "b": "Pollo e pomodori",
+       "c": "Manzo e ricotta"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Sofia: Scusi, c’è carne nel ragù?\nGiovanni: Sì, per il ragù usiamo carne di manzo e pomodori.",
+      "feedback": {
+       "fa": "جووانی از گوشت گاو و گوجه‌فرنگی نام می‌برد."
+      },
+      "distractorFeedback": {
+       "b": "جووانی گوشت گاو می‌گوید، نه مرغ.",
+       "c": "جووانی در کنار گوشت گاو از گوجه‌فرنگی نام می‌برد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.menu.q3",
+     "exercise": {
+      "id": "it.a1.menu.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "منفی کردن جمله"
+      },
+      "stimulus": "Ah, io ___ mangio carne.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "nessuno",
+       "b": "non",
+       "c": "niente"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Ah, io ___ mangio carne.",
+      "feedback": {
+       "fa": "برای گفتن «گوشت نمی‌خورم» پیش از «mangio» از «non» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "«nessuno» یعنی هیچ‌کس و در این جمله فاعل «io» است.",
+       "c": "«niente» یعنی هیچ چیز. برای منفی کردن «mangio» در این جمله «non» لازم است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.menu.q4",
+     "exercise": {
+      "id": "it.a1.menu.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "فهمیدن پیشنهاد جووانی"
+      },
+      "stimulus": "Sofia: Ah, io non mangio carne.\nGiovanni: Le consiglio i tortelloni di ricotta, con il burro e la salvia.",
+      "prompt": {
+       "fr": "Che cosa consiglia Giovanni?",
+       "fa": "جووانی چه غذایی پیشنهاد می‌کند؟"
+      },
+      "options": {
+       "a": "Le tagliatelle al ragù",
+       "b": "I tortelloni di ricotta",
+       "c": "Il risotto ai funghi"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sofia: Ah, io non mangio carne.\nGiovanni: Le consiglio i tortelloni di ricotta, con il burro e la salvia.",
+      "feedback": {
+       "fa": "جووانی تورتلونی با پنیر ریکوتا پیشنهاد می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "تالیاتله با راگو گوشت دارد و سوفیا گوشت نمی‌خورد.",
+       "c": "در این گفت‌وگو از ریزوتو با قارچ حرفی نیست."
+      }
+     }
+    },
+    {
+     "id": "it.a1.menu.q5",
+     "exercise": {
+      "id": "it.a1.menu.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص چاشنی تورتلونی"
+      },
+      "stimulus": "Giovanni: Le consiglio i tortelloni di ricotta, con il burro e la salvia.\nSofia: Prendo i tortelloni!",
+      "prompt": {
+       "fr": "Con che cosa sono conditi i tortelloni?",
+       "fa": "تورتلونی را با چه چیزی سرو می‌کنند؟"
+      },
+      "options": {
+       "a": "Con il ragù",
+       "b": "Con il pomodoro",
+       "c": "Con il burro e la salvia"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Giovanni: Le consiglio i tortelloni di ricotta, con il burro e la salvia.\nSofia: Prendo i tortelloni!",
+      "feedback": {
+       "fa": "جووانی می‌گوید تورتلونی با کره و مریم‌گلی سرو می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "راگو سس تورتلونی نیست؛ جووانی کره و مریم‌گلی می‌گوید.",
+       "b": "جووانی از کره و مریم‌گلی نام می‌برد، نه از گوجه‌فرنگی."
+      }
+     }
+    },
+    {
+     "id": "it.a1.menu.q6",
+     "reorder": {
+      "id": "it.a1.menu.q6",
+      "sentence": "Prendo i tortelloni!",
+      "tokens": [
+       "tortelloni!",
+       "Prendo",
+       "i"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.menu.webp",
+   "grammarNoteIds": [
+    "negazione",
+    "domande"
+   ],
+   "unitId": "it.a1.u6",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای منفی کردن جمله، «non» را پیش از فعل می‌آوریم. در «io non mangio carne» می‌توانید «io» را هم حذف کنید.",
+     "examplesFr": [
+      "Io non mangio carne.",
+      "Non mangio pesce."
+     ],
+     "noteId": "negazione"
+    },
+    {
+     "tipFa": "برای پرسیدن اینکه چیزی در غذا هست یا نه، می‌توانید همان ترتیب جملهٔ خبری را نگه دارید و در گفتار آهنگ پرسشی به آن بدهید.",
+     "examplesFr": [
+      "C’è carne nel ragù.",
+      "C’è carne nel ragù?"
+     ],
+     "noteId": "domande"
+    }
+   ],
+   "resourceTags": [
+    "food"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere che cosa c’è in un piatto.",
+     "So dire che cosa non mangio."
+    ],
+    "goals": [
+     "ask_about_ingredients",
+     "state_dietary_preferences"
+    ],
+    "reviewOf": [
+     "it.a1.spesa",
+     "it.a1.cafe"
+    ],
+    "production": {
+     "promptFr": "Chiedi se c’è carne nel sugo e spiega che cosa non mangi.",
+     "promptFa": "بپرسید در سس گوشت هست یا نه و بگویید چه چیزی نمی‌خورید.",
+     "sampleAnswer": "Scusi, c’è carne nel sugo? Non mangio carne.",
+     "checklistFr": [
+      "Fai una domanda sul sugo.",
+      "Usa non per dire che cosa non mangi."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "Che carne c’è nel ragù?",
+     "options": {
+      "a": "Di pollo",
+      "b": "Di maiale",
+      "c": "Di manzo"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Sofia": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Wavy chestnut hair to the shoulders, medium build, red jacket and jeans"
+    },
+    "Giovanni": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short salt-and-pepper hair, tall and broad, pale blue shirt and charcoal slacks"
+    }
+   }
+  },
+  {
+   "id": "it.a1.gelato",
+   "targetLanguage": "it",
+   "titleFr": "Due gusti in coppetta",
+   "objectiveFr": "Di’ quali gusti ti piacciono e scegline due.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Nina",
+     "french": "Ciao, vorrei una coppetta piccola!",
+     "persian": "سلام، یک کاسهٔ کوچک بستنی می‌خواهم!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Matteo",
+     "french": "Certo! Quali gusti ti piacciono?",
+     "persian": "حتماً! چه طعم‌هایی را دوست داری؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Nina",
+     "french": "Mi piacciono il limone, la fragola e il pistacchio.",
+     "persian": "لیمو، توت‌فرنگی و پسته را دوست دارم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Matteo",
+     "french": "Nella coppetta piccola ci stanno solo due gusti.",
+     "persian": "برای کاسهٔ کوچک فقط می‌توانی دو طعم انتخاب کنی."
+    },
+    {
+     "id": "t5",
+     "speaker": "Nina",
+     "french": "Allora il limone e… Non so!",
+     "persian": "پس لیمو و… نمی‌دانم!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Matteo",
+     "french": "Vuoi assaggiare questo gelato al pistacchio?",
+     "persian": "می‌خواهی این بستنی پسته‌ای را بچشی؟",
+     "image": "images/it/a1/it.a1.gelato-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Nina",
+     "french": "Mmm, che buono! Prendo il pistacchio e il limone.",
+     "persian": "به‌به، چقدر خوشمزه است! پسته و لیمو می‌گیرم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Matteo",
+     "french": "Ecco la tua coppetta, Nina!",
+     "persian": "بفرما نینا، این هم بستنی‌ات!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "una coppetta piccola",
+     "persian": "یک کاسهٔ کوچک بستنی"
+    },
+    {
+     "french": "il limone",
+     "persian": "لیمو"
+    },
+    {
+     "french": "la fragola",
+     "persian": "توت‌فرنگی"
+    },
+    {
+     "french": "il pistacchio",
+     "persian": "پسته"
+    },
+    {
+     "french": "assaggiare",
+     "persian": "چشیدن"
+    }
+   ],
+   "usageNoteFa": "در بستنی‌فروشی «coppetta» یعنی ظرف کوچک بستنی. برای سفارش دو طعم می‌توانید بگویید «due gusti».",
+   "questions": [
+    {
+     "id": "it.a1.gelato.q1",
+     "exercise": {
+      "id": "it.a1.gelato.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص اندازهٔ بستنی"
+      },
+      "stimulus": "Nina: Ciao, vorrei una coppetta piccola!",
+      "prompt": {
+       "fr": "Che cosa vuole Nina?",
+       "fa": "نینا چه می‌خواهد؟"
+      },
+      "options": {
+       "a": "Una coppetta grande",
+       "b": "Una coppetta piccola",
+       "c": "Un cono piccolo"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Nina: Ciao, vorrei una coppetta piccola!",
+      "feedback": {
+       "fa": "نینا یک کاسهٔ کوچک بستنی می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "نینا کاسهٔ کوچک می‌خواهد، نه بزرگ.",
+       "c": "نینا می‌گوید «coppetta»، یعنی ظرف کوچک بستنی."
+      }
+     }
+    },
+    {
+     "id": "it.a1.gelato.q2",
+     "exercise": {
+      "id": "it.a1.gelato.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "شناخت طعم‌های مورد علاقهٔ نینا"
+      },
+      "stimulus": "Nina: Mi piacciono il limone, la fragola e il pistacchio.",
+      "prompt": {
+       "fr": "Quali gusti piacciono a Nina?",
+       "fa": "نینا چه طعم‌هایی را دوست دارد؟"
+      },
+      "options": {
+       "a": "Limone, fragola e pistacchio",
+       "b": "Limone, crema e pistacchio",
+       "c": "Fragola, cioccolato e limone"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Nina: Mi piacciono il limone, la fragola e il pistacchio.",
+      "feedback": {
+       "fa": "نینا لیمو، توت‌فرنگی و پسته را دوست دارد."
+      },
+      "distractorFeedback": {
+       "b": "نینا از کرِما حرفی نمی‌زند؛ توت‌فرنگی را نام می‌برد.",
+       "c": "نینا از شکلات حرفی نمی‌زند؛ از پسته نام می‌برد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.gelato.q3",
+     "exercise": {
+      "id": "it.a1.gelato.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "هماهنگی فعل با چند طعم"
+      },
+      "stimulus": "Mi ___ il limone, la fragola e il pistacchio.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "piaccio",
+       "b": "piaci",
+       "c": "piacciono"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Mi ___ il limone, la fragola e il pistacchio.",
+      "feedback": {
+       "fa": "برای سه طعم از «mi piacciono» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "«piaccio» با «io» می‌آید. اینجا فاعل جمله سه طعم بستنی است.",
+       "b": "«piaci» برای «تو» است. اینجا نینا از سه طعم حرف می‌زند."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.gelato.q4",
+     "exercise": {
+      "id": "it.a1.gelato.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "تشخیص تعداد طعم‌های مجاز برای کاسهٔ کوچک"
+      },
+      "stimulus": "Matteo: Nella coppetta piccola ci stanno solo due gusti.\nNina: Allora il limone e… Non so!",
+      "prompt": {
+       "fr": "Quanti gusti ci stanno nella coppetta piccola?",
+       "fa": "برای کاسهٔ کوچک چند طعم می‌توان انتخاب کرد؟"
+      },
+      "options": {
+       "a": "Tre",
+       "b": "Due",
+       "c": "Uno"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Matteo: Nella coppetta piccola ci stanno solo due gusti.\nNina: Allora il limone e… Non so!",
+      "feedback": {
+       "fa": "ماتئو می‌گوید نینا فقط می‌تواند دو طعم انتخاب کند."
+      },
+      "distractorFeedback": {
+       "a": "نینا سه طعم را دوست دارد، اما برای کاسهٔ کوچک فقط می‌تواند دو طعم انتخاب کند.",
+       "c": "«Uno» یعنی یک؛ ماتئو می‌گوید «solo due gusti»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.gelato.q5",
+     "exercise": {
+      "id": "it.a1.gelato.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب صفت اشارهٔ مناسب"
+      },
+      "stimulus": "Vuoi assaggiare ___ gelato al pistacchio?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "questo",
+       "b": "questa",
+       "c": "questi"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Vuoi assaggiare ___ gelato al pistacchio?",
+      "feedback": {
+       "fa": "«questo» به «gelato» اشاره می‌کند. «gelato» مذکر و مفرد است."
+      },
+      "distractorFeedback": {
+       "b": "«gelato» مذکر مفرد است و با «questo» می‌آید.",
+       "c": "«questi» برای اسم مذکر جمع است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.gelato.q6",
+     "reorder": {
+      "id": "it.a1.gelato.q6",
+      "sentence": "Quali gusti ti piacciono?",
+      "tokens": [
+       "ti",
+       "Quali",
+       "piacciono?",
+       "gusti"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.gelato.webp",
+   "grammarNoteIds": [
+    "verbo-piacere",
+    "dimostrativi"
+   ],
+   "unitId": "it.a1.u6",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "با «piacere» فعل با چیزی که دوست دارید هماهنگ می‌شود. برای یک طعم «mi piace» و برای چند طعم «mi piacciono» می‌گوییم.",
+     "examplesFr": [
+      "Mi piace il limone.",
+      "Mi piacciono la fragola e il pistacchio."
+     ],
+     "noteId": "verbo-piacere"
+    },
+    {
+     "tipFa": "برای اشاره به چیزی نزدیک، پیش از اسم مذکر مفرد «questo» و پیش از اسم مؤنث مفرد «questa» می‌آوریم. اگر اسم مفرد با حرف صدادار شروع شود، می‌توانیم از «quest’» هم استفاده کنیم.",
+     "examplesFr": [
+      "Vuoi assaggiare questo gelato al pistacchio?",
+      "Questa coppetta è piccola."
+     ],
+     "noteId": "dimostrativi"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "shopping"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire quali gusti mi piacciono.",
+     "So scegliere due gusti."
+    ],
+    "goals": [
+     "express_flavour_preferences",
+     "choose_two_flavours"
+    ],
+    "reviewOf": [
+     "it.a1.pesche",
+     "it.a1.menu"
+    ],
+    "production": {
+     "promptFr": "Di’ quali tre gusti ti piacciono. Scegline due per una coppetta piccola.",
+     "promptFa": "سه طعمی را که دوست دارید نام ببرید. برای یک کاسهٔ کوچک بستنی دو طعم را انتخاب کنید.",
+     "sampleAnswer": "Mi piacciono il cioccolato, la fragola e il limone. Prendo la fragola e il limone.",
+     "checklistFr": [
+      "Nomina tre gusti con mi piacciono.",
+      "Scegli due gusti con prendo."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Che cosa offre Matteo a Nina?",
+     "options": {
+      "a": "Un assaggio di pistacchio",
+      "b": "Un assaggio di fragola",
+      "c": "Un assaggio di limone"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Nina": {
+     "gender": "female",
+     "age": "child",
+     "look": "Two dark braids, small and sturdy, yellow overalls and striped T-shirt"
+    },
+    "Matteo": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Sandy hair brushed back, lanky, blue denim shirt and black trousers"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "unit": "it.a1.u6",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.spesa",
+   "severity": "minor",
+   "problem": "The Persian name omits the vowel in Rosa and differs from the earlier lesson.",
+   "fix": "Used روزا throughout the lesson and unit review.",
+   "open": false
+  },
+  {
+   "id": "it.a1.spesa.t3",
+   "severity": "minor",
+   "problem": "The Persian drops the verb in Ne prendo due confezioni.",
+   "fix": "Restored می‌گیرم to express the purchase.",
+   "open": false
+  },
+  {
+   "id": "it.a1.spesa.t5",
+   "severity": "minor",
+   "problem": "The literal Persian rendering of ne sounds stilted in a shop.",
+   "fix": "Used a natural reminder and let the preceding noun supply the reference.",
+   "open": false
+  },
+  {
+   "id": "it.a1.spesa.q2",
+   "severity": "minor",
+   "problem": "The feedback for Una refers to saffron outside the stimulus.",
+   "fix": "Explained the quantity using Rosa’s own words.",
+   "open": false
+  },
+  {
+   "id": "it.a1.spesa",
+   "severity": "minor",
+   "problem": "The Persian quantity tips repeat the same noun and use an awkward expression for the plural.",
+   "fix": "Simplified the explanation of unspecified quantities and plural agreement.",
+   "open": false
+  },
+  {
+   "id": "it.a1.spesa",
+   "severity": "minor",
+   "problem": "The production example interrupts the order with a redundant restatement of the quantity.",
+   "fix": "Placed the quantity directly before di brodo.",
+   "open": false
+  },
+  {
+   "id": "it.a1.spesa",
+   "severity": "major",
+   "problem": "The listening question asks what Rosa lacks even though she needs both stock and saffron.",
+   "fix": "Asked what she requests in addition to the stock.",
+   "open": false
+  },
+  {
+   "id": "it.a1.menu.t1",
+   "severity": "major",
+   "problem": "Giovanni offers meat sauce immediately after an explicit request for a meatless dish. Sofia then repeats the restriction.",
+   "fix": "Had Sofia ask about first courses before explaining her restriction in t5. Updated the q1 stimulus, evidence, option and feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.menu",
+   "severity": "minor",
+   "problem": "The original vocabulary includes a removed phrase and an article form absent from the dialogue.",
+   "fix": "Selected the spoken dietary expression and the full pasta name from t5 and t2.",
+   "open": false
+  },
+  {
+   "id": "it.a1.menu.t6",
+   "severity": "minor",
+   "problem": "The Persian recommendation trails off with a detached phrase about the sauce.",
+   "fix": "Expressed the recommendation politely and described the sauce in a second sentence.",
+   "open": false
+  },
+  {
+   "id": "it.a1.menu.q5",
+   "severity": "major",
+   "problem": "The question can refer to the ricotta filling or the sauce. Feedback for tomato discusses ragù, and the correct feedback implies a prior claim.",
+   "fix": "Specified the seasoning and tied both explanations to Giovanni’s recommendation.",
+   "open": false
+  },
+  {
+   "id": "it.a1.gelato.t4",
+   "severity": "minor",
+   "problem": "The Persian calque treats flavours as objects that fit inside the cup.",
+   "fix": "Expressed the two-flavour limit as a choice in informal Persian and aligned the q4 objective, prompt and feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.gelato.t7",
+   "severity": "minor",
+   "problem": "The Persian exclamation sounds unnatural for a child tasting ice cream.",
+   "fix": "Used چقدر in the exclamation.",
+   "open": false
+  },
+  {
+   "id": "it.a1.gelato.q3",
+   "severity": "major",
+   "problem": "A speaker can use singular piace with a list of singular subjects after the verb in casual speech.",
+   "fix": "Replaced piace with first-person piaccio and explained the person mismatch.",
+   "open": false
+  },
+  {
+   "id": "it.a1.gelato.q5",
+   "severity": "major",
+   "problem": "The objective calls the demonstrative a pronoun and the feedback bases agreement on pistacchio.",
+   "fix": "Identified the demonstrative adjective and its head noun gelato.",
+   "open": false
+  },
+  {
+   "id": "it.a1.gelato",
+   "severity": "minor",
+   "problem": "The demonstrative tip omits the common elided form before vowels.",
+   "fix": "Added the optional form quest’ for vowel-initial nouns.",
+   "open": false
+  },
+  {
+   "id": "it.a1.gelato",
+   "severity": "minor",
+   "problem": "The Persian production prompt uses an awkward interrogative with the numeral three.",
+   "fix": "Asked learners to name three favourite flavours.",
+   "open": false
+  }
+ ]
+}

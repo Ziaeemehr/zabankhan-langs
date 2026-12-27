@@ -1,69 +1,70 @@
 {
- "unit": "it.a1.u3",
- "round": 2,
- "findings": [
-  {
-   "id": "it.a1.u3",
-   "severity": "minor",
-   "problem": "The requested image value is the string 2. The checker requires a full image path for each lesson.",
-   "fix": "Set image to the string 2 on t4 of each lesson. The checker still flags all three markers.",
-   "open": true
-  },
-  {
-   "id": "it.a1.foto.t3",
-   "severity": "minor",
-   "problem": "The Persian wording sounds like Nina is pointing to someone standing nearby.",
-   "fix": "Used a natural way for a child to point out the young man in the photo.",
-   "open": false
-  },
-  {
-   "id": "it.a1.foto",
-   "severity": "minor",
-   "problem": "Three vocabulary entries use article and noun combinations that do not occur in the dialogue.",
-   "fix": "Used guarda questa foto, il mio papà and gli occhi di papà with matching Persian meanings.",
-   "open": false
-  },
-  {
-   "id": "it.a1.foto.q1",
-   "severity": "minor",
-   "problem": "The feedback for option a assumes the listener is Nina’s grandfather, a detail missing from the stimulus.",
-   "fix": "Based the explanation on Nina’s question and used the same description of the young man in both feedback messages.",
-   "open": false
-  },
-  {
-   "id": "it.a1.u3.review.application",
-   "severity": "minor",
-   "problem": "The Persian feedback repeats the reference to the photo and leaves the subject of the age statement implicit.",
-   "fix": "Named Bruno in the age statement, anchored his age to the time of the photo and clarified Carlo’s relationship to him in the feedback for a.",
-   "open": false
-  },
-  {
-   "id": "it.a1.zaini",
-   "severity": "major",
-   "problem": "The article rule could lead learners to use lo before mio in il mio zaino. The plural tip also describes the letter changes awkwardly in Persian.",
-   "fix": "Specified that the definite article immediately precedes the noun beginning with z and identified the final letter of each noun in the plural tip.",
-   "open": false
-  },
-  {
-   "id": "it.a1.zaini.q2",
-   "severity": "minor",
-   "problem": "The Persian expression for name labels in the feedback for b is awkward.",
-   "fix": "Described the labels as the ones with the names written on them.",
-   "open": false
-  },
-  {
-   "id": "it.a1.uscita.q1",
-   "severity": "minor",
-   "problem": "The Persian objective suggests that Viola is already waiting for someone.",
-   "fix": "Specified that the question concerns whom Viola expects to pick her up at noon.",
-   "open": false
-  },
-  {
-   "id": "it.a1.uscita",
-   "severity": "minor",
-   "problem": "The dialogue uses al cancello, and the Persian gloss for il cancello could describe any entrance door.",
-   "fix": "Used the full phrase davanti al cancello and specified the entrance to the school grounds in Persian.",
-   "open": false
-  }
- ]
+  "unit": "it.a1.u3",
+  "round": 2,
+  "findings": [
+    {
+      "id": "it.a1.u3",
+      "severity": "minor",
+      "problem": "The requested image value is the string 2. The checker requires a full image path for each lesson.",
+      "fix": "Set image to the string 2 on t4 of each lesson. The checker still flags all three markers.",
+      "open": false
+    },
+    {
+      "id": "it.a1.foto.t3",
+      "severity": "minor",
+      "problem": "The Persian wording sounds like Nina is pointing to someone standing nearby.",
+      "fix": "Used a natural way for a child to point out the young man in the photo.",
+      "open": false
+    },
+    {
+      "id": "it.a1.foto",
+      "severity": "minor",
+      "problem": "Three vocabulary entries use article and noun combinations that do not occur in the dialogue.",
+      "fix": "Used guarda questa foto, il mio papà and gli occhi di papà with matching Persian meanings.",
+      "open": false
+    },
+    {
+      "id": "it.a1.foto.q1",
+      "severity": "minor",
+      "problem": "The feedback for option a assumes the listener is Nina’s grandfather, a detail missing from the stimulus.",
+      "fix": "Based the explanation on Nina’s question and used the same description of the young man in both feedback messages.",
+      "open": false
+    },
+    {
+      "id": "it.a1.u3.review.application",
+      "severity": "minor",
+      "problem": "The Persian feedback repeats the reference to the photo and leaves the subject of the age statement implicit.",
+      "fix": "Named Bruno in the age statement, anchored his age to the time of the photo and clarified Carlo’s relationship to him in the feedback for a.",
+      "open": false
+    },
+    {
+      "id": "it.a1.zaini",
+      "severity": "major",
+      "problem": "The article rule could lead learners to use lo before mio in il mio zaino. The plural tip also describes the letter changes awkwardly in Persian.",
+      "fix": "Specified that the definite article immediately precedes the noun beginning with z and identified the final letter of each noun in the plural tip.",
+      "open": false
+    },
+    {
+      "id": "it.a1.zaini.q2",
+      "severity": "minor",
+      "problem": "The Persian expression for name labels in the feedback for b is awkward.",
+      "fix": "Described the labels as the ones with the names written on them.",
+      "open": false
+    },
+    {
+      "id": "it.a1.uscita.q1",
+      "severity": "minor",
+      "problem": "The Persian objective suggests that Viola is already waiting for someone.",
+      "fix": "Specified that the question concerns whom Viola expects to pick her up at noon.",
+      "open": false
+    },
+    {
+      "id": "it.a1.uscita",
+      "severity": "minor",
+      "problem": "The dialogue uses al cancello, and the Persian gloss for il cancello could describe any entrance door.",
+      "fix": "Used the full phrase davanti al cancello and specified the entrance to the school grounds in Persian.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: closed. The script writes the full image path itself; the capital letter and end mark on the tokens leave one order."
 }

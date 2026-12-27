@@ -1,0 +1,97 @@
+{
+ "unit": "it.a1.u5",
+ "round": 2,
+ "findings": [
+  {
+   "id": "bucato.t2",
+   "severity": "major",
+   "problem": "Paolo speaks in the first person, but the Persian verb was in the first plural (we wash); changed to the first singular.",
+   "fix": "changed لباس می‌شویم to لباس می‌شورم",
+   "open": false
+  },
+  {
+   "id": "bucato.t3",
+   "severity": "major",
+   "problem": "Sara speaks in the first person; Persian verb had first plural ending.",
+   "fix": "changed to لباس می‌شورم",
+   "open": false
+  },
+  {
+   "id": "bucato.t8",
+   "severity": "major",
+   "problem": "Paolo speaks in the first person; Persian verb had first plural ending.",
+   "fix": "changed to لباس می‌شورم",
+   "open": false
+  },
+  {
+   "id": "bucato.vocabulary",
+   "severity": "major",
+   "problem": "Vocabulary Persian for faccio il bucato had first plural ending.",
+   "fix": "changed to لباس می‌شورم",
+   "open": false
+  },
+  {
+   "id": "bucato.q2",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Ogni giorno' explained 'ogni sabato' instead of why daily is wrong.",
+   "fix": "rewritten to say Paolo does not do it daily",
+   "open": false
+  },
+  {
+   "id": "bucato.q2",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Ogni domenica' did not mention Sunday.",
+   "fix": "explains domenica is Sunday and Paolo says sabato",
+   "open": false
+  },
+  {
+   "id": "bucato.q3",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'sera' did not contrast with the answer.",
+   "fix": "now says Sara says morning, not evening",
+   "open": false
+  },
+  {
+   "id": "bucato.q4",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'vacanza' restated the correct answer instead of rejecting the option.",
+   "fix": "now says Paolo is not going on holiday",
+   "open": false
+  },
+  {
+   "id": "bucato.assessment",
+   "severity": "major",
+   "problem": "Feedback for option a repeated the correct answer instead of explaining why the swapped times are wrong.",
+   "fix": "rewritten to say the times are swapped",
+   "open": false
+  },
+  {
+   "id": "stanze.q3",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'I vicini' said Pietro talks about buses, which does not reject neighbours.",
+   "fix": "now says neighbours are not mentioned",
+   "open": false
+  },
+  {
+   "id": "stanze.q3",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'La lavatrice' repeated the bus sound instead of rejecting the washing machine.",
+   "fix": "now says the washing machine is not mentioned",
+   "open": false
+  },
+  {
+   "id": "u5.review.application",
+   "severity": "major",
+   "problem": "Feedback for distractor 'Quella sulla strada' described the correct room (window on courtyard).",
+   "fix": "rewritten: she does not choose the street room",
+   "open": false
+  },
+  {
+   "id": "chiavi.q1",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Il telefono' repeated what Marta looks for instead of rejecting the phone.",
+   "fix": "now says she is not looking for a phone",
+   "open": false
+  }
+ ]
+}

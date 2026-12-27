@@ -1,0 +1,62 @@
+{
+  "unit": "ru.a1.u5",
+  "round": 1,
+  "findings": [
+    {
+      "id": "ru.a1.bread.t3",
+      "severity": "minor",
+      "problem": "The Persian word order sounded awkward when Sonya described the two families at the dacha.",
+      "fix": "Used a natural first-person plural construction for the group and its location.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.bread.t4",
+      "severity": "minor",
+      "problem": "The Persian fragment for the first loaf sounded like a selection. Oleg is counting out the loaves.",
+      "fix": "Paired اولی with دومی to make the count clear.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.bread",
+      "severity": "minor",
+      "problem": "The genitive singular rule after два and две was stated without limiting it to the cases illustrated.",
+      "fix": "Restricted the rule to the examples in the lesson.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.market.t6",
+      "severity": "minor",
+      "problem": "The Persian phrasing sounded like a handover when Timur was pointing out the sour apples.",
+      "fix": "Used a plural demonstrative to identify the apples before the tasting.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.market.t7",
+      "severity": "minor",
+      "problem": "The Persian exclamation sounded stiff for a spontaneous reaction to the apple.",
+      "fix": "Used چقدر in the exclamation.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.market.q4",
+      "severity": "minor",
+      "problem": "The Russian question could ask for a count of individual apples. The Persian question and the options ask for weight.",
+      "fix": "Specified kilograms in the Russian prompt.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.coat.q2",
+      "severity": "minor",
+      "problem": "The Persian feedback repeated Roman’s name.",
+      "fix": "Removed the duplicate name.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.coat",
+      "severity": "minor",
+      "problem": "The last production criterion could be understood as asking what the learner likes in general.",
+      "fix": "Specified that the learner should say they like the jacket.",
+      "open": false
+    }
+  ]
+}

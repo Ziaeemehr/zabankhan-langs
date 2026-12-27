@@ -1,0 +1,84 @@
+{
+  "unit": "ru.a1.u10",
+  "round": 2,
+  "findings": [
+    {
+      "id": "ru.a1.tram.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'В парк' did not say a park is not the destination.",
+      "fix": "Say a park is not mentioned; the destination is the city centre.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.tram.q2",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Номер три' repeated 'номер пять' instead of explaining 'три'.",
+      "fix": "Say 'три' means three; Sergei names tram five.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.tram.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'У передней двери' and 'У окна' did not explain why each is wrong.",
+      "fix": "Say 'передней' means front door; Svetlana is at the back door. Say a window is not mentioned.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.card.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Сумку' and 'Телефон' did not explain why each is wrong.",
+      "fix": "Say Maria is not looking for the bag; Dmitri only asks whether it is in the bag. Say she is not looking for the phone.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.card.q2",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Ключи' repeated what Maria says about the phone.",
+      "fix": "Say keys are not in the bag; Maria only names the phone.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.card.q3",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'В сумке' and 'В кармане джинсов' did not explain why each is wrong.",
+      "fix": "Say the card was not in the bag; say jeans are not mentioned.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.card.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'В сумке' was missing; option c lacked a reason.",
+      "fix": "Say the card is not in the bag; Dmitri asks about the left pocket this time.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.station.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'На самолёт' and 'На автобус' did not explain why each is wrong.",
+      "fix": "Say 'самолёт' means plane; say the bus ticket is not mentioned; Oleg has a train ticket.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.station.q2",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'В центр' did not say the city centre is not mentioned.",
+      "fix": "Say the city centre is not mentioned; 'в аэропорт' means to the airport.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.station.q3",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'В гостиницу' did not say a hotel is not mentioned.",
+      "fix": "Say a hotel is not mentioned; Oleg goes to the train station.",
+      "open": false
+    },
+    {
+      "id": "ru.a1.station.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'У третьей' and 'У первой' did not explain why each is wrong.",
+      "fix": "Say 'третьей' means third and 'первой' means first; Ludmila names the second platform.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: 1 edit(s) of this round corrected or reverted after comparison with the dialogue."
+}

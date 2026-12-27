@@ -1,0 +1,153 @@
+{
+ "unit": "it.a1.u7",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.dentista.t4",
+   "severity": "minor",
+   "problem": "The Persian phrase for checking the appointment book is stilted.",
+   "fix": "Used a natural expression for checking the appointment book.",
+   "open": false
+  },
+  {
+   "id": "it.a1.dentista.t6",
+   "severity": "minor",
+   "problem": "The Persian suddenly switches to colloquial endings in a formal exchange.",
+   "fix": "Kept Chiara’s polite register.",
+   "open": false
+  },
+  {
+   "id": "it.a1.dentista.q2",
+   "severity": "minor",
+   "problem": "The Persian objective uses a compressed and awkward expression for declining the morning slot.",
+   "fix": "Clarified that Chiara turns down the morning appointment.",
+   "open": false
+  },
+  {
+   "id": "it.a1.dentista.q3",
+   "severity": "minor",
+   "problem": "The Persian objective uses an awkward chain of nouns.",
+   "fix": "Expressed the day of availability in a short clause.",
+   "open": false
+  },
+  {
+   "id": "it.a1.dentista",
+   "severity": "major",
+   "problem": "The time rule incorrectly implies that alle works for one o’clock.",
+   "fix": "Added the singular form for one o’clock.",
+   "open": false
+  },
+  {
+   "id": "it.a1.dentista",
+   "severity": "minor",
+   "problem": "The Italian prompt leaves the day implicit while the Persian and checklist require it.",
+   "fix": "Asked explicitly for the day in Italian.",
+   "open": false
+  },
+  {
+   "id": "it.a1.posta.t2",
+   "severity": "minor",
+   "problem": "The Persian omits già.",
+   "fix": "Made clear that the office is already open.",
+   "open": false
+  },
+  {
+   "id": "it.a1.posta.t3",
+   "severity": "minor",
+   "problem": "The Persian treats Bene as a judgment and obscures the collection of a letter.",
+   "fix": "Used a conversational transition and the verb for collecting a letter.",
+   "open": false
+  },
+  {
+   "id": "it.a1.posta.t5",
+   "severity": "minor",
+   "problem": "The Persian wording for checking the hours is unnatural.",
+   "fix": "Used the standard Persian expression for business hours in the turn and vocabulary.",
+   "open": false
+  },
+  {
+   "id": "it.a1.posta.t7",
+   "severity": "minor",
+   "problem": "The Persian phrase for the queue omits the service.",
+   "fix": "Specified that this is the queue for collecting registered letters.",
+   "open": false
+  },
+  {
+   "id": "it.a1.posta.t8",
+   "severity": "minor",
+   "problem": "The Persian leaves the purpose of the number unclear.",
+   "fix": "Specified a queue number as in the usage note.",
+   "open": false
+  },
+  {
+   "id": "it.a1.posta.q2",
+   "severity": "minor",
+   "problem": "The feedback assumes Francesca is waiting for a letter.",
+   "fix": "Explained the meaning of ritirare using her stated intention.",
+   "open": false
+  },
+  {
+   "id": "it.a1.posta.q4",
+   "severity": "minor",
+   "problem": "The Persian objective can suggest a Saturday holiday and loses the recurring schedule.",
+   "fix": "Specified the regular Saturday closing time.",
+   "open": false
+  },
+  {
+   "id": "it.a1.posta.q5",
+   "severity": "major",
+   "problem": "Both apri and aprono can form grammatical questions about opening mail with an implicit subject.",
+   "fix": "Replaced both with nonfinite forms and explained why each fails in this question.",
+   "open": false
+  },
+  {
+   "id": "it.a1.ritardo.t2",
+   "severity": "minor",
+   "problem": "The Persian omits già.",
+   "fix": "Restored the fact that Marco is already at the library.",
+   "open": false
+  },
+  {
+   "id": "it.a1.ritardo.t6",
+   "severity": "minor",
+   "problem": "The Persian loses the emphasis on who will come downstairs.",
+   "fix": "Made Marco’s offer explicit.",
+   "open": false
+  },
+  {
+   "id": "it.a1.ritardo.q3",
+   "severity": "minor",
+   "problem": "The Persian feedback uses an awkward expression for agreeing on a time.",
+   "fix": "Said that Amina agrees to meet at the proposed time.",
+   "open": false
+  },
+  {
+   "id": "it.a1.ritardo.q6",
+   "severity": "major",
+   "problem": "The tokens also allow the marked order L’autobus è di dieci minuti in ritardo.",
+   "fix": "Used the dialogue sentence Sono le quattro. with shuffled tokens.",
+   "open": false
+  },
+  {
+   "id": "it.a1.ritardo",
+   "severity": "minor",
+   "problem": "The sequence di’ di quanti minuti is awkward for a beginner.",
+   "fix": "Simplified the instruction while retaining the reason, duration and new meeting place.",
+   "open": false
+  },
+  {
+   "id": "it.a1.u7.assessment.application",
+   "severity": "minor",
+   "problem": "The Persian feedback leaves the timing of the decision ambiguous and describes the initial plan awkwardly.",
+   "fix": "Specified the closing time in the prompt and contrasted the original plan with the immediate decision in the feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.posta.q1",
+   "severity": "minor",
+   "problem": "The Persian gloss for e mezza includes the hour eight, which is outside the quoted phrase.",
+   "fix": "Quoted otto e mezza in full and translated it directly.",
+   "open": false
+  }
+ ]
+}

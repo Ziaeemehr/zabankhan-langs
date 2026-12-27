@@ -1,0 +1,49 @@
+{
+  "unit": "it.a1.u8",
+  "round": 2,
+  "findings": [
+    {
+      "id": "it.a1.pioggia.q1",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Nevica' described 'Piove' instead of snow.",
+      "fix": "Explain that 'Nevica' means it snows and snow is not mentioned.",
+      "open": false
+    },
+    {
+      "id": "it.a1.pioggia.q2",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Non piove più' restated the correct answer.",
+      "fix": "State that the rain has not stopped and that Giulia reports heavy rain.",
+      "open": false
+    },
+    {
+      "id": "it.a1.pioggia.q4",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'è' implied that writing c' would make it correct; the real reason is singular versus plural.",
+      "fix": "Explain that 'è' is for a singular noun and 'le panchine' is plural.",
+      "open": false
+    },
+    {
+      "id": "it.a1.valigia.q3",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Cinque gradi' explained the correct answer 'quattro'.",
+      "fix": "State that five degrees is not mentioned in the dialogue.",
+      "open": false
+    },
+    {
+      "id": "it.a1.valigia.q5",
+      "severity": "minor",
+      "problem": "Distractor feedback for 'Una giacca' explained the correct answer 'il cappotto'.",
+      "fix": "State that a jacket is not mentioned in the dialogue.",
+      "open": false
+    },
+    {
+      "id": "it.a1.u8.assessment.application",
+      "severity": "minor",
+      "problem": "Distractor feedback for option b (stay on the beach) described the walk Beatrice proposes.",
+      "fix": "State that nobody proposes staying on the beach to wait.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: 1 edit(s) of this round corrected or reverted after comparison with the dialogue."
+}

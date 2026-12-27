@@ -1,0 +1,90 @@
+{
+ "unit": "it.a1.u6",
+ "round": 2,
+ "findings": [
+  {
+   "id": "u6.review.application",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Riso' said she has rice but did not reject the wrong quantity of rice.",
+   "fix": "now says she does not buy rice; she already has it",
+   "open": false
+  },
+  {
+   "id": "u6.assessment.application",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Fragola e pistacchio' repeated a true statement that did not reject the option.",
+   "fix": "now says she does not choose strawberry",
+   "open": false
+  },
+  {
+   "id": "spesa.q4",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Lo zafferano' repeated that she has rice instead of saying she lacks saffron.",
+   "fix": "now says she does not have saffron yet",
+   "open": false
+  },
+  {
+   "id": "spesa.q4",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Il brodo' said she wants broth but did not say she lacks it.",
+   "fix": "now says she does not have broth yet",
+   "open": false
+  },
+  {
+   "id": "menu.q2",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Pollo' did not reject chicken.",
+   "fix": "now says Giovanni names beef, not chicken",
+   "open": false
+  },
+  {
+   "id": "menu.q4",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Tagliatelle al ragù' did not explain why it is excluded (meat).",
+   "fix": "now says tagliatelle contain meat",
+   "open": false
+  },
+  {
+   "id": "menu.q4",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Risotto ai funghi' repeated the correct answer instead of rejecting risotto.",
+   "fix": "now says no mushroom risotto is mentioned",
+   "open": false
+  },
+  {
+   "id": "menu.q5",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Con il ragù' repeated the correct answer instead of rejecting ragù.",
+   "fix": "now says ragù is not the sauce for tortelloni",
+   "open": false
+  },
+  {
+   "id": "gelato.q1",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Una coppetta grande' only translated 'piccola' instead of rejecting large.",
+   "fix": "now says she wants a small bowl, not a large one",
+   "open": false
+  },
+  {
+   "id": "gelato.q2",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'crema' said she names strawberry, which does not reject the option.",
+   "fix": "now says she does not mention cream",
+   "open": false
+  },
+  {
+   "id": "gelato.q2",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'cioccolato' said she names pistachio, which does not reject the option.",
+   "fix": "now says she does not mention chocolate",
+   "open": false
+  },
+  {
+   "id": "gelato.q4",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Uno' repeated 'solo due gusti' instead of rejecting one flavour.",
+   "fix": "now says uno means one, Matteo says two",
+   "open": false
+  }
+ ]
+}

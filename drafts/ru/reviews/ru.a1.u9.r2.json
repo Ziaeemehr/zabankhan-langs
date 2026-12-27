@@ -1,0 +1,55 @@
+{
+ "unit": "ru.a1.u9",
+ "round": 2,
+ "findings": [
+  {
+   "id": "ru.a1.snow.q2",
+   "severity": "minor",
+   "problem": "Distractor feedback for 'Жара' repeated the meaning of 'мороз'.",
+   "fix": "Say 'жара' means strong heat; it is cold today.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.u9.review.application",
+   "severity": "minor",
+   "problem": "Distractor feedback for 'На солнце жарко' and 'Каток закрыт' did not explain why they are wrong.",
+   "fix": "Say the sun and heat are not mentioned, and the rink is not closed.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.u9.assessment.application",
+   "severity": "minor",
+   "problem": "Distractor feedback for 'Пойти в кафе' did not say a café is not in the dialogue.",
+   "fix": "Say a café is not mentioned; Andrei proposes his home.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.music.q1",
+   "severity": "minor",
+   "problem": "Distractor feedback for 'Для концерта' did not say a concert is not mentioned.",
+   "fix": "Say a concert is not mentioned; the music is for dancing.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.music.q4",
+   "severity": "minor",
+   "problem": "Distractor feedback for 'Смуглянку' and 'Катюшу' did not explain why each is wrong.",
+   "fix": "Say nobody suggests Smuglyanka, and Katyusha is not in the dialogue.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.rain.q1",
+   "severity": "minor",
+   "problem": "Distractor feedback for 'У реки' and 'В лесу' did not explain why they are wrong.",
+   "fix": "Say the river and forest are not mentioned; Olga says 'в парке'.",
+   "open": false
+  },
+  {
+   "id": "ru.a1.rain.q2",
+   "severity": "minor",
+   "problem": "Distractor feedback for 'Для Москвы' did not say Moscow is not mentioned.",
+   "fix": "Say Moscow is not mentioned; Olga says 'в Казани'.",
+   "open": false
+  }
+ ]
+}

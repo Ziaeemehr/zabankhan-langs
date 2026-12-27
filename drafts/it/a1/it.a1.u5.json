@@ -1,0 +1,1121 @@
+{
+ "unit": {
+  "id": "it.a1.u5",
+  "level": "A1",
+  "titleFr": "A casa",
+  "titleFa": "در خانه",
+  "order": 5,
+  "cover": "housing",
+  "file": "a1/it.a1.u5.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u5.review.application",
+    "exercise": {
+     "id": "it.a1.u5.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "جولیا برای درس خواندن کدام اتاق را انتخاب می‌کند؟"
+     },
+     "stimulus": "Giulia: Pietro, mi serve una camera tranquilla per studiare.\nGiulia: Ah, qui non sento niente!\nPietro: La finestra dà sul cortile interno.\nGiulia: E c'è anche una scrivania! Prendo questa camera.",
+     "prompt": {
+      "fr": "Quale camera sceglie Giulia per studiare?",
+      "fa": "جولیا برای درس خواندن کدام اتاق را انتخاب می‌کند؟"
+     },
+     "options": {
+      "a": "Quella sulla strada",
+      "b": "Quella sul cortile",
+      "c": "Quella senza scrivania"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Giulia: Pietro, mi serve una camera tranquilla per studiare.\nGiulia: Ah, qui non sento niente!\nPietro: La finestra dà sul cortile interno.\nGiulia: E c'è anche una scrivania! Prendo questa camera.",
+     "feedback": {
+      "fa": "جولیا اتاق ساکت رو به حیاط را برای درس خواندن انتخاب می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "جولیا اتاق رو به خیابان را انتخاب نمی‌کند؛ او اتاق ساکت رو به حیاط را می‌خواهد.",
+      "c": "جولیا از دیدن میز تحریر خوشحال می‌شود."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u5.assessment.application",
+    "exercise": {
+     "id": "it.a1.u5.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "سارا و پائولو شنبه چه وقت از ماشین لباس‌شویی استفاده می‌کنند؟"
+     },
+     "stimulus": "Sara: Io lavo sempre il sabato mattina.\nPaolo: Anch'io, di solito. Ma sabato mattina lavoro.\nSara: Allora, per te va bene il pomeriggio?\nPaolo: Sì, alle tre sono a casa.\nSara: Io la uso la mattina. La lavatrice è libera.\nPaolo: D'accordo, allora faccio il bucato alle tre.",
+     "prompt": {
+      "fr": "Quando usano la lavatrice Sara e Paolo sabato?",
+      "fa": "سارا و پائولو شنبه چه وقت از ماشین لباس‌شویی استفاده می‌کنند؟"
+     },
+     "options": {
+      "a": "Sara alle tre e Paolo la mattina",
+      "b": "Tutti e due la mattina",
+      "c": "Sara la mattina e Paolo alle tre"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Sara: Io lavo sempre il sabato mattina.\nPaolo: Anch'io, di solito. Ma sabato mattina lavoro.\nSara: Allora, per te va bene il pomeriggio?\nPaolo: Sì, alle tre sono a casa.\nSara: Io la uso la mattina. La lavatrice è libera.\nPaolo: D'accordo, allora faccio il bucato alle tre.",
+     "feedback": {
+      "fa": "سارا صبح لباس می‌شوید و پائولو ساعت سه بعدازظهر."
+     },
+     "distractorFeedback": {
+      "a": "جای سارا و پائولو عوض شده است؛ سارا صبح و پائولو ساعت سه لباس می‌شوید.",
+      "b": "پائولو این شنبه صبح سر کار است و ساعت سه لباس می‌شوید."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.stanze",
+   "targetLanguage": "it",
+   "titleFr": "Una camera tranquilla",
+   "objectiveFr": "Descrivi le stanze di un appartamento e scegli una camera.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Giulia",
+     "french": "Pietro, mi serve una camera tranquilla per studiare.",
+     "persian": "پیترو، برای درس خواندن یک اتاق ساکت لازم دارم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Pietro",
+     "french": "In questa camera ci sono due finestre.",
+     "persian": "این اتاق دو پنجره دارد."
+    },
+    {
+     "id": "t3",
+     "speaker": "Giulia",
+     "french": "Che bella luce! Ma che rumore!",
+     "persian": "چه نور خوبی! ولی عجب سروصدایی!"
+    },
+    {
+     "id": "t4",
+     "speaker": "Pietro",
+     "french": "Sì, qui passano gli autobus. Vieni di qua.",
+     "persian": "آره، اتوبوس‌ها از اینجا رد می‌شوند. بیا این طرف."
+    },
+    {
+     "id": "t5",
+     "speaker": "Giulia",
+     "french": "Ah, qui non sento niente!",
+     "persian": "آه، اینجا هیچ صدایی نمی‌شنوم!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Pietro",
+     "french": "La finestra dà sul cortile interno.",
+     "persian": "پنجره رو به حیاط داخلی باز می‌شود.",
+     "image": "images/it/a1/it.a1.stanze-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Giulia",
+     "french": "E c'è anche una scrivania! Prendo questa camera.",
+     "persian": "یک میز تحریر هم دارد! همین اتاق را می‌گیرم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Pietro",
+     "french": "Bene, ti lascio la chiave.",
+     "persian": "خوب است، کلید را پیش تو می‌گذارم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "una camera tranquilla",
+     "persian": "یک اتاق ساکت"
+    },
+    {
+     "french": "la finestra",
+     "persian": "پنجره"
+    },
+    {
+     "french": "dà sul cortile interno",
+     "persian": "رو به حیاط داخلی باز می‌شود"
+    },
+    {
+     "french": "una scrivania",
+     "persian": "یک میز تحریر"
+    },
+    {
+     "french": "prendo questa camera",
+     "persian": "همین اتاق را می‌گیرم"
+    }
+   ],
+   "usageNoteFa": "در گفت‌وگو دربارهٔ خانه، «camera» معمولاً به اتاق‌خواب اشاره دارد. «stanza» برای هر نوع اتاقی به کار می‌رود.",
+   "questions": [
+    {
+     "id": "it.a1.stanze.q1",
+     "exercise": {
+      "id": "it.a1.stanze.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "چرا جولیا دنبال یک اتاق ساکت می‌گردد؟"
+      },
+      "stimulus": "Giulia: Pietro, mi serve una camera tranquilla per studiare.",
+      "prompt": {
+       "fr": "Perché Giulia cerca una camera tranquilla?",
+       "fa": "چرا جولیا دنبال یک اتاق ساکت می‌گردد؟"
+      },
+      "options": {
+       "a": "Per studiare",
+       "b": "Per dormire",
+       "c": "Per lavorare"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Giulia: Pietro, mi serve una camera tranquilla per studiare.",
+      "feedback": {
+       "fa": "جولیا برای درس خواندن به سکوت نیاز دارد."
+      },
+      "distractorFeedback": {
+       "b": "جولیا می‌گوید برای درس خواندن اتاق ساکت می‌خواهد.",
+       "c": "جولیا می‌گوید «per studiare»، یعنی برای درس خواندن."
+      }
+     }
+    },
+    {
+     "id": "it.a1.stanze.q2",
+     "exercise": {
+      "id": "it.a1.stanze.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "این اتاق چند پنجره دارد؟"
+      },
+      "stimulus": "Pietro: In questa camera ci sono due finestre.",
+      "prompt": {
+       "fr": "Quante finestre ci sono in questa camera?",
+       "fa": "این اتاق چند پنجره دارد؟"
+      },
+      "options": {
+       "a": "Una",
+       "b": "Tre",
+       "c": "Due"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Pietro: In questa camera ci sono due finestre.",
+      "feedback": {
+       "fa": "پیترو می‌گوید این اتاق دو پنجره دارد."
+      },
+      "distractorFeedback": {
+       "a": "«due finestre» یعنی دو پنجره.",
+       "b": "پیترو عدد دو را می‌گوید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.stanze.q3",
+     "exercise": {
+      "id": "it.a1.stanze.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "چه چیزی سروصدا می‌کند؟"
+      },
+      "stimulus": "Giulia: Che bella luce! Ma che rumore!\nPietro: Sì, qui passano gli autobus. Vieni di qua.",
+      "prompt": {
+       "fr": "Che cosa fa rumore?",
+       "fa": "چه چیزی سروصدا می‌کند؟"
+      },
+      "options": {
+       "a": "I vicini",
+       "b": "Gli autobus",
+       "c": "La lavatrice"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Giulia: Che bella luce! Ma che rumore!\nPietro: Sì, qui passano gli autobus. Vieni di qua.",
+      "feedback": {
+       "fa": "پیترو به رفت‌وآمد اتوبوس‌ها اشاره می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "در این گفت‌وگو حرفی از همسایه‌ها نیست.",
+       "c": "در این گفت‌وگو حرفی از ماشین لباس‌شویی نیست."
+      }
+     }
+    },
+    {
+     "id": "it.a1.stanze.q4",
+     "exercise": {
+      "id": "it.a1.stanze.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "جولیا کدام اتاق را انتخاب می‌کند؟"
+      },
+      "stimulus": "Giulia: Ah, qui non sento niente!\nPietro: La finestra dà sul cortile interno.\nGiulia: E c'è anche una scrivania! Prendo questa camera.",
+      "prompt": {
+       "fr": "Quale camera sceglie Giulia?",
+       "fa": "جولیا کدام اتاق را انتخاب می‌کند؟"
+      },
+      "options": {
+       "a": "Quella senza finestra",
+       "b": "Quella senza scrivania",
+       "c": "Quella sul cortile"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Giulia: Ah, qui non sento niente!\nPietro: La finestra dà sul cortile interno.\nGiulia: E c'è anche una scrivania! Prendo questa camera.",
+      "feedback": {
+       "fa": "جولیا اتاق رو به حیاط را انتخاب می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "پیترو می‌گوید پنجرهٔ اتاق رو به حیاط است.",
+       "b": "جولیا از دیدن میز تحریر خوشحال می‌شود."
+      }
+     }
+    },
+    {
+     "id": "it.a1.stanze.q5",
+     "exercise": {
+      "id": "it.a1.stanze.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب فعل برای بیان وجود چند چیز"
+      },
+      "stimulus": "In questa camera ___ due finestre.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "c'è",
+       "b": "ci sono",
+       "c": "ci siamo"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "due finestre",
+      "feedback": {
+       "fa": "برای دو پنجره از «ci sono» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "برای یک پنجره می‌گوییم «c'è una finestra».",
+       "c": "در «ci siamo» فعل برای «ما» صرف شده است. اینجا دربارهٔ دو پنجره صحبت می‌کنیم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.stanze.q6",
+     "reorder": {
+      "id": "it.a1.stanze.q6",
+      "sentence": "La finestra dà sul cortile interno.",
+      "tokens": [
+       "interno.",
+       "cortile",
+       "sul",
+       "dà",
+       "finestra",
+       "La"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.stanze.webp",
+   "grammarNoteIds": [
+    "ce-e-ci-sono",
+    "presente-dei-verbi-in-are"
+   ],
+   "unitId": "it.a1.u5",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه چیزی در جایی هست، در حالت مفرد از «c'è» و در حالت جمع از «ci sono» استفاده می‌کنیم.",
+     "examplesFr": [
+      "C'è una scrivania.",
+      "Ci sono due finestre."
+     ],
+     "noteId": "ce-e-ci-sono"
+    },
+    {
+     "tipFa": "در زمان حال، در فعل‌های باقاعده‌ای که به «-are» ختم می‌شوند، برای «من» به جای «-are» پسوند «-o» و برای «آن‌ها» پسوند «-ano» می‌گذاریم. برای «من»، فعل «studiare» به صورت «studio» با یک «i» نوشته می‌شود.",
+     "examplesFr": [
+      "Io studio in camera.",
+      "Gli autobus passano qui."
+     ],
+     "noteId": "presente-dei-verbi-in-are"
+    }
+   ],
+   "resourceTags": [
+    "housing"
+   ],
+   "study": {
+    "canDoFr": [
+     "So descrivere le stanze di un appartamento.",
+     "So scegliere una camera."
+    ],
+    "goals": [
+     "describe_rooms",
+     "choose_a_room"
+    ],
+    "reviewOf": [
+     "it.a1.farmacia",
+     "it.a1.giacca"
+    ],
+    "production": {
+     "promptFr": "Descrivi due camere e di' quale scegli.",
+     "promptFa": "دو اتاق را توصیف کنید و بگویید کدام را انتخاب می‌کنید.",
+     "sampleAnswer": "Nella prima camera ci sono due finestre. La seconda è tranquilla. Prendo la seconda.",
+     "checklistFr": [
+      "Descrivi la prima camera.",
+      "Descrivi la seconda camera.",
+      "Di' quale camera scegli."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Che cosa lascia Pietro a Giulia?",
+     "options": {
+      "a": "La scrivania",
+      "b": "La chiave",
+      "c": "Un libro"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Giulia": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Dark brown bob with bangs, petite, mustard cardigan and jeans"
+    },
+    "Pietro": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Wavy dark hair and stubble, medium build, burgundy sweater and grey jeans"
+    }
+   }
+  },
+  {
+   "id": "it.a1.chiavi",
+   "targetLanguage": "it",
+   "titleFr": "Le chiavi di casa",
+   "objectiveFr": "Di' dove si trova un oggetto in casa.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Marta",
+     "french": "Andrea, dobbiamo uscire! Dove sono le chiavi?",
+     "persian": "آندره‌آ، باید برویم! کلیدها کجا هستند؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Andrea",
+     "french": "Guarda sul tavolo in cucina.",
+     "persian": "روی میز آشپزخانه را نگاه کن."
+    },
+    {
+     "id": "t3",
+     "speaker": "Marta",
+     "french": "Sul tavolo c'è solo il tuo telefono.",
+     "persian": "روی میز فقط گوشی توست."
+    },
+    {
+     "id": "t4",
+     "speaker": "Andrea",
+     "french": "Ecco, le vedo!",
+     "persian": "آهان، کلیدها را می‌بینم!"
+    },
+    {
+     "id": "t5",
+     "speaker": "Marta",
+     "french": "Dove? Io non le vedo.",
+     "persian": "کجا؟ من که آن‌ها را نمی‌بینم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Andrea",
+     "french": "Le chiavi sono nella ciotola accanto alla porta.",
+     "persian": "کلیدها توی کاسهٔ کنار در هستند.",
+     "image": "images/it/a1/it.a1.chiavi-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Marta",
+     "french": "Ah, vicino alla posta! Eccole.",
+     "persian": "آهان، کنار نامه‌ها! پیدایشان کردم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Andrea",
+     "french": "Prendo la borsa.",
+     "persian": "کیف را برمی‌دارم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "le chiavi",
+     "persian": "کلیدها"
+    },
+    {
+     "french": "sul tavolo",
+     "persian": "روی میز"
+    },
+    {
+     "french": "in cucina",
+     "persian": "در آشپزخانه"
+    },
+    {
+     "french": "nella ciotola",
+     "persian": "توی کاسه"
+    },
+    {
+     "french": "accanto alla porta",
+     "persian": "کنار در"
+    }
+   ],
+   "usageNoteFa": "وقتی چند چیز را پیدا می‌کنید، اگر اسمشان در ایتالیایی مؤنث باشد، می‌توانید با «Eccole!» آن‌ها را نشان بدهید. اینجا «le» به کلیدها اشاره دارد.",
+   "questions": [
+    {
+     "id": "it.a1.chiavi.q1",
+     "exercise": {
+      "id": "it.a1.chiavi.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "مارتا دنبال چه می‌گردد؟"
+      },
+      "stimulus": "Marta: Andrea, dobbiamo uscire! Dove sono le chiavi?",
+      "prompt": {
+       "fr": "Che cosa cerca Marta?",
+       "fa": "مارتا دنبال چه می‌گردد؟"
+      },
+      "options": {
+       "a": "Il telefono",
+       "b": "Le chiavi",
+       "c": "La posta"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Marta: Andrea, dobbiamo uscire! Dove sono le chiavi?",
+      "feedback": {
+       "fa": "مارتا می‌پرسد کلیدها کجا هستند."
+      },
+      "distractorFeedback": {
+       "a": "مارتا دنبال گوشی نیست؛ دنبال کلیدهاست.",
+       "c": "مارتا می‌گوید «le chiavi»، یعنی کلیدها."
+      }
+     }
+    },
+    {
+     "id": "it.a1.chiavi.q2",
+     "exercise": {
+      "id": "it.a1.chiavi.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "روی میز چه چیزی هست؟"
+      },
+      "stimulus": "Andrea: Guarda sul tavolo in cucina.\nMarta: Sul tavolo c'è solo il tuo telefono.",
+      "prompt": {
+       "fr": "Che cosa c'è sul tavolo?",
+       "fa": "روی میز چه چیزی هست؟"
+      },
+      "options": {
+       "a": "Il telefono di Andrea",
+       "b": "Le chiavi di Marta",
+       "c": "Una ciotola"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Andrea: Guarda sul tavolo in cucina.\nMarta: Sul tavolo c'è solo il tuo telefono.",
+      "feedback": {
+       "fa": "مارتا می‌گوید روی میز فقط گوشی آندره‌آست."
+      },
+      "distractorFeedback": {
+       "b": "مارتا فقط گوشی آندره‌آ را روی میز می‌بیند.",
+       "c": "روی میز فقط یک گوشی است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.chiavi.q3",
+     "exercise": {
+      "id": "it.a1.chiavi.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "چه کسی اول کلیدها را می‌بیند؟"
+      },
+      "stimulus": "Marta: Andrea, dobbiamo uscire! Dove sono le chiavi?\nAndrea: Ecco, le vedo!\nMarta: Dove? Io non le vedo.",
+      "prompt": {
+       "fr": "Chi vede le chiavi per primo?",
+       "fa": "چه کسی اول کلیدها را می‌بیند؟"
+      },
+      "options": {
+       "a": "Marta",
+       "b": "Andrea"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Marta: Andrea, dobbiamo uscire! Dove sono le chiavi?\nAndrea: Ecco, le vedo!\nMarta: Dove? Io non le vedo.",
+      "feedback": {
+       "fa": "آندره‌آ کلیدها را می‌بیند و مارتا هنوز آن‌ها را نمی‌بیند."
+      },
+      "distractorFeedback": {
+       "a": "مارتا می‌گوید «Io non le vedo»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.chiavi.q4",
+     "exercise": {
+      "id": "it.a1.chiavi.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "کاسه کجاست؟"
+      },
+      "stimulus": "Andrea: Le chiavi sono nella ciotola accanto alla porta.",
+      "prompt": {
+       "fr": "Dov'è la ciotola?",
+       "fa": "کاسه کجاست؟"
+      },
+      "options": {
+       "a": "Sotto il tavolo",
+       "b": "Sul tavolo",
+       "c": "Accanto alla porta"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Andrea: Le chiavi sono nella ciotola accanto alla porta.",
+      "feedback": {
+       "fa": "کاسه کنار در است."
+      },
+      "distractorFeedback": {
+       "a": "آندره‌آ می‌گوید کاسه کنار در است.",
+       "b": "آندره‌آ می‌گوید «accanto alla porta»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.chiavi.q5",
+     "exercise": {
+      "id": "it.a1.chiavi.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب حرف اضافه برای گفتن جای کلیدها"
+      },
+      "stimulus": "Le chiavi sono ___ ciotola accanto alla porta.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "nella",
+       "b": "nel",
+       "c": "nelle"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "ciotola accanto alla porta",
+      "feedback": {
+       "fa": "«in» و «la» با هم «nella» می‌شوند."
+      },
+      "distractorFeedback": {
+       "b": "«nel» برای اسم مذکر مفرد است. «ciotola» مؤنث است.",
+       "c": "«nelle» برای اسم مؤنث جمع است. اینجا یک کاسه داریم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.chiavi.q6",
+     "reorder": {
+      "id": "it.a1.chiavi.q6",
+      "sentence": "Prendo la borsa.",
+      "tokens": [
+       "la",
+       "borsa.",
+       "Prendo"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.chiavi.webp",
+   "grammarNoteIds": [
+    "preposizioni-semplici",
+    "preposizioni-articolate"
+   ],
+   "unitId": "it.a1.u5",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه چیزی در آشپزخانه است، معمولاً از «in» بدون حرف تعریف استفاده می‌کنیم.",
+     "examplesFr": [
+      "Guarda in cucina.",
+      "Il telefono è in cucina."
+     ],
+     "noteId": "preposizioni-semplici"
+    },
+    {
+     "tipFa": "وقتی حرف اضافه پیش از حرف تعریف معین می‌آید، این دو گاهی به هم می‌پیوندند. اینجا «su» و «il» به صورت «sul» و «in» و «la» به صورت «nella» می‌آیند.",
+     "examplesFr": [
+      "Il telefono è sul tavolo.",
+      "Le chiavi sono nella ciotola."
+     ],
+     "noteId": "preposizioni-articolate"
+    }
+   ],
+   "resourceTags": [
+    "housing"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire dove si trova un oggetto in casa."
+    ],
+    "goals": [
+     "locate_household_objects",
+     "describe_positions"
+    ],
+    "reviewOf": [
+     "it.a1.directions",
+     "it.a1.stanze"
+    ],
+    "production": {
+     "promptFr": "Di' dove sono le chiavi. Indica la stanza e il posto preciso.",
+     "promptFa": "بگویید کلیدها کجا هستند. نام اتاق و جای دقیق کلیدها را بگویید.",
+     "sampleAnswer": "Le chiavi sono in cucina, sul tavolo.",
+     "checklistFr": [
+      "Indica la stanza.",
+      "Di' dove sono le chiavi nella stanza."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Che cosa c'è vicino alle chiavi?",
+     "options": {
+      "a": "Il telefono",
+      "b": "Un libro",
+      "c": "La posta"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Marta": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Chin-length red curls, broad build, forest green jacket and brown trousers"
+    },
+    "Andrea": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Long black hair tied back, lean, plaid overshirt and black jeans"
+    }
+   }
+  },
+  {
+   "id": "it.a1.bucato",
+   "targetLanguage": "it",
+   "titleFr": "Il bucato del sabato",
+   "objectiveFr": "Di' con che frequenza fai i lavori di casa e concorda un orario.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Sara",
+     "french": "Paolo, sabato ti serve la lavatrice?",
+     "persian": "پائولو، شنبه به ماشین لباس‌شویی نیاز داری؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Paolo",
+     "french": "Sì, faccio il bucato ogni sabato. E tu?",
+     "persian": "آره، هر شنبه لباس می‌شورم. تو چطور؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Sara",
+     "french": "Io lavo sempre il sabato mattina.",
+     "persian": "من همیشه صبح‌های شنبه لباس می‌شورم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Paolo",
+     "french": "Anch'io, di solito. Ma sabato mattina lavoro.",
+     "persian": "من هم معمولاً همین‌طور. ولی این شنبه صبح سر کارم."
+    },
+    {
+     "id": "t5",
+     "speaker": "Sara",
+     "french": "Allora, per te va bene il pomeriggio?",
+     "persian": "پس بعدازظهر برایت خوب است؟",
+     "image": "images/it/a1/it.a1.bucato-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Paolo",
+     "french": "Sì, alle tre sono a casa.",
+     "persian": "آره، ساعت سه خانه‌ام."
+    },
+    {
+     "id": "t7",
+     "speaker": "Sara",
+     "french": "Io la uso la mattina. La lavatrice è libera.",
+     "persian": "من صبح از ماشین لباس‌شویی استفاده می‌کنم. ماشین آزاد است."
+    },
+    {
+     "id": "t8",
+     "speaker": "Paolo",
+     "french": "D'accordo, allora faccio il bucato alle tre.",
+     "persian": "قبول، پس ساعت سه لباس می‌شورم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "la lavatrice",
+     "persian": "ماشین لباس‌شویی"
+    },
+    {
+     "french": "faccio il bucato",
+     "persian": "لباس می‌شورم"
+    },
+    {
+     "french": "ogni sabato",
+     "persian": "هر شنبه"
+    },
+    {
+     "french": "di solito",
+     "persian": "معمولاً"
+    },
+    {
+     "french": "alle tre",
+     "persian": "ساعت سه"
+    }
+   ],
+   "usageNoteFa": "در ایتالیایی معمولاً برای گفتن اینکه لباس می‌شویید، از «fare il bucato» استفاده می‌کنید. این عبارت هم برای شستن لباس با دست و هم با ماشین به کار می‌رود.",
+   "questions": [
+    {
+     "id": "it.a1.bucato.q1",
+     "exercise": {
+      "id": "it.a1.bucato.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "پائولو شنبه به چه چیزی نیاز دارد؟"
+      },
+      "stimulus": "Sara: Paolo, sabato ti serve la lavatrice?\nPaolo: Sì, faccio il bucato ogni sabato. E tu?",
+      "prompt": {
+       "fr": "Che cosa serve a Paolo sabato?",
+       "fa": "پائولو شنبه به چه چیزی نیاز دارد؟"
+      },
+      "options": {
+       "a": "La lavatrice",
+       "b": "Il ferro da stiro",
+       "c": "La scopa"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Sara: Paolo, sabato ti serve la lavatrice?\nPaolo: Sì, faccio il bucato ogni sabato. E tu?",
+      "feedback": {
+       "fa": "پائولو شنبه به ماشین لباس‌شویی نیاز دارد."
+      },
+      "distractorFeedback": {
+       "b": "سارا دربارهٔ ماشین لباس‌شویی می‌پرسد و پائولو جواب مثبت می‌دهد.",
+       "c": "پائولو می‌خواهد لباس بشوید و به ماشین لباس‌شویی نیاز دارد."
+      }
+     }
+    },
+    {
+     "id": "it.a1.bucato.q2",
+     "exercise": {
+      "id": "it.a1.bucato.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "پائولو هر چند وقت یک‌بار لباس می‌شوید؟"
+      },
+      "stimulus": "Paolo: Sì, faccio il bucato ogni sabato. E tu?",
+      "prompt": {
+       "fr": "Quanto spesso fa il bucato Paolo?",
+       "fa": "پائولو هر چند وقت یک‌بار لباس می‌شوید؟"
+      },
+      "options": {
+       "a": "Ogni giorno",
+       "b": "Ogni domenica",
+       "c": "Ogni sabato"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Paolo: Sì, faccio il bucato ogni sabato. E tu?",
+      "feedback": {
+       "fa": "پائولو می‌گوید هر شنبه لباس می‌شوید."
+      },
+      "distractorFeedback": {
+       "a": "پائولو هر روز لباس نمی‌شوید؛ می‌گوید هر شنبه.",
+       "b": "«domenica» یعنی یکشنبه؛ پائولو «sabato» می‌گوید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.bucato.q3",
+     "exercise": {
+      "id": "it.a1.bucato.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "سارا معمولاً چه وقت لباس می‌شوید؟"
+      },
+      "stimulus": "Sara: Io lavo sempre il sabato mattina.\nPaolo: Anch'io, di solito. Ma sabato mattina lavoro.",
+      "prompt": {
+       "fr": "Quando fa il bucato di solito Sara?",
+       "fa": "سارا معمولاً چه وقت لباس می‌شوید؟"
+      },
+      "options": {
+       "a": "Il sabato sera",
+       "b": "Il sabato mattina",
+       "c": "Il sabato pomeriggio"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sara: Io lavo sempre il sabato mattina.\nPaolo: Anch'io, di solito. Ma sabato mattina lavoro.",
+      "feedback": {
+       "fa": "سارا همیشه صبح‌های شنبه لباس می‌شوید."
+      },
+      "distractorFeedback": {
+       "a": "سارا می‌گوید صبح، نه شب.",
+       "c": "سارا می‌گوید «il sabato mattina»."
+      }
+     }
+    },
+    {
+     "id": "it.a1.bucato.q4",
+     "exercise": {
+      "id": "it.a1.bucato.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "چرا پائولو این شنبه ساعت لباس شستن را عوض می‌کند؟"
+      },
+      "stimulus": "Sara: Io lavo sempre il sabato mattina.\nPaolo: Anch'io, di solito. Ma sabato mattina lavoro.",
+      "prompt": {
+       "fr": "Perché sabato Paolo cambia orario?",
+       "fa": "چرا پائولو این شنبه ساعت لباس شستن را عوض می‌کند؟"
+      },
+      "options": {
+       "a": "Perché lavora",
+       "b": "Perché va in vacanza",
+       "c": "Perché la lavatrice è rotta"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Sara: Io lavo sempre il sabato mattina.\nPaolo: Anch'io, di solito. Ma sabato mattina lavoro.",
+      "feedback": {
+       "fa": "پائولو می‌گوید این شنبه صبح سر کار است."
+      },
+      "distractorFeedback": {
+       "b": "پائولو برای تعطیلات نمی‌رود؛ می‌گوید شنبه صبح کار دارد.",
+       "c": "پائولو می‌گوید شنبه صبح کار می‌کند."
+      }
+     }
+    },
+    {
+     "id": "it.a1.bucato.q5",
+     "exercise": {
+      "id": "it.a1.bucato.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل برای اول شخص مفرد"
+      },
+      "stimulus": "Io ___ sempre il sabato mattina.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "lavi",
+       "b": "lavano",
+       "c": "lavo"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Io",
+      "feedback": {
+       "fa": "با «io» می‌گوییم «lavo»."
+      },
+      "distractorFeedback": {
+       "a": "«lavi» برای «tu» است.",
+       "b": "«lavano» برای «loro» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.bucato.q6",
+     "reorder": {
+      "id": "it.a1.bucato.q6",
+      "sentence": "La lavatrice è libera.",
+      "tokens": [
+       "è",
+       "libera.",
+       "lavatrice",
+       "La"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.bucato.webp",
+   "grammarNoteIds": [
+    "avverbi",
+    "presente-dei-verbi-in-are"
+   ],
+   "unitId": "it.a1.u5",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "«sempre» یعنی همیشه و «di solito» یعنی معمولاً. «sempre» در این جمله بعد از فعل آمده است.",
+     "examplesFr": [
+      "Io lavo sempre il sabato mattina.",
+      "Di solito faccio il bucato il sabato."
+     ],
+     "noteId": "avverbi"
+    },
+    {
+     "tipFa": "برای ساختن شکل «من» در زمان حال، در فعل‌های باقاعدهٔ گروه «-are» به جای «-are» پسوند «-o» می‌گذاریم.",
+     "examplesFr": [
+      "Io lavo il sabato mattina.",
+      "Sabato lavoro."
+     ],
+     "noteId": "presente-dei-verbi-in-are"
+    }
+   ],
+   "resourceTags": [
+    "housing",
+    "daily-routine",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "So dire con che frequenza faccio i lavori di casa.",
+     "So concordare un orario."
+    ],
+    "goals": [
+     "describe_chore_frequency",
+     "agree_on_a_time"
+    ],
+    "reviewOf": [
+     "it.a1.morning",
+     "it.a1.stanze"
+    ],
+    "production": {
+     "promptFr": "Di' quando fai di solito il bucato. Un vicino ti propone sabato alle quattro. Accetta e ripeti l'ora.",
+     "promptFa": "بگویید معمولاً چه وقت لباس می‌شویید. همسایه‌تان شنبه ساعت چهار را پیشنهاد می‌دهد. پیشنهادش را بپذیرید و ساعت را تکرار کنید.",
+     "sampleAnswer": "Di solito faccio il bucato la domenica. Sabato alle quattro va bene per me.",
+     "checklistFr": [
+      "Di' quando fai di solito il bucato.",
+      "Accetta l'orario per sabato.",
+      "Ripeti l'ora."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6",
+      "t7",
+      "t8"
+     ],
+     "promptFr": "A che ora fa il bucato Paolo sabato?",
+     "options": {
+      "a": "Alle tre",
+      "b": "Alle due",
+      "c": "Alle quattro"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Sara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long black curls, slender, rust tunic and navy trousers"
+    },
+    "Paolo": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short dark hair with a receding hairline, heavyset, grey blazer and blue shirt"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "unit": "it.a1.u7",
+ "round": 2,
+ "findings": [
+  {
+   "id": "u7.assessment.application",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Tornare lunedì' said she decides to queue the same day, which does not reject Monday.",
+   "fix": "now says she does not mention Monday; she queues today",
+   "open": false
+  },
+  {
+   "id": "dentista.q1",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Un indirizzo' repeated the correct answer.",
+   "fix": "now says she does not want an address",
+   "open": false
+  },
+  {
+   "id": "dentista.q1",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Un numero di telefono' repeated the correct answer.",
+   "fix": "now says she does not want a phone number",
+   "open": false
+  },
+  {
+   "id": "dentista.q2",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Ha lezione' only restated her work reason.",
+   "fix": "now says she does not mention classes",
+   "open": false
+  },
+  {
+   "id": "dentista.q3",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Martedì' did not reject Tuesday.",
+   "fix": "now says Pietro does not say Tuesday",
+   "open": false
+  },
+  {
+   "id": "dentista.q3",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Venerdì' repeated Thursday instead of rejecting Friday.",
+   "fix": "now says no free slot is given for Friday",
+   "open": false
+  },
+  {
+   "id": "posta.q1",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Alle otto' did not reject eight o'clock.",
+   "fix": "now says Davide does not say eight",
+   "open": false
+  },
+  {
+   "id": "posta.q1",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Alle nove e mezza' did not reject nine thirty.",
+   "fix": "now says Davide does not say nine thirty",
+   "open": false
+  },
+  {
+   "id": "posta.q2",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Spedire una lettera' repeated the meaning of ritirare instead of rejecting sending.",
+   "fix": "now says she does not send a letter",
+   "open": false
+  },
+  {
+   "id": "posta.q2",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Comprare un francobollo' did not reject buying a stamp.",
+   "fix": "now says she does not buy a stamp",
+   "open": false
+  },
+  {
+   "id": "posta.q3",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Venerdì' repeated sabato instead of rejecting Friday.",
+   "fix": "now says venerdì is Friday, not Saturday",
+   "open": false
+  },
+  {
+   "id": "posta.q4",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'All'una e mezza' did not reject one thirty.",
+   "fix": "now says Davide does not say one thirty",
+   "open": false
+  },
+  {
+   "id": "ritardo.q1",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Alla fermata' did not reject the bus stop.",
+   "fix": "now says she is on the bus, not at the stop",
+   "open": false
+  },
+  {
+   "id": "ritardo.q2",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Aspetta un'amica' did not reject waiting for a friend.",
+   "fix": "now says she is not waiting for anyone",
+   "open": false
+  },
+  {
+   "id": "ritardo.q3",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Alle quattro' gave the wrong time (ten past four is the offer).",
+   "fix": "now says Marco offers ten past four, not four",
+   "open": false
+  },
+  {
+   "id": "ritardo.q4",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Alla fermata dell'autobus' described the correct answer.",
+   "fix": "now says the meeting place is not the bus stop",
+   "open": false
+  },
+  {
+   "id": "ritardo.q4",
+   "severity": "minor",
+   "problem": "Feedback for distractor 'Al bar' did not reject the bar.",
+   "fix": "now says no bar is mentioned",
+   "open": false
+  }
+ ]
+}

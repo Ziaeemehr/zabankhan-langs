@@ -1,0 +1,104 @@
+{
+ "unit": "it.a1.u9",
+ "round": 1,
+ "findings": [
+  {
+   "id": "it.a1.fumetti.t4",
+   "severity": "minor",
+   "problem": "The colloquial Persian line lacks the object marker after the specific genre.",
+   "fix": "Added رو and used the natural word order for a preference.",
+   "open": false
+  },
+  {
+   "id": "it.a1.fumetti.t5",
+   "severity": "minor",
+   "problem": "The Persian word order makes the comic format sound like an adjective attached to mystery.",
+   "fix": "Used کمیک معمایی for a mystery comic.",
+   "open": false
+  },
+  {
+   "id": "it.a1.fumetti",
+   "severity": "minor",
+   "problem": "The article in i fumetti is absent from the dialogue.",
+   "fix": "Used i gialli from t4 and retained fumetti in un giallo a fumetti.",
+   "open": false
+  },
+  {
+   "id": "it.a1.fumetti",
+   "severity": "minor",
+   "problem": "The piacere tip identifies the referent of le without explaining its role.",
+   "fix": "Added the Persian equivalent به او and matched the capitalization of the example.",
+   "open": false
+  },
+  {
+   "id": "it.a1.fumetti.q2",
+   "severity": "minor",
+   "problem": "The feedback for piaci leaves the person who likes someone unspecified.",
+   "fix": "Explained the second-person form in Le piaci and tied both explanations to the plural subject.",
+   "open": false
+  },
+  {
+   "id": "it.a1.fumetti.q3",
+   "severity": "minor",
+   "problem": "The feedback assumes a birthday party.",
+   "fix": "Referred to the birthday itself.",
+   "open": false
+  },
+  {
+   "id": "it.a1.fumetti.q6",
+   "severity": "major",
+   "problem": "A mystery comic with a cat on its cover could also be a book about cats.",
+   "fix": "Specified a book of cat photographs and clarified the distinction in the feedback.",
+   "open": false
+  },
+  {
+   "id": "it.a1.u9.review.application",
+   "severity": "minor",
+   "problem": "The feedback for schoolbooks relies on a line outside the stimulus. The Persian explanation of the cover is awkward.",
+   "fix": "Used the preferences stated in the excerpt and clarified the cover illustration.",
+   "open": false
+  },
+  {
+   "id": "it.a1.palestra",
+   "severity": "minor",
+   "problem": "The class gloss uses a singular verb while the production prompt uses a plural verb. The comparison task refers vaguely to hours.",
+   "fix": "Matched the plural wording and specified the class start times.",
+   "open": false
+  },
+  {
+   "id": "it.a1.palestra.q3",
+   "severity": "minor",
+   "problem": "The Italian prompt asks why the students cannot swim in general.",
+   "fix": "Limited the question to the swimming course in the dialogue.",
+   "open": false
+  },
+  {
+   "id": "it.a1.palestra.q5",
+   "severity": "minor",
+   "problem": "The unmarked name اما reads as the conjunction but.",
+   "fix": "Marked the name اِما and explained sempre directly.",
+   "open": false
+  },
+  {
+   "id": "it.a1.coro.t2",
+   "severity": "minor",
+   "problem": "The Persian line repeats two plural endings in succession and sounds stiff in conversation.",
+   "fix": "Used the idiomatic جمعه‌ها ساعت شش تمرین داریم.",
+   "open": false
+  },
+  {
+   "id": "it.a1.coro.t5",
+   "severity": "minor",
+   "problem": "Fate addresses a plural group and can sound like a switch from formal singular when speaking to Enzo alone.",
+   "fix": "Used ci sono for the schedule question and matched the quoted turn, usage note and production model.",
+   "open": false
+  },
+  {
+   "id": "it.a1.u9.assessment.application",
+   "severity": "major",
+   "problem": "Friday at eight is the end of Rosa’s shift, so it could be a suitable time under the broad wording of the question.",
+   "fix": "Moved the distractor to seven, during her shift, and updated the explanation.",
+   "open": false
+  }
+ ]
+}

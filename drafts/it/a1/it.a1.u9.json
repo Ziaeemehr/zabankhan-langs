@@ -1,0 +1,1132 @@
+{
+ "unit": {
+  "id": "it.a1.u9",
+  "level": "A1",
+  "titleFr": "Passioni e tempo libero",
+  "titleFa": "علاقه‌ها و اوقات فراغت",
+  "order": 9,
+  "cover": "meeting",
+  "file": "a1/it.a1.u9.json",
+  "reviewQuestions": [
+   {
+    "id": "it.a1.u9.review.application",
+    "exercise": {
+     "id": "it.a1.u9.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "چرا این کمیک هدیهٔ خوبی برای خواهر توماسوست؟"
+     },
+     "stimulus": "Tommaso: Le piacciono soprattutto i gialli.\nIrene: Guarda, qui c'è un giallo a fumetti!\nTommaso: Ah, quello con il gatto in copertina?\nIrene: Sì! Che ne dici di questo?\nTommaso: Ottima idea! Lei adora i gatti.",
+     "prompt": {
+      "fr": "Perché il fumetto è un buon regalo per la sorella di Tommaso?",
+      "fa": "چرا این کمیک هدیهٔ خوبی برای خواهر توماسوست؟"
+     },
+     "options": {
+      "a": "Perché le piacciono i gialli e adora i gatti.",
+      "b": "Perché le piacciono i libri di scuola.",
+      "c": "Perché legge solo libri sui cani."
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Le piacciono soprattutto i gialli",
+     "feedback": {
+      "fa": "خواهر توماسو داستان‌های معمایی را دوست دارد و عاشق گربه‌هاست. روی جلد این کمیک معمایی تصویر یک گربه است."
+     },
+     "distractorFeedback": {
+      "b": "توماسو می‌گوید خواهرش داستان‌های معمایی را دوست دارد.",
+      "c": "توماسو می‌گوید خواهرش عاشق گربه‌هاست."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "it.a1.u9.assessment.application",
+    "exercise": {
+     "id": "it.a1.u9.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "it",
+     "objective": {
+      "fa": "کدام زمان برای رزا مناسب است؟"
+     },
+     "stimulus": "Enzo: Che bello! Le prove sono il venerdì alle sei.\nRosa: Peccato, il venerdì lavoro fino alle otto.\nEnzo: Ah, allora il venerdì non può venire.\nRosa: Ci sono le prove anche la domenica?\nEnzo: Sì, il secondo gruppo prova alle dieci di mattina.\nRosa: Perfetto! La domenica mattina sono libera.\nEnzo: Benissimo, la iscrivo al gruppo della domenica.",
+     "prompt": {
+      "fr": "Quale orario va bene per Rosa?",
+      "fa": "کدام زمان برای رزا مناسب است؟"
+     },
+     "options": {
+      "a": "Il venerdì alle sei",
+      "b": "La domenica alle dieci",
+      "c": "Il venerdì alle sette"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "La domenica mattina sono libera.",
+     "feedback": {
+      "fa": "رزا یکشنبه صبح وقت دارد و گروه دوم ساعت ده صبح تمرین می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "رزا جمعه‌ها ساعت شش هنوز سر کار است.",
+      "c": "رزا جمعه‌ها ساعت هفت هنوز سر کار است و تا ساعت هشت کار می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "it.a1.fumetti",
+   "targetLanguage": "it",
+   "titleFr": "Un fumetto per te",
+   "objectiveFr": "Chiedi che cosa legge una persona e proponi un regalo.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Irene",
+     "french": "Tommaso, che cosa legge tua sorella?",
+     "persian": "توماسو، خواهرت چی می‌خونه؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Tommaso",
+     "french": "Lei legge solo fumetti. Perché?",
+     "persian": "فقط کمیک می‌خونه. چطور مگه؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Irene",
+     "french": "Cerco un regalo per il suo compleanno.",
+     "persian": "دنبال یه هدیه برای تولدش می‌گردم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Tommaso",
+     "french": "Le piacciono soprattutto i gialli.",
+     "persian": "بیشتر از همه داستان‌های معمایی رو دوست داره."
+    },
+    {
+     "id": "t5",
+     "speaker": "Irene",
+     "french": "Guarda, qui c'è un giallo a fumetti!",
+     "persian": "ببین، اینجا یه کمیک معمایی هست!",
+     "image": "images/it/a1/it.a1.fumetti-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Tommaso",
+     "french": "Ah, quello con il gatto in copertina?",
+     "persian": "آهان، همون که روی جلدش یه گربه‌ست؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Irene",
+     "french": "Sì! Che ne dici di questo?",
+     "persian": "آره! نظرت دربارهٔ این چیه؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Tommaso",
+     "french": "Ottima idea! Lei adora i gatti.",
+     "persian": "فکر خیلی خوبیه! خواهرم عاشق گربه‌هاست."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "i gialli",
+     "persian": "داستان‌های معمایی یا پلیسی"
+    },
+    {
+     "french": "un regalo",
+     "persian": "یک هدیه"
+    },
+    {
+     "french": "il suo compleanno",
+     "persian": "تولدش"
+    },
+    {
+     "french": "un giallo a fumetti",
+     "persian": "یک داستان معمایی به شکل کمیک"
+    },
+    {
+     "french": "Che ne dici di questo?",
+     "persian": "نظرت دربارهٔ این چیه؟"
+    }
+   ],
+   "usageNoteFa": "در کتاب‌فروشی، «un giallo» یعنی یک داستان معمایی یا پلیسی. در این کاربرد، «giallo» اسم است و به رنگ زرد اشاره نمی‌کند.",
+   "questions": [
+    {
+     "id": "it.a1.fumetti.q1",
+     "exercise": {
+      "id": "it.a1.fumetti.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "خواهر توماسو چه می‌خواند؟"
+      },
+      "stimulus": "Irene: Tommaso, che cosa legge tua sorella?\nTommaso: Lei legge solo fumetti. Perché?",
+      "prompt": {
+       "fr": "Che cosa legge la sorella di Tommaso?",
+       "fa": "خواهر توماسو چه می‌خواند؟"
+      },
+      "options": {
+       "a": "Solo riviste",
+       "b": "Solo fumetti",
+       "c": "Solo giornali"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Lei legge solo fumetti.",
+      "feedback": {
+       "fa": "خواهر توماسو فقط کمیک می‌خواند."
+      },
+      "distractorFeedback": {
+       "a": "توماسو از کمیک‌ها حرف می‌زند، نه مجله‌ها.",
+       "c": "کلمهٔ «fumetti» یعنی کمیک‌ها."
+      }
+     }
+    },
+    {
+     "id": "it.a1.fumetti.q2",
+     "exercise": {
+      "id": "it.a1.fumetti.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "جای خالی را پر کنید."
+      },
+      "stimulus": "Le ___ soprattutto i gialli.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "piace",
+       "b": "piaci",
+       "c": "piacciono"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "i gialli",
+      "feedback": {
+       "fa": "«i gialli» جمع است و با «piacciono» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«piace» برای یک چیز به کار می‌رود. اینجا «i gialli» جمع است.",
+       "b": "«piaci» برای «تو» است. «Le piaci» یعنی «او از تو خوشش می‌آید». اینجا صحبت از داستان‌هاست."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.fumetti.q3",
+     "exercise": {
+      "id": "it.a1.fumetti.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "چرا ایرنه دنبال هدیه می‌گردد؟"
+      },
+      "stimulus": "Irene: Cerco un regalo per il suo compleanno.",
+      "prompt": {
+       "fr": "Perché Irene cerca un regalo?",
+       "fa": "چرا ایرنه دنبال هدیه می‌گردد؟"
+      },
+      "options": {
+       "a": "Per un compleanno",
+       "b": "Per Natale",
+       "c": "Per la fine della scuola"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "per il suo compleanno",
+      "feedback": {
+       "fa": "ایرنه برای تولد خواهر توماسو هدیه می‌خواهد."
+      },
+      "distractorFeedback": {
+       "b": "«Natale» در گفت‌وگو نیامده است. ایرنه هدیه را برای تولد می‌خواهد.",
+       "c": "«Fine della scuola» در گفت‌وگو نیامده است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.fumetti.q4",
+     "reorder": {
+      "id": "it.a1.fumetti.q4",
+      "sentence": "Che ne dici di questo?",
+      "tokens": [
+       "di",
+       "ne",
+       "questo?",
+       "Che",
+       "dici"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.fumetti.q5",
+     "exercise": {
+      "id": "it.a1.fumetti.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "جای خالی را پر کنید."
+      },
+      "stimulus": "Lei ___ solo fumetti. Perché?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "legge",
+       "b": "leggi",
+       "c": "leggono"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Lei",
+      "feedback": {
+       "fa": "«Lei» اینجا به خواهر توماسو اشاره دارد. برای سوم‌شخص مفرد می‌گوییم «legge»."
+      },
+      "distractorFeedback": {
+       "b": "«leggi» برای «تو» است. توماسو دربارهٔ خواهرش حرف می‌زند.",
+       "c": "«leggono» برای چند نفر است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.fumetti.q6",
+     "exercise": {
+      "id": "it.a1.fumetti.q6",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "ایرنه چه هدیه‌ای پیشنهاد می‌کند؟"
+      },
+      "stimulus": "Tommaso: Le piacciono soprattutto i gialli.\nIrene: Guarda, qui c'è un giallo a fumetti!\nTommaso: Ah, quello con il gatto in copertina?\nIrene: Sì! Che ne dici di questo?\nTommaso: Ottima idea! Lei adora i gatti.",
+      "prompt": {
+       "fr": "Quale regalo propone Irene?",
+       "fa": "ایرنه چه هدیه‌ای پیشنهاد می‌کند؟"
+      },
+      "options": {
+       "a": "Un libro di foto di gatti",
+       "b": "Un fumetto di avventura",
+       "c": "Un giallo a fumetti"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "un giallo a fumetti",
+      "feedback": {
+       "fa": "ایرنه یک کمیک معمایی با تصویر گربه روی جلد پیشنهاد می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "روی جلد تصویر یک گربه است. ایرنه می‌گوید این کتاب یک کمیک معمایی است.",
+       "b": "ایرنه از یک داستان معمایی حرف می‌زند."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.fumetti.webp",
+   "grammarNoteIds": [
+    "verbo-piacere",
+    "presente-dei-verbi-in-ere"
+   ],
+   "unitId": "it.a1.u9",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "در «Le piacciono i gialli»، «le» یعنی «به او» و به خواهر توماسو اشاره دارد. چون «i gialli» جمع است، فعل هم جمع می‌آید. برای یک داستان از «piace» استفاده می‌کنیم.",
+     "examplesFr": [
+      "Le piacciono i gialli.",
+      "Le piace questo fumetto."
+     ],
+     "noteId": "verbo-piacere"
+    },
+    {
+     "tipFa": "در زمان حال، فعل «leggere» برای «من» به «leggo»، برای «تو» به «leggi» و برای «او» به «legge» تبدیل می‌شود.",
+     "examplesFr": [
+      "Io leggo i gialli.",
+      "Tu leggi i fumetti.",
+      "Che cosa legge tua sorella?"
+     ],
+     "noteId": "presente-dei-verbi-in-ere"
+    }
+   ],
+   "resourceTags": [
+    "hobbies",
+    "shopping",
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere che cosa legge una persona.",
+     "So proporre un regalo."
+    ],
+    "goals": [
+     "ask_about_reading_tastes",
+     "suggest_a_gift"
+    ],
+    "reviewOf": [
+     "it.a1.gelato",
+     "it.a1.pesche"
+    ],
+    "production": {
+     "promptFr": "Chiedi a un amico che cosa legge sua sorella. Proponi un regalo per il suo compleanno.",
+     "promptFa": "از دوستی بپرسید خواهرش چه می‌خواند. برای تولد او هدیه‌ای پیشنهاد کنید.",
+     "sampleAnswer": "Che cosa legge tua sorella? Che ne dici di un fumetto per il suo compleanno?",
+     "checklistFr": [
+      "Chiedi che cosa legge la sorella.",
+      "Proponi un regalo per il compleanno."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Che cosa c'è in copertina?",
+     "options": {
+      "a": "Un cane",
+      "b": "Un gatto",
+      "c": "Un libro"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Irene": {
+     "gender": "female",
+     "age": "teen",
+     "look": "Dark brown curls in a ponytail, medium build, green sweatshirt and wide jeans"
+    },
+    "Tommaso": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Thick brown fringe, compact build, red hoodie and black joggers"
+    }
+   }
+  },
+  {
+   "id": "it.a1.palestra",
+   "targetLanguage": "it",
+   "titleFr": "Nuoto o pallavolo?",
+   "objectiveFr": "Confronta gli orari della settimana e scegli uno sport.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Emma",
+     "french": "Samuele, facciamo nuoto insieme?",
+     "persian": "ساموئله، با هم بریم شنا؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Samuele",
+     "french": "Volentieri! Guarda, il corso è il martedì e il giovedì.",
+     "persian": "با کمال میل! ببین، کلاس سه‌شنبه‌ها و پنجشنبه‌هاست."
+    },
+    {
+     "id": "t3",
+     "speaker": "Emma",
+     "french": "Il corso inizia alle tre.",
+     "persian": "کلاس ساعت سه شروع می‌شه."
+    },
+    {
+     "id": "t4",
+     "speaker": "Samuele",
+     "french": "Ma noi finiamo le lezioni alle quattro!",
+     "persian": "ولی کلاس‌های مدرسه‌مون ساعت چهار تموم می‌شن!"
+    },
+    {
+     "id": "t5",
+     "speaker": "Emma",
+     "french": "Aspetta, c'è anche la pallavolo!",
+     "persian": "صبر کن، والیبال هم هست!",
+     "image": "images/it/a1/it.a1.palestra-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Samuele",
+     "french": "Lunedì e mercoledì, alle sette di sera. Sei libera?",
+     "persian": "دوشنبه‌ها و چهارشنبه‌ها، ساعت هفت شب. وقت داری؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Emma",
+     "french": "Sì, la sera sono sempre libera. Ci iscriviamo?",
+     "persian": "آره، شب‌ها همیشه وقتم آزاده. ثبت‌نام کنیم؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Samuele",
+     "french": "Sì, firmiamo qui per la pallavolo!",
+     "persian": "آره، برای والیبال همین‌جا امضا کنیم!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "facciamo nuoto",
+     "persian": "شنا می‌کنیم"
+    },
+    {
+     "french": "il corso",
+     "persian": "دوره، کلاس"
+    },
+    {
+     "french": "finiamo le lezioni",
+     "persian": "کلاس‌هایمان تمام می‌شوند"
+    },
+    {
+     "french": "la pallavolo",
+     "persian": "والیبال"
+    },
+    {
+     "french": "alle sette di sera",
+     "persian": "ساعت هفت شب"
+    }
+   ],
+   "usageNoteFa": "در برنامهٔ هفتگی، «il martedì» یعنی هر سه‌شنبه. در جدول ساعت کلاس‌ها ممکن است فقط «martedì» نوشته شود.",
+   "questions": [
+    {
+     "id": "it.a1.palestra.q1",
+     "exercise": {
+      "id": "it.a1.palestra.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "کلاس شنا چه روزهایی و چه ساعتی شروع می‌شود؟"
+      },
+      "stimulus": "Emma: Samuele, facciamo nuoto insieme?\nSamuele: Volentieri! Guarda, il corso è il martedì e il giovedì.\nEmma: Il corso inizia alle tre.",
+      "prompt": {
+       "fr": "Quando inizia il corso di nuoto?",
+       "fa": "کلاس شنا چه روزهایی و چه ساعتی شروع می‌شود؟"
+      },
+      "options": {
+       "a": "Il lunedì e il mercoledì alle tre",
+       "b": "Il martedì e il giovedì alle quattro",
+       "c": "Il martedì e il giovedì alle tre"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Il corso inizia alle tre.",
+      "feedback": {
+       "fa": "کلاس شنا سه‌شنبه‌ها و پنجشنبه‌ها ساعت سه شروع می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "ساموئله روزهای سه‌شنبه و پنجشنبه را می‌گوید.",
+       "b": "اِما می‌گوید کلاس ساعت سه شروع می‌شود."
+      }
+     }
+    },
+    {
+     "id": "it.a1.palestra.q2",
+     "exercise": {
+      "id": "it.a1.palestra.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "جای خالی را پر کنید."
+      },
+      "stimulus": "Ma noi ___ le lezioni alle quattro!",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "finisce",
+       "b": "finiamo",
+       "c": "finiscono"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "noi",
+      "feedback": {
+       "fa": "برای «noi» از «finiamo» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "«finisce» سوم‌شخص مفرد است.",
+       "c": "«finiscono» سوم‌شخص جمع است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.palestra.q3",
+     "exercise": {
+      "id": "it.a1.palestra.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "چرا اِما و ساموئله نمی‌توانند به کلاس شنا بروند؟"
+      },
+      "stimulus": "Emma: Samuele, facciamo nuoto insieme?\nSamuele: Volentieri! Guarda, il corso è il martedì e il giovedì.\nEmma: Il corso inizia alle tre.\nSamuele: Ma noi finiamo le lezioni alle quattro!",
+      "prompt": {
+       "fr": "Perché Emma e Samuele non possono andare al corso di nuoto?",
+       "fa": "چرا اِما و ساموئله نمی‌توانند به کلاس شنا بروند؟"
+      },
+      "options": {
+       "a": "Il corso inizia prima della fine delle lezioni.",
+       "b": "Il corso è di sera.",
+       "c": "Il corso è solo il sabato."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "noi finiamo le lezioni alle quattro!",
+      "feedback": {
+       "fa": "شنا ساعت سه شروع می‌شود و کلاس‌های مدرسه ساعت چهار تمام می‌شوند."
+      },
+      "distractorFeedback": {
+       "b": "کلاس شنا ساعت سه بعدازظهر است.",
+       "c": "کلاس شنا سه‌شنبه‌ها و پنجشنبه‌هاست."
+      }
+     }
+    },
+    {
+     "id": "it.a1.palestra.q4",
+     "reorder": {
+      "id": "it.a1.palestra.q4",
+      "sentence": "Il corso inizia alle tre.",
+      "tokens": [
+       "inizia",
+       "tre.",
+       "corso",
+       "Il",
+       "alle"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.palestra.q5",
+     "exercise": {
+      "id": "it.a1.palestra.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "جای خالی را پر کنید."
+      },
+      "stimulus": "Sì, la sera sono ___ libera. Ci iscriviamo?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "sempre",
+       "b": "ogni",
+       "c": "tutti"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "sono",
+      "feedback": {
+       "fa": "«sempre» قید است و یعنی «همیشه». اِما می‌گوید شب‌ها همیشه وقت دارد."
+      },
+      "distractorFeedback": {
+       "b": "بعد از «ogni» باید اسم مفرد بیاید، مثل «ogni sera».",
+       "c": "«tutti» با «libera» که مؤنث مفرد است هماهنگ نیست."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.palestra.q6",
+     "exercise": {
+      "id": "it.a1.palestra.q6",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "برای کدام ورزش ثبت‌نام می‌کنند؟"
+      },
+      "stimulus": "Emma: Aspetta, c'è anche la pallavolo!\nSamuele: Lunedì e mercoledì, alle sette di sera. Sei libera?\nEmma: Sì, la sera sono sempre libera. Ci iscriviamo?\nSamuele: Sì, firmiamo qui per la pallavolo!",
+      "prompt": {
+       "fr": "Per quale sport si iscrivono?",
+       "fa": "برای کدام ورزش ثبت‌نام می‌کنند؟"
+      },
+      "options": {
+       "a": "Per il nuoto",
+       "b": "Per la pallavolo",
+       "c": "Per il tennis"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "firmiamo qui per la pallavolo",
+      "feedback": {
+       "fa": "ساموئله می‌گوید برای والیبال امضا کنند."
+      },
+      "distractorFeedback": {
+       "a": "شنا با ساعت مدرسه تداخل دارد.",
+       "c": "تنیس در گفت‌وگو نیامده است."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.palestra.webp",
+   "grammarNoteIds": [
+    "avverbi",
+    "presente-dei-verbi-in-ire"
+   ],
+   "unitId": "it.a1.u9",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "«sempre» یعنی «همیشه». در جملهٔ اِما، این قید بین «sono» و «libera» می‌آید و نشان می‌دهد که او هر شب وقت دارد.",
+     "examplesFr": [
+      "La sera sono sempre libera.",
+      "Il corso inizia sempre alle tre."
+     ],
+     "noteId": "avverbi"
+    },
+    {
+     "tipFa": "در فعل «finire» برای «ما» می‌گوییم «finiamo». در بعضی صورت‌های دیگر این فعل، مثل «finisco» و «finisce»، بخش «isc» به بن فعل اضافه می‌شود.",
+     "examplesFr": [
+      "Noi finiamo le lezioni alle quattro.",
+      "Io finisco alle quattro.",
+      "Il corso finisce alle cinque."
+     ],
+     "noteId": "presente-dei-verbi-in-ire"
+    }
+   ],
+   "resourceTags": [
+    "hobbies",
+    "school",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "So confrontare gli orari di due sport.",
+     "So scegliere uno sport in base agli orari."
+    ],
+    "goals": [
+     "compare_weekly_schedules",
+     "choose_a_sport"
+    ],
+    "reviewOf": [
+     "it.a1.bucato",
+     "it.a1.dentista"
+    ],
+    "production": {
+     "promptFr": "Il martedì finisci le lezioni alle quattro. Il nuoto è alle tre e la pallavolo alle sei. Confronta gli orari e scegli uno sport.",
+     "promptFa": "سه‌شنبه‌ها کلاس‌هایتان ساعت چهار تمام می‌شوند. کلاس شنا ساعت سه و کلاس والیبال ساعت شش است. ساعت شروع کلاس‌ها را مقایسه کنید و یک ورزش را انتخاب کنید.",
+     "sampleAnswer": "Il martedì finisco le lezioni alle quattro. Il nuoto è alle tre, troppo presto! Scelgo la pallavolo alle sei.",
+     "checklistFr": [
+      "Di' a che ora finisci le lezioni.",
+      "Confronta gli orari dei due sport.",
+      "Scegli uno sport."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "A che ora è la pallavolo?",
+     "options": {
+      "a": "Alle tre",
+      "b": "Alle quattro",
+      "c": "Alle sette di sera"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Emma": {
+     "gender": "female",
+     "age": "teen",
+     "look": "Straight black hair with a blue clip, tall and wiry, lilac sweatshirt and jeans"
+    },
+    "Samuele": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Very short dark hair, lanky, sky blue T-shirt and grey cargo trousers"
+    }
+   }
+  },
+  {
+   "id": "it.a1.coro",
+   "targetLanguage": "it",
+   "titleFr": "Prove il venerdì",
+   "objectiveFr": "Chiedi quando si riunisce un gruppo e di' quando sei libero.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Rosa",
+     "french": "Buongiorno, vorrei cantare nel suo coro.",
+     "persian": "سلام، دوست دارم در گروه کر شما آواز بخوانم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Enzo",
+     "french": "Che bello! Le prove sono il venerdì alle sei.",
+     "persian": "چه خوب! جمعه‌ها ساعت شش تمرین داریم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Rosa",
+     "french": "Peccato, il venerdì lavoro fino alle otto.",
+     "persian": "حیف، جمعه‌ها تا ساعت هشت کار می‌کنم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Enzo",
+     "french": "Ah, allora il venerdì non può venire.",
+     "persian": "آهان، پس جمعه‌ها نمی‌توانید بیایید."
+    },
+    {
+     "id": "t5",
+     "speaker": "Rosa",
+     "french": "Ci sono le prove anche la domenica?",
+     "persian": "یکشنبه‌ها هم تمرین دارید؟",
+     "image": "images/it/a1/it.a1.coro-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Enzo",
+     "french": "Sì, il secondo gruppo prova alle dieci di mattina.",
+     "persian": "بله، گروه دوم ساعت ده صبح تمرین می‌کند."
+    },
+    {
+     "id": "t7",
+     "speaker": "Rosa",
+     "french": "Perfetto! La domenica mattina sono libera.",
+     "persian": "عالی است! یکشنبه صبح‌ها وقتم آزاد است."
+    },
+    {
+     "id": "t8",
+     "speaker": "Enzo",
+     "french": "Benissimo, la iscrivo al gruppo della domenica.",
+     "persian": "خیلی خوب، شما را در گروه یکشنبه‌ها ثبت‌نام می‌کنم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "cantare nel suo coro",
+     "persian": "در گروه کر شما آواز خواندن"
+    },
+    {
+     "french": "le prove",
+     "persian": "تمرین‌ها"
+    },
+    {
+     "french": "il venerdì",
+     "persian": "جمعه‌ها"
+    },
+    {
+     "french": "fino alle otto",
+     "persian": "تا ساعت هشت"
+    },
+    {
+     "french": "la domenica mattina",
+     "persian": "یکشنبه صبح‌ها"
+    }
+   ],
+   "usageNoteFa": "برای پرسیدن زمان تمرین گروه موسیقی می‌توانید بگویید «Quando ci sono le prove?». اینجا «prove» به تمرین‌های گروه اشاره دارد.",
+   "questions": [
+    {
+     "id": "it.a1.coro.q1",
+     "exercise": {
+      "id": "it.a1.coro.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "رزا می‌خواهد چه کار کند؟"
+      },
+      "stimulus": "Rosa: Buongiorno, vorrei cantare nel suo coro.\nEnzo: Che bello! Le prove sono il venerdì alle sei.",
+      "prompt": {
+       "fr": "Che cosa vuole fare Rosa?",
+       "fa": "رزا می‌خواهد چه کار کند؟"
+      },
+      "options": {
+       "a": "Suonare il piano",
+       "b": "Cantare nel coro",
+       "c": "Ascoltare un concerto"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "vorrei cantare nel suo coro",
+      "feedback": {
+       "fa": "رزا می‌خواهد در گروه کر انزو آواز بخواند."
+      },
+      "distractorFeedback": {
+       "a": "رزا نمی‌گوید پیانو می‌نوازد. «cantare» یعنی آواز خواندن.",
+       "c": "کنسرت در گفت‌وگو نیامده است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.coro.q2",
+     "exercise": {
+      "id": "it.a1.coro.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "جای خالی را پر کنید."
+      },
+      "stimulus": "Sì, il secondo gruppo ___ alle dieci di mattina.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "proviamo",
+       "b": "provano",
+       "c": "prova"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "il secondo gruppo",
+      "feedback": {
+       "fa": "«il secondo gruppo» مفرد است و با «prova» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«proviamo» برای «ما» است.",
+       "b": "«provano» برای چند نفر یا چند گروه است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.coro.q3",
+     "exercise": {
+      "id": "it.a1.coro.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "چرا رزا نمی‌تواند جمعه‌ها ساعت شش بیاید؟"
+      },
+      "stimulus": "Enzo: Che bello! Le prove sono il venerdì alle sei.\nRosa: Peccato, il venerdì lavoro fino alle otto.\nEnzo: Ah, allora il venerdì non può venire.",
+      "prompt": {
+       "fr": "Perché Rosa non può venire il venerdì alle sei?",
+       "fa": "چرا رزا نمی‌تواند جمعه‌ها ساعت شش بیاید؟"
+      },
+      "options": {
+       "a": "Ha una lezione di canto.",
+       "b": "Il coro prova alle otto.",
+       "c": "Lavora fino alle otto."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "il venerdì lavoro fino alle otto",
+      "feedback": {
+       "fa": "رزا جمعه‌ها تا ساعت هشت کار می‌کند و تمرین ساعت شش شروع می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "رزا می‌گوید آن ساعت سر کار است.",
+       "b": "ساعت هشت کار رزا تمام می‌شود. تمرین ساعت شش است."
+      }
+     }
+    },
+    {
+     "id": "it.a1.coro.q4",
+     "reorder": {
+      "id": "it.a1.coro.q4",
+      "sentence": "La domenica mattina sono libera.",
+      "tokens": [
+       "sono",
+       "mattina",
+       "domenica",
+       "libera.",
+       "La"
+      ],
+      "prompt": {
+       "fr": "Metti le parole in ordine.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    },
+    {
+     "id": "it.a1.coro.q5",
+     "exercise": {
+      "id": "it.a1.coro.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "جای خالی را پر کنید."
+      },
+      "stimulus": "Ah, allora il venerdì ___ può venire.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "non",
+       "b": "no",
+       "c": "senza"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "può venire",
+      "feedback": {
+       "fa": "برای منفی کردن «può venire» قبل از «può» می‌گوییم «non»."
+      },
+      "distractorFeedback": {
+       "b": "«no» به‌تنهایی پاسخ منفی است. برای منفی کردن «può» از «non» استفاده می‌کنیم.",
+       "c": "«senza» یعنی «بدون» و پیش از فعل صرف‌شدهٔ «può» نمی‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "it.a1.coro.q6",
+     "exercise": {
+      "id": "it.a1.coro.q6",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "it",
+      "objective": {
+       "fa": "گروهی که رزا در آن ثبت‌نام می‌کند چه زمانی تمرین دارد؟"
+      },
+      "stimulus": "Rosa: Ci sono le prove anche la domenica?\nEnzo: Sì, il secondo gruppo prova alle dieci di mattina.\nRosa: Perfetto! La domenica mattina sono libera.\nEnzo: Benissimo, la iscrivo al gruppo della domenica.",
+      "prompt": {
+       "fr": "Quando prova il gruppo di Rosa?",
+       "fa": "گروهی که رزا در آن ثبت‌نام می‌کند چه زمانی تمرین دارد؟"
+      },
+      "options": {
+       "a": "La domenica alle dieci di mattina",
+       "b": "Il venerdì alle sei di sera",
+       "c": "La domenica alle otto di sera"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "il secondo gruppo prova alle dieci di mattina",
+      "feedback": {
+       "fa": "رزا در گروه یکشنبه‌ها ثبت‌نام می‌کند. این گروه ساعت ده صبح تمرین دارد."
+      },
+      "distractorFeedback": {
+       "b": "رزا جمعه‌ها سر کار است و گروه یکشنبه‌ها را انتخاب می‌کند.",
+       "c": "رزا جمعه‌ها تا ساعت هشت کار می‌کند. تمرین یکشنبه ساعت ده صبح است."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/it/a1/it.a1.coro.webp",
+   "grammarNoteIds": [
+    "presente-dei-verbi-in-are",
+    "negazione"
+   ],
+   "unitId": "it.a1.u9",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، فعل «lavorare» برای «من» به «lavoro» تبدیل می‌شود. در «il secondo gruppo prova» هم با اینکه گروه چند عضو دارد، فعل مفرد است.",
+     "examplesFr": [
+      "Il venerdì lavoro fino alle otto.",
+      "Il secondo gruppo prova alle dieci."
+     ],
+     "noteId": "presente-dei-verbi-in-are"
+    },
+    {
+     "tipFa": "برای منفی کردن جمله، «non» را پیش از فعل می‌گذاریم. اگر دو فعل مثل «può venire» کنار هم باشند، «non» پیش از فعل اول می‌آید.",
+     "examplesFr": [
+      "Il venerdì non può venire.",
+      "La domenica non lavoro."
+     ],
+     "noteId": "negazione"
+    }
+   ],
+   "resourceTags": [
+    "hobbies",
+    "time",
+    "work"
+   ],
+   "study": {
+    "canDoFr": [
+     "So chiedere quando si riunisce un gruppo.",
+     "So dire quando sono libero o libera."
+    ],
+    "goals": [
+     "ask_about_rehearsal_times",
+     "say_when_available"
+    ],
+    "reviewOf": [
+     "it.a1.palestra",
+     "it.a1.posta"
+    ],
+    "production": {
+     "promptFr": "Vuoi cantare in un coro. Chiedi quando ci sono le prove e di' quando sei libero o libera.",
+     "promptFa": "می‌خواهید در گروه کر آواز بخوانید. بپرسید تمرین‌ها چه زمانی برگزار می‌شوند و بگویید چه وقت آزاد هستید.",
+     "sampleAnswer": "Quando ci sono le prove? Il venerdì lavoro, ma la domenica mattina sono libera.",
+     "checklistFr": [
+      "Chiedi quando ci sono le prove.",
+      "Di' quando hai tempo."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "Fino a che ora lavora Rosa il venerdì?",
+     "options": {
+      "a": "Fino alle otto",
+      "b": "Fino alle sei",
+      "c": "Fino alle dieci"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Rosa": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver curls cut short, round build, purple cardigan and plaid skirt"
+    },
+    "Enzo": {
+     "gender": "male",
+     "age": "senior",
+     "look": "Bald crown with white fringe, stocky, navy cardigan and tan trousers"
+    }
+   }
+  }
+ ]
+}
